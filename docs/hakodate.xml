@@ -4,7 +4,19 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Sat, 28 Nov 2026 16:56:05 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:36:52 +0900</lastBuildDate>
+    <item>
+      <title>湧別のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/11/28/190000</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/11/28/190000</guid>
+      <pubDate>Sat, 28 Nov 2026 19:00:00 +0900</pubDate>
+      <description>※2026年11月に公開しました。ポイントの立入可否やルールは変わることがあるため、出かける前に最新情報の確認をお願いします。特にサケ・マス釣りには地域のルールと期間の制限があるため、必ず最新の公式情報を確認してください。 湧別（ゆうべつ）は、オホーツク海に面した道北の港町で、湧別漁港を中心に釣り場が広がるエリアです。秋から冬はコマイやホッケ、チカ、カレイ、根魚が狙え、11月はオホーツク沿岸でコマイの盛期にあたります。この記事では、湧別の釣りポイントの見方と、釣れる魚・時期・注意点をわかりやすく紹介します。 湧別で釣りができる主なエリア 湧別漁港（岸壁・堤防まわり）：サビキでチカやホッケ、投げ釣りでコマイやカレイが狙える中心的なポイントです。立入禁止の区域もあるため、現地の表示を必ず確認してください。 湧別川河口まわり：河口周辺はサケ・カラフトマスの河口規制の対象になる場所です。規制期間・… ｜ 場所: オホーツク・湧別漁港・港町・湧別・道北 / 魚種: サケ・コマイ・ホッケ・チカ・カレイ（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:place>オホーツク</fog:place>
+      <fog:lat>44.50000</fog:lat>
+      <fog:lon>143.50000</fog:lon>
+      <fog:species>サケ・コマイ・ホッケ・チカ・カレイ</fog:species>
+    </item>
     <item>
       <title>興部のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/28/140122</link>
@@ -1910,6 +1922,17 @@
       <fog:lon>141.74300</fog:lon>
     </item>
     <item>
+      <title>江差港西防波堤の釣りマナー向上検討へ 江差MINATOプロジェクト検討会が設立総会 - 北海道新聞デジタル</title>
+      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxNTXBIalJadUtlTnQzR1ppQzlPV3U3RFJKWGtNUXpSdlprREJGR0RIb3JlTG9VODl1T3k5UFgwb2gzbzRhQzByTDJwR2NkVGdwNmJ1ZjBlTnZIX0JKQWxRc0poZHVXX2lfWlVqTUE4c1dBNHI3aTlISGN2OHVFaURJWVRkQ3JjdWZXVmUxcVEzYU1UMUgwNGc?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMilgFBVV95cUxNTXBIalJadUtlTnQzR1ppQzlPV3U3RFJKWGtNUXpSdlprREJGR0RIb3JlTG9VODl1T3k5UFgwb2gzbzRhQzByTDJwR2NkVGdwNmJ1ZjBlTnZIX0JKQWxRc0poZHVXX2lfWlVqTUE4c1dBNHI3aTlISGN2OHVFaURJWVRkQ3JjdWZXVmUxcVEzYU1UMUgwNGc?oc=5</guid>
+      <pubDate>Sat, 16 May 2026 12:41:23 +0000</pubDate>
+      <description>江差港西防波堤の釣りマナー向上検討へ 江差MINATOプロジェクト検討会が設立総会 北海道新聞デジタル ｜ 場所: 江差港・江差（Google ニュース（松前 江差 釣り））</description>
+      <category>Google ニュース（松前 江差 釣り）</category>
+      <fog:place>江差港</fog:place>
+      <fog:lat>41.86803</fog:lat>
+      <fog:lon>140.11976</fog:lon>
+    </item>
+    <item>
       <title>＜島牧＞釣り大会でオリジナルグッズ販売 宮脇史弥さん（26） - 北海道新聞デジタル</title>
       <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LS2NIQ1V5OTlhZ1NHVUVldVU3SDk0LURsVmh4aHoyYVZXSlp6dC0zZUZyWXkzdllmbTlvMGFsdDFUM0FhM2lBUi1rYnZKRUQ2bjdYdlA5bVZNdw?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LS2NIQ1V5OTlhZ1NHVUVldVU3SDk0LURsVmh4aHoyYVZXSlp6dC0zZUZyWXkzdllmbTlvMGFsdDFUM0FhM2lBUi1rYnZKRUQ2bjdYdlA5bVZNdw?oc=5</guid>
@@ -2259,18 +2282,6 @@
       <fog:lat>42.44900</fog:lat>
       <fog:lon>139.85300</fog:lon>
       <fog:species>ホッケ・カレイ</fog:species>
-    </item>
-    <item>
-      <title>第409回 道南に春を告げるサクラマス ～北のサーフを熱くする煌めく銀鱗～ ｜夢釣行～一魚一会の旅 - BS日テレ</title>
-      <link>https://news.google.com/rss/articles/CBMia0FVX3lxTE1zZm81N0N2YmxCNkpqYWhZTFA2TXozTjZsRGd2MDhOSFRXUnRxQWV5cVU5cHYtTEhSSDVkZkJIMTZnUmJxZHo1RGQ1QXNRSzV6c2xrYmQxMzdiRE5iYkR6RmpZWkpRTGVJSlRz?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMia0FVX3lxTE1zZm81N0N2YmxCNkpqYWhZTFA2TXozTjZsRGd2MDhOSFRXUnRxQWV5cVU5cHYtTEhSSDVkZkJIMTZnUmJxZHo1RGQ1QXNRSzV6c2xrYmQxMzdiRE5iYkR6RmpZWkpRTGVJSlRz?oc=5</guid>
-      <pubDate>Sun, 15 Mar 2020 07:00:00 +0000</pubDate>
-      <description>第409回 道南に春を告げるサクラマス ～北のサーフを熱くする煌めく銀鱗～ ｜夢釣行～一魚一会の旅 BS日テレ ｜ 場所: 道南 / 魚種: サクラマス（Google ニュース（松前 江差 釣り））</description>
-      <category>Google ニュース（松前 江差 釣り）</category>
-      <fog:place>道南</fog:place>
-      <fog:lat>41.90000</fog:lat>
-      <fog:lon>140.50000</fog:lon>
-      <fog:species>サクラマス</fog:species>
     </item>
     <item>
       <title>北海道・出来澗海岸 ヒラメ60ｃｍヒット - 日刊スポーツ</title>
