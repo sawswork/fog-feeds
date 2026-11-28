@@ -1,29 +1,29 @@
 {
- "updatedAt": "2026-11-29T02:36:52.100980+09:00",
+ "updatedAt": "2026-11-29T08:43:05.011703+09:00",
  "stats": [
   {
    "source": "Google ニュース（北海道 釣果）",
    "status": "OK",
-   "links": 34,
-   "new": 26
+   "links": 100,
+   "new": 30
   },
   {
    "source": "Google ニュース（北海道 釣り）",
    "status": "OK",
-   "links": 100,
-   "new": 25
+   "links": 57,
+   "new": 26
   },
   {
    "source": "Google ニュース（函館 釣り）",
    "status": "OK",
-   "links": 41,
+   "links": 42,
    "new": 30
   },
   {
    "source": "Google ニュース（道南 釣果）",
    "status": "OK",
-   "links": 37,
-   "new": 4
+   "links": 38,
+   "new": 5
   },
   {
    "source": "FISHLAND（道内全店）",
@@ -35,7 +35,7 @@
    "source": "みんなの北海道釣り情報",
    "status": "OK",
    "links": 30,
-   "new": 1
+   "new": 0
   },
   {
    "source": "フィッシングショップ・インパクト（ブログ）",
@@ -47,7 +47,7 @@
    "source": "エギCOM 北海道",
    "status": "OK",
    "links": 8,
-   "new": 8
+   "new": 3
   },
   {
    "source": "エギCOM 函館",
@@ -76,7 +76,7 @@
   {
    "source": "TSURI HACK",
    "status": "OK",
-   "links": 54,
+   "links": 56,
    "new": 0
   },
   {
@@ -118,25 +118,25 @@
   {
    "source": "Google ニュース（噴火湾 釣り）",
    "status": "OK",
-   "links": 29,
-   "new": 20
+   "links": 52,
+   "new": 19
   },
   {
    "source": "Google ニュース（鹿部 釣り）",
    "status": "OK",
-   "links": 25,
+   "links": 11,
    "new": 0
   },
   {
    "source": "Google ニュース（八雲 釣り）",
    "status": "OK",
-   "links": 9,
-   "new": 2
+   "links": 10,
+   "new": 3
   },
   {
    "source": "Google ニュース（森町 釣り）",
    "status": "OK",
-   "links": 14,
+   "links": 32,
    "new": 6
   },
   {
@@ -148,8 +148,8 @@
   {
    "source": "Google ニュース（松前 江差 釣り）",
    "status": "OK",
-   "links": 60,
-   "new": 4
+   "links": 27,
+   "new": 0
   }
  ],
  "items": [
@@ -648,6 +648,45 @@
    ],
    "hakodate": false,
    "firstSeen": "2026-11-29T02:36:52.100980+09:00"
+  },
+  {
+   "title": "12 HIT フルさん さん 2026-11-27 22:48 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 潮の流れは若干緩くなってきた、雨は止んだり、強くなったり周りの人も帰り始めた 詳細ペ",
+   "link": "https://www.yamaria.com/catches/1329572",
+   "summary": "",
+   "date": "2026-11-27T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-11-29T08:43:05.011703+09:00"
+  },
+  {
+   "title": "12 HIT フルさん さん 2026-11-27 22:34 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 少し風も弱くなりキャストしやすいが雨が降ってきた 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1329570",
+   "summary": "",
+   "date": "2026-11-27T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-11-29T08:43:05.011703+09:00"
+  },
+  {
+   "title": "12 HIT フルさん さん 2026-11-27 21:16 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 イマイチピッチが上がらない棚は表層下 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1329569",
+   "summary": "",
+   "date": "2026-11-27T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-11-29T08:43:05.011703+09:00"
   },
   {
    "title": "初山別のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！",
