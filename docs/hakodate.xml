@@ -4,7 +4,19 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Mon, 30 Nov 2026 22:51:19 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:50:59 +0900</lastBuildDate>
+    <item>
+      <title>【速報】洞爺湖の冬の遊漁が12月1日に開始｜ヒメマス・ヤマベ・ニジマスは3月31日まで、時間・料金・禁漁区を確認</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/01/093358</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/01/093358</guid>
+      <pubDate>Tue, 01 Dec 2026 09:33:58 +0900</pubDate>
+      <description>※2026年12月に公開しました。ポイントの立入可否やルールは変わることがあるため、出かける前に最新情報の確認をお願いします。 洞爺湖の冬の遊漁が、2026年12月1日に始まります。ヒメマス・ヤマベ（サクラマス）・ニジマスを狙う冬のシーズンです。この記事では、期間と遊漁時間、遊漁料、竿と針の決まり、周年の禁漁区、船と冬の安全注意をわかりやすくまとめます。 出典：洞爺湖漁業協同組合「遊漁について」（常設案内）、北海道の遊漁規則一覧。確認日：2026年11月30日〜12月1日。整理記事として、釣り人Pのフィッシング日記（2026年11月30日公開）も参照しています。 冬の遊漁が12月1日に始まります ヒメマス・ヤマベ（サクラマス）・ニジマスは、船釣り・陸釣り（陸っぱり）とも、 2026年12月1日〜2027年3月31日 が冬の遊漁期間です。遊漁時間は 午前4時〜午後7時 です。時間外の釣りはで… ｜ 場所: 洞爺湖 / 魚種: ニジマス・サクラマス（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:place>洞爺湖</fog:place>
+      <fog:lat>42.60300</fog:lat>
+      <fog:lon>140.84300</fog:lon>
+      <fog:species>ニジマス・サクラマス</fog:species>
+    </item>
     <item>
       <title>ヤリイカのエギング・ウキ釣り入門｜道南・積丹の冬の夜釣り</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/30/190000</link>
@@ -2047,6 +2059,18 @@
       <fog:species>ヒラメ</fog:species>
     </item>
     <item>
+      <title>小型イカ釣り漁業休漁 漁獲枠超過、函館市長が再開緊急要望【函館】 - 北海道ニュースリンク</title>
+      <link>https://news.google.com/rss/articles/CBMiTEFVX3lxTE82Ni1Vb090Qzk2TkgxTVJaTW5rLW1hekJCUmNGTjR2WDdkZ3MxYUsxdm5QeTdOOHZIQV9FcTZLdE1nODNocUtpOERnQmw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiTEFVX3lxTE82Ni1Vb090Qzk2TkgxTVJaTW5rLW1hekJCUmNGTjR2WDdkZ3MxYUsxdm5QeTdOOHZIQV9FcTZLdE1nODNocUtpOERnQmw?oc=5</guid>
+      <pubDate>Thu, 23 Oct 2025 07:00:00 +0000</pubDate>
+      <description>小型イカ釣り漁業休漁 漁獲枠超過、函館市長が再開緊急要望【函館】 北海道ニュースリンク ｜ 場所: 函館 / 魚種: イカ（Google ニュース（松前 江差 釣り））</description>
+      <category>Google ニュース（松前 江差 釣り）</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
       <title>サケくわえたクマ目撃 八雲・見市川河口 - 北海道新聞デジタル</title>
       <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zODhPVk5NV0JoRDRkSHBCUWM1LXlQbll4QVpTZC1OYzlsLXhtdEJfVG9veUlWTWhfd2JJT3o5M3M3eDRzcGhoeGlCSkJ6dk1zMmV3emI1MlM5Zw?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zODhPVk5NV0JoRDRkSHBCUWM1LXlQbll4QVpTZC1OYzlsLXhtdEJfVG9veUlWTWhfd2JJT3o5M3M3eDRzcGhoeGlCSkJ6dk1zMmV3emI1MlM5Zw?oc=5</guid>
@@ -2255,14 +2279,6 @@
       <fog:place>函館</fog:place>
       <fog:lat>41.76870</fog:lat>
       <fog:lon>140.72900</fog:lon>
-    </item>
-    <item>
-      <title>「子どもだったら嬉しくて走り回る」凧揚げ、海釣り、キャンプも楽しめる 北海道・鷗島灯台の“絶景”ポイント - クレアウェブ</title>
-      <link>https://news.google.com/rss/articles/CBMiUkFVX3lxTE42SkstTGFjeElaT3gwaThES054UUVOMHBETkEwMFB4d1RjUVNqaXVHdGhEOTNFTnR0ODA2WlducjYxdnkyQ3g5RF9HWjhHeDVDSUE?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUkFVX3lxTE42SkstTGFjeElaT3gwaThES054UUVOMHBETkEwMFB4d1RjUVNqaXVHdGhEOTNFTnR0ODA2WlducjYxdnkyQ3g5RF9HWjhHeDVDSUE?oc=5</guid>
-      <pubDate>Thu, 16 Nov 2023 08:00:00 +0000</pubDate>
-      <description>「子どもだったら嬉しくて走り回る」凧揚げ、海釣り、キャンプも楽しめる 北海道・鷗島灯台の“絶景”ポイント クレアウェブ（Google ニュース（松前 江差 釣り））</description>
-      <category>Google ニュース（松前 江差 釣り）</category>
     </item>
     <item>
       <title>北海道／釣りも楽しめるキャンプ場で夕食をゲット!!(季節・暮らしの話題 2023年09月19日) - tenki.jp</title>

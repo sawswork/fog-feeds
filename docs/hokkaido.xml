@@ -4,7 +4,7 @@
     <title>北海道の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>北海道全域の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Mon, 30 Nov 2026 22:51:19 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:50:59 +0900</lastBuildDate>
     <item>
       <title>1月に今釣れるおすすめの魚！ワカサギ・チカ・ホッケなど</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/06/073309</link>
@@ -22,6 +22,18 @@
       <description>1月の北海道は、一年で最も寒さが厳しい時期です。雪と氷に覆われた景色の中でも、釣りの楽しみはしっかりあります。氷上でのワカサギ釣りが本番を迎え、港ではチカやホッケの数釣りも楽しめる季節です。 この記事では、1月に北海道で今釣れるおすすめの魚を5つ紹介します。極寒の中での釣りになるので、防寒と安全にしっかり気をつけて、真冬の釣りを楽しみましょう。 1月に今釣れる魚！ ワカサギ （写真はイメージです） ワカサギは、1月の氷上釣りシーズン本番の主役です。氷に穴を開けて狙うワカサギ釣りは、北海道の冬ならではの楽しみで、群れに当たればたくさんの釣果が期待できます。ただし、氷上釣りができるのは解禁した場所だけで、氷の厚さや状態は日々変わります。必ず現地の解禁情報と氷の状態を確認してから出かけましょう。詳しくは、こちらのワカサギ釣りの始め方ガイドも参考にしてください。 ワカサギ釣りの始め方｜氷上釣りの道… ｜ 魚種: チカ・ホッケ（みんなの北海道釣り情報）</description>
       <category>みんなの北海道釣り情報</category>
       <fog:species>チカ・ホッケ</fog:species>
+    </item>
+    <item>
+      <title>【速報】洞爺湖の冬の遊漁が12月1日に開始｜ヒメマス・ヤマベ・ニジマスは3月31日まで、時間・料金・禁漁区を確認</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/01/093358</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/01/093358</guid>
+      <pubDate>Tue, 01 Dec 2026 09:33:58 +0900</pubDate>
+      <description>※2026年12月に公開しました。ポイントの立入可否やルールは変わることがあるため、出かける前に最新情報の確認をお願いします。 洞爺湖の冬の遊漁が、2026年12月1日に始まります。ヒメマス・ヤマベ（サクラマス）・ニジマスを狙う冬のシーズンです。この記事では、期間と遊漁時間、遊漁料、竿と針の決まり、周年の禁漁区、船と冬の安全注意をわかりやすくまとめます。 出典：洞爺湖漁業協同組合「遊漁について」（常設案内）、北海道の遊漁規則一覧。確認日：2026年11月30日〜12月1日。整理記事として、釣り人Pのフィッシング日記（2026年11月30日公開）も参照しています。 冬の遊漁が12月1日に始まります ヒメマス・ヤマベ（サクラマス）・ニジマスは、船釣り・陸釣り（陸っぱり）とも、 2026年12月1日〜2027年3月31日 が冬の遊漁期間です。遊漁時間は 午前4時〜午後7時 です。時間外の釣りはで… ｜ 場所: 洞爺湖 / 魚種: ニジマス・サクラマス（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:place>洞爺湖</fog:place>
+      <fog:lat>42.60300</fog:lat>
+      <fog:lon>140.84300</fog:lon>
+      <fog:species>ニジマス・サクラマス</fog:species>
     </item>
     <item>
       <title>ヤリイカのエギング・ウキ釣り入門｜道南・積丹の冬の夜釣り</title>
@@ -654,6 +666,33 @@
       <title>44 HIT タクポン さん 2026-11-26 20:13 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 忘れた頃にポツポツと釣れて来る。 風も無く暖かいので頑張れる！ 詳細ページ →</title>
       <link>https://www.yamaria.com/catches/1329972</link>
       <guid isPermaLink="true">https://www.yamaria.com/catches/1329972</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>22 HIT タクポン さん 2026-11-26 21:53 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 アシストリグにエギ2コでやってみました。 操作性があまり良くないけど釣れました！ 詳</title>
+      <link>https://www.yamaria.com/catches/1330250</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1330250</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>22 HIT タクポン さん 2026-11-26 21:37 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 カウント15で2回軽くしゃくって5カウントフォール…次のしゃくりで乗ってました。 詳</title>
+      <link>https://www.yamaria.com/catches/1330249</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1330249</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>22 HIT タクポン さん 2026-11-26 21:07 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 中層付近のフォール中にクンと来ました！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1330248</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1330248</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
       <description>魚種: イカ（エギCOM 北海道）</description>
       <category>エギCOM 北海道</category>
@@ -6205,6 +6244,17 @@
       <category>Google ニュース（北海道 釣り）</category>
     </item>
     <item>
+      <title>ヤマベ大物ゲット♪ 小樽・朝里川 親子釣り大会 - 北海道新聞デジタル</title>
+      <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JWk1aNXBKb004RGtNQlJObTU1aUZTVlZUdFdtYWgtRG1GR0l1X0Iwb0YtcFd3UE5rbENUQWluSzlZUUdPU3J2c2RDczJzTFhfUDRFNkdId1ZhUQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JWk1aNXBKb004RGtNQlJObTU1aUZTVlZUdFdtYWgtRG1GR0l1X0Iwb0YtcFd3UE5rbENUQWluSzlZUUdPU3J2c2RDczJzTFhfUDRFNkdId1ZhUQ?oc=5</guid>
+      <pubDate>Wed, 30 Sep 2026 07:00:00 +0000</pubDate>
+      <description>Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News. ｜ 場所: 小樽（Google ニュース（北海道 釣り））</description>
+      <category>Google ニュース（北海道 釣り）</category>
+      <fog:place>小樽</fog:place>
+      <fog:lat>43.19100</fog:lat>
+      <fog:lon>141.00000</fog:lon>
+    </item>
+    <item>
       <title>北海道籍小型いか釣り漁船の検挙（禁止区域内操業）について - 山口県ホームページ トップページ</title>
       <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QTEJ6VWZJZVYtYkFfZ3lGSnNNVnpISnM2RTFpVDFJZXV1ZnVndzRvUVZBVVdMeGRNampxUDZma09zdm5iREtpYVk0NXlYdGc3amt2MW00X3FiTTF1R0pz?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QTEJ6VWZJZVYtYkFfZ3lGSnNNVnpISnM2RTFpVDFJZXV1ZnVndzRvUVZBVVdMeGRNampxUDZma09zdm5iREtpYVk0NXlYdGc3amt2MW00X3FiTTF1R0pz?oc=5</guid>
@@ -7106,6 +7156,18 @@
       <fog:species>ヒラメ</fog:species>
     </item>
     <item>
+      <title>小型イカ釣り漁業休漁 漁獲枠超過、函館市長が再開緊急要望【函館】 - 北海道ニュースリンク</title>
+      <link>https://news.google.com/rss/articles/CBMiTEFVX3lxTE82Ni1Vb090Qzk2TkgxTVJaTW5rLW1hekJCUmNGTjR2WDdkZ3MxYUsxdm5QeTdOOHZIQV9FcTZLdE1nODNocUtpOERnQmw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiTEFVX3lxTE82Ni1Vb090Qzk2TkgxTVJaTW5rLW1hekJCUmNGTjR2WDdkZ3MxYUsxdm5QeTdOOHZIQV9FcTZLdE1nODNocUtpOERnQmw?oc=5</guid>
+      <pubDate>Thu, 23 Oct 2025 07:00:00 +0000</pubDate>
+      <description>小型イカ釣り漁業休漁 漁獲枠超過、函館市長が再開緊急要望【函館】 北海道ニュースリンク ｜ 場所: 函館 / 魚種: イカ（Google ニュース（松前 江差 釣り））</description>
+      <category>Google ニュース（松前 江差 釣り）</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
       <title>サケくわえたクマ目撃 八雲・見市川河口 - 北海道新聞デジタル</title>
       <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zODhPVk5NV0JoRDRkSHBCUWM1LXlQbll4QVpTZC1OYzlsLXhtdEJfVG9veUlWTWhfd2JJT3o5M3M3eDRzcGhoeGlCSkJ6dk1zMmV3emI1MlM5Zw?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zODhPVk5NV0JoRDRkSHBCUWM1LXlQbll4QVpTZC1OYzlsLXhtdEJfVG9veUlWTWhfd2JJT3o5M3M3eDRzcGhoeGlCSkJ6dk1zMmV3emI1MlM5Zw?oc=5</guid>
@@ -7314,14 +7376,6 @@
       <fog:place>函館</fog:place>
       <fog:lat>41.76870</fog:lat>
       <fog:lon>140.72900</fog:lon>
-    </item>
-    <item>
-      <title>「子どもだったら嬉しくて走り回る」凧揚げ、海釣り、キャンプも楽しめる 北海道・鷗島灯台の“絶景”ポイント - クレアウェブ</title>
-      <link>https://news.google.com/rss/articles/CBMiUkFVX3lxTE42SkstTGFjeElaT3gwaThES054UUVOMHBETkEwMFB4d1RjUVNqaXVHdGhEOTNFTnR0ODA2WlducjYxdnkyQ3g5RF9HWjhHeDVDSUE?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiUkFVX3lxTE42SkstTGFjeElaT3gwaThES054UUVOMHBETkEwMFB4d1RjUVNqaXVHdGhEOTNFTnR0ODA2WlducjYxdnkyQ3g5RF9HWjhHeDVDSUE?oc=5</guid>
-      <pubDate>Thu, 16 Nov 2023 08:00:00 +0000</pubDate>
-      <description>「子どもだったら嬉しくて走り回る」凧揚げ、海釣り、キャンプも楽しめる 北海道・鷗島灯台の“絶景”ポイント クレアウェブ（Google ニュース（松前 江差 釣り））</description>
-      <category>Google ニュース（松前 江差 釣り）</category>
     </item>
     <item>
       <title>北海道／釣りも楽しめるキャンプ場で夕食をゲット!!(季節・暮らしの話題 2023年09月19日) - tenki.jp</title>
