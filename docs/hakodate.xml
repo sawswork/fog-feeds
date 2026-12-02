@@ -4,7 +4,30 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Tue, 01 Dec 2026 14:50:59 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:47:52 +0900</lastBuildDate>
+    <item>
+      <title>浦河のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/01/190000</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/01/190000</guid>
+      <pubDate>Tue, 01 Dec 2026 19:00:00 +0900</pubDate>
+      <description>※2026年12月に公開しました。ポイントの立入可否やルールは変わることがあるため、出かける前に最新情報の確認をお願いします。 浦河は、日高地方の太平洋に面した港町で、浦河港を中心に堤防や港内から冬の魚を狙えるエリアです。この記事では、浦河港を中心とした釣り場の見方、12月に中心となるコマイ・カジカ・チカ、投げ釣りと堤防・港内での狙い分け、冬の防寒・足元・漁港マナーをわかりやすくまとめます。 魚の顔ぶれは、FishCastの浦河港情報でも、秋〜冬にカジカ・コマイ・チカ、夏にクロガシラなどが挙がる地域として紹介されています。ここでは、12月の今はコマイ・カジカ・チカの冬魚が中心であることを前提に、一般的なガイドとしてまとめます。 浦河港を中心とした釣り場の見方 浦河港では、堤防の外側（沖向き）と、港内の岸壁や静かな水面で、狙い方を分けるのが基本です。外側は潮の動きがあり、投げ釣りで沖の砂地を… ｜ 場所: 浦河港・港町・日高・浦河 / 魚種: コマイ・カジカ・チカ・クロガシラ（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:place>浦河港</fog:place>
+      <fog:lat>42.16520</fog:lat>
+      <fog:lon>142.76020</fog:lon>
+      <fog:species>コマイ・カジカ・チカ・クロガシラ</fog:species>
+    </item>
+    <item>
+      <title>「ノリーズ・パドチュー」入荷！</title>
+      <link>http://blog.fs-impact.com/?eid=1717</link>
+      <guid isPermaLink="true">http://blog.fs-impact.com/?eid=1717</guid>
+      <pubDate>Tue, 01 Dec 2026 10:13:00 +0900</pubDate>
+      <description>ロックフィッシュアングラーから絶大な支持を集め、大会の上位入賞者が使用することも多い実績派ワーム✨ 人気アイテムなので、気になる方はお早めにどうぞ🎣 ご来店お待ちしております😊 #ノリーズ #パドチュー #ロックフィッシュ #... ｜ 場所: 函館（フィッシングショップ・インパクト（ブログ））</description>
+      <category>フィッシングショップ・インパクト（ブログ）</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+    </item>
     <item>
       <title>【速報】洞爺湖の冬の遊漁が12月1日に開始｜ヒメマス・ヤマベ・ニジマスは3月31日まで、時間・料金・禁漁区を確認</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/12/01/093358</link>
@@ -16,6 +39,17 @@
       <fog:lat>42.60300</fog:lat>
       <fog:lon>140.84300</fog:lon>
       <fog:species>ニジマス・サクラマス</fog:species>
+    </item>
+    <item>
+      <title>2026/12/01 △▲△ブラックフライデーセール！！△▲△</title>
+      <link>https://www.tackleberry.co.jp/shop/30011066/2026/12/01/%e2%96%b3%e2%96%b2%e2%96%b3%e3%83%96%e3%83%a9%e3%83%83%e3%82%af%e3%83%95%e3%83%a9%e3%82%a4%e3%83%87%e3%83%bc%e3%82%bb%e3%83%bc%e3%83%ab%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3-5/</link>
+      <guid isPermaLink="true">https://www.tackleberry.co.jp/shop/30011066/2026/12/01/%e2%96%b3%e2%96%b2%e2%96%b3%e3%83%96%e3%83%a9%e3%83%83%e3%82%af%e3%83%95%e3%83%a9%e3%82%a4%e3%83%87%e3%83%bc%e3%82%bb%e3%83%bc%e3%83%ab%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3-5/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館（タックルベリー函館店）</description>
+      <category>タックルベリー函館店</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
     </item>
     <item>
       <title>ヤリイカのエギング・ウキ釣り入門｜道南・積丹の冬の夜釣り</title>
@@ -1594,18 +1628,6 @@
       <fog:species>マイカ</fog:species>
     </item>
     <item>
-      <title>週末出船！【１００万再生ＬＪカスタムスイッチロッド】</title>
-      <link>https://www.magicalhour.net/2026/09/03/%E9%80%B1%E6%9C%AB%E5%87%BA%E8%88%B9-%EF%BC%91%EF%BC%90%EF%BC%90%E4%B8%87%E5%86%8D%E7%94%9F%EF%BD%8C%EF%BD%8A%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%83%AD%E3%83%83%E3%83%89/</link>
-      <guid isPermaLink="true">https://www.magicalhour.net/2026/09/03/%E9%80%B1%E6%9C%AB%E5%87%BA%E8%88%B9-%EF%BC%91%EF%BC%90%EF%BC%90%E4%B8%87%E5%86%8D%E7%94%9F%EF%BD%8C%EF%BD%8A%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%83%AD%E3%83%83%E3%83%89/</guid>
-      <pubDate>Thu, 03 Sep 2026 09:03:26 +0900</pubDate>
-      <description>８月２９日午前午後ヒラメ。快調に釣れました(^^)/そして前回紹介したＬＪロッドの動画が謎の１００万再生(^^; ずっと天候悪く出船出来ない日々が続いております。そんな中ポコっと出られた週末土曜日。午前と午後で明暗分ける 開始一発ロクマルちゃんヽ(^。^)ノ 良い凪良い天気のこの日。朝イチから良い魚が上がってきました 快調に釣り続けたＫさん。時間と共に熱くなる！８時過ぎには半袖だったんですね(笑)恐らく全部ロク絡み 前回船酔いで途中下船したＮさん親子。この日は良い凪絶好調！ こちらは６３ｃｍでした(^^)/ 序盤出遅れ気味だったIさんですが中盤から怒涛の追い上げ。このお写真ではないですがナナマルゲット！ 船は程よく流れて良い時間帯には連発。サイズは大小様々でしたが全員ロクマルクラスを１，２枚はゲット 序盤は少し怪しい雰囲気でしたが中盤から大盛上がり。平均サイズは普段より良く、ナナマルちゃん… ｜ 場所: 豊浦 / 魚種: ヒラメ（マジカルアワー（噴火湾の遊漁船））</description>
-      <category>マジカルアワー（噴火湾の遊漁船）</category>
-      <fog:place>豊浦</fog:place>
-      <fog:lat>42.57300</fog:lat>
-      <fog:lon>140.69200</fog:lon>
-      <fog:species>ヒラメ</fog:species>
-    </item>
-    <item>
       <title>2026青物釣行記⑪＆渓流釣行記</title>
       <link>https://sshiimaaa.hatenablog.com/entry/2026/08/29/082909</link>
       <guid isPermaLink="true">https://sshiimaaa.hatenablog.com/entry/2026/08/29/082909</guid>
@@ -1783,18 +1805,6 @@
       <fog:lat>42.25000</fog:lat>
       <fog:lon>140.60000</fog:lon>
       <fog:species>アイナメ</fog:species>
-    </item>
-    <item>
-      <title>フラットフィッシュダービー情報</title>
-      <link>http://blog.fs-impact.com/?eid=1704</link>
-      <guid isPermaLink="true">http://blog.fs-impact.com/?eid=1704</guid>
-      <pubDate>Sat, 25 Jul 2026 11:36:00 +0900</pubDate>
-      <description>7月24日（金）にヒラメの登録がありました！ ダービーはいよいよ1週間を切りました！ 最後まで諦めず頑張ってください！ 皆様の登録をお待ちしております！ #フラットフィッシュダービー #ヒラメ #釣り #インパクト ｜ 場所: 函館 / 魚種: ヒラメ（フィッシングショップ・インパクト（ブログ））</description>
-      <category>フィッシングショップ・インパクト（ブログ）</category>
-      <fog:place>函館</fog:place>
-      <fog:lat>41.76870</fog:lat>
-      <fog:lon>140.72900</fog:lon>
-      <fog:species>ヒラメ</fog:species>
     </item>
     <item>
       <title>室蘭崎守・北春丸＝北山船長 - 日刊スポーツ</title>
