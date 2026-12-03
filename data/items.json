@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T11:47:52.518063+09:00",
+ "updatedAt": "2026-12-03T11:29:17.971476+09:00",
  "stats": [
   {
    "source": "Google ニュース（北海道 釣果）",
@@ -10,8 +10,8 @@
   {
    "source": "Google ニュース（北海道 釣り）",
    "status": "OK",
-   "links": 100,
-   "new": 29
+   "links": 55,
+   "new": 28
   },
   {
    "source": "Google ニュース（函館 釣り）",
@@ -22,7 +22,7 @@
   {
    "source": "Google ニュース（道南 釣果）",
    "status": "OK",
-   "links": 36,
+   "links": 37,
    "new": 6
   },
   {
@@ -35,7 +35,7 @@
    "source": "みんなの北海道釣り情報",
    "status": "OK",
    "links": 30,
-   "new": 1
+   "new": 2
   },
   {
    "source": "フィッシングショップ・インパクト（ブログ）",
@@ -47,19 +47,19 @@
    "source": "エギCOM 北海道",
    "status": "OK",
    "links": 8,
-   "new": 6
+   "new": 8
   },
   {
    "source": "エギCOM 函館",
    "status": "OK",
    "links": 8,
-   "new": 0
+   "new": 1
   },
   {
    "source": "タックルベリー函館店",
    "status": "OK",
    "links": 6,
-   "new": 1
+   "new": 0
   },
   {
    "source": "TSURINEWS",
@@ -76,7 +76,7 @@
   {
    "source": "TSURI HACK",
    "status": "OK",
-   "links": 55,
+   "links": 54,
    "new": 0
   },
   {
@@ -95,7 +95,7 @@
    "source": "マジカルアワー（噴火湾の遊漁船）",
    "status": "OK",
    "links": 18,
-   "new": 2
+   "new": 3
   },
   {
    "source": "鹿部漁協（今日の鹿部漁港）",
@@ -118,38 +118,38 @@
   {
    "source": "Google ニュース（噴火湾 釣り）",
    "status": "OK",
-   "links": 29,
-   "new": 20
+   "links": 28,
+   "new": 19
   },
   {
    "source": "Google ニュース（鹿部 釣り）",
    "status": "OK",
-   "links": 28,
+   "links": 31,
    "new": 0
   },
   {
    "source": "Google ニュース（八雲 釣り）",
    "status": "OK",
-   "links": 42,
-   "new": 5
+   "links": 8,
+   "new": 3
   },
   {
    "source": "Google ニュース（森町 釣り）",
    "status": "OK",
-   "links": 11,
-   "new": 5
+   "links": 15,
+   "new": 7
   },
   {
    "source": "Google ニュース（北斗市 釣り）",
    "status": "OK",
-   "links": 23,
-   "new": 0
+   "links": 75,
+   "new": 1
   },
   {
    "source": "Google ニュース（松前 江差 釣り）",
    "status": "OK",
-   "links": 24,
-   "new": 1
+   "links": 62,
+   "new": 5
   }
  ],
  "items": [
@@ -180,6 +180,131 @@
    ],
    "hakodate": false,
    "firstSeen": "2026-11-07T22:10:29.321923+09:00"
+  },
+  {
+   "title": "えりものおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！",
+   "link": "https://fishinglife.hatenadiary.jp/entry/2026/12/02/180000",
+   "summary": "※2026年12月に公開しました。ポイントの立入可否やルールは変わることがあるため、出かける前に最新情報の確認をお願いします。 えりもは、日高地方の最南端、襟裳岬を擁する港町で、えりも港を中心に堤防や港内から冬の魚を狙えるエリアです。この記事では、えりも港と襟裳岬を中心とした釣り場の見方、12月に中心となるコマイ・カレイ・カジカ、投げ釣りと堤防・港内での狙い分けをわかりやすく紹介します。 えりも港を中心とした釣り場の見方 えりも港は南部家川の河口に位置する規模の大きな港で、24時間利用可とされる港です。外側の堤防と、足場のよい港内の岸壁で狙い方を分けるのが基本です。外側は潮の動きがあり、投げ釣りで沖の砂地を探る釣りに向いています。港内は足場がよく、サビキ釣りやちょい投げで手軽に楽しめます。 特定の立入禁止区域をここで断定することはしません。作業中の場所や関係者以外の立入ができない場所もある…",
+   "date": "2026-12-02T18:00:00+09:00",
+   "source": "みんなの北海道釣り情報",
+   "places": [
+    "えりも港",
+    "えりも",
+    "襟裳岬",
+    "港町",
+    "日高"
+   ],
+   "species": [
+    "コマイ",
+    "カレイ",
+    "カジカ"
+   ],
+   "hakodate": true,
+   "firstSeen": "2026-12-03T11:29:17.971476+09:00"
+  },
+  {
+   "title": "様似のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！",
+   "link": "https://fishinglife.hatenadiary.jp/entry/2026/12/02/120000",
+   "summary": "※2026年12月に公開しました。ポイントの立入可否やルールは変わることがあるため、出かける前に最新情報の確認をお願いします。 様似は、日高地方の太平洋に面した港町で、様似漁港を中心に堤防や港内から冬の魚を狙えるエリアです。この記事では、様似漁港とエンルム岬を中心とした釣り場の見方、12月に中心となるコマイ・チカ・カジカ、投げ釣りと堤防・港内での狙い分けをわかりやすく紹介します。 様似漁港を中心とした釣り場の見方 様似漁港は様似町最大の港で、外側の長い防波堤と、足場のよい港内の岸壁で狙い方を分けるのが基本です。外側は潮の動きがあり、投げ釣りで沖の砂地を探る釣りに向いています。港内は足場がよく、サビキ釣りやちょい投げで手軽に楽しめます。 特定の立入禁止区域をここで断定することはしません。作業中の場所や関係者以外の立入ができない場所もあるため、現地の表示が最優先です。 様似漁港のポイント：外東…",
+   "date": "2026-12-02T12:00:00+09:00",
+   "source": "みんなの北海道釣り情報",
+   "places": [
+    "様似漁港",
+    "港町",
+    "日高",
+    "様似"
+   ],
+   "species": [
+    "コマイ",
+    "チカ",
+    "カジカ"
+   ],
+   "hakodate": true,
+   "firstSeen": "2026-12-03T11:29:17.971476+09:00"
+  },
+  {
+   "title": "13 HIT フルさん さん 2026-12-02 16:13 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 遠投し広角に探る 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1330995",
+   "summary": "",
+   "date": "2026-12-02T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-03T11:29:17.971476+09:00"
+  },
+  {
+   "title": "13 HIT フルさん さん 2026-12-02 16:10 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 やや中層、遠投で横引きゆっくり 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1330994",
+   "summary": "",
+   "date": "2026-12-02T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-03T11:29:17.971476+09:00"
+  },
+  {
+   "title": "13 HIT フルさん さん 2026-12-02 15:44 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 波は穏やか、反応は少ない、かなり手前で乗った 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1330993",
+   "summary": "",
+   "date": "2026-12-02T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-03T11:29:17.971476+09:00"
+  },
+  {
+   "title": "112 HIT レオ（札幌） さん 2026-12-02 19:42 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 痺れるくらい漂わせる作戦で、ひたすら焦らして釣る感じです。寒くなったので反応は",
+   "link": "https://www.yamaria.com/catches/1330910",
+   "summary": "",
+   "date": "2026-12-02T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [
+    "札幌"
+   ],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-03T11:29:17.971476+09:00"
+  },
+  {
+   "title": "105 HIT レオ（札幌） さん 2026-12-02 19:01 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 群が薄いのかレンジは一定しませんが、底の方にいるようです。 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1330908",
+   "summary": "",
+   "date": "2026-12-02T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [
+    "札幌"
+   ],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-03T11:29:17.971476+09:00"
+  },
+  {
+   "title": "63 HIT うみきち🎣🦑 さん 2026-12-02 19:00 その他(軟体動物)：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 今日もミミイカです。 マメイカの雰囲気有りません😅 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1330713",
+   "summary": "",
+   "date": "2026-12-02T00:00:00+09:00",
+   "source": "エギCOM 函館",
+   "places": [
+    "函館"
+   ],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": true,
+   "firstSeen": "2026-12-03T11:29:17.971476+09:00"
   },
   {
    "title": "浦河のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！",
@@ -1279,6 +1404,45 @@
    ],
    "hakodate": false,
    "firstSeen": "2026-12-02T11:47:52.518063+09:00"
+  },
+  {
+   "title": "7 HIT タクポン さん 2026-11-26 23:45 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 寒くなってきたので終了します。 気付けば周りは誰も居なくなりました。 釣れ方はポツポツ",
+   "link": "https://www.yamaria.com/catches/1331006",
+   "summary": "",
+   "date": "2026-11-26T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-03T11:29:17.971476+09:00"
+  },
+  {
+   "title": "6 HIT タクポン さん 2026-11-26 23:33 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 中層付近でフォールからのシャクリ合わせで乗ってました！ 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1331004",
+   "summary": "",
+   "date": "2026-11-26T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-03T11:29:17.971476+09:00"
+  },
+  {
+   "title": "6 HIT タクポン さん 2026-11-26 23:17 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 遠目の中層付近でキャッチ！ 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1331002",
+   "summary": "",
+   "date": "2026-11-26T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-03T11:29:17.971476+09:00"
   },
   {
    "title": "高騰する船の燃料代を大幅に節約「魚群探知機」で漁師のスマホに魚の居場所が！北海道の海に“ＩＴの波”【STVみらいWEEK】 - 日テレNEWS NNN",
@@ -9483,21 +9647,6 @@
    "firstSeen": "2026-11-05T12:50:42.983227+09:00"
   },
   {
-   "title": "【みなと新聞】秋サケ保護へ釣り自粛を 根室管内増殖協が呼び掛け 北海道 - MarineManager +reC.",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NNGhOQWRkSWRuaTEwOWtJa3lybzVYcjd0UXZYNElRTDk4TXVuZjZaTmkwMG9KcU1MMEVWUERqX3VzZE9ma0lwcFFPZkZMRG9GUHZqd2VuMVlTX0xzcml5OWJLbV9wU2c4SHNoSkxB?oc=5",
-   "summary": "【みなと新聞】秋サケ保護へ釣り自粛を 根室管内増殖協が呼び掛け 北海道 MarineManager +reC.",
-   "date": "2026-09-03T07:00:00+00:00",
-   "source": "Google ニュース（北海道 釣り）",
-   "places": [
-    "根室"
-   ],
-   "species": [
-    "サケ"
-   ],
-   "hakodate": false,
-   "firstSeen": "2026-11-30T09:23:14.189216+09:00"
-  },
-  {
    "title": "秋サケ釣り、1日3匹までの規制開始 オホーツク東部 パトロールし周知 - 北海道新聞デジタル",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KZkFjUlV0R1NTMlIzb2tqcG5ZLUV3QzVWSzkxVldwWkthaEg5SUFac2ZUbkJ5eGpWMjZDdG5fcDYzYjROdzFPOHFrbmFuZzJoblRaNDh6RWNMZw?oc=5",
    "summary": "秋サケ釣り、1日3匹までの規制開始 オホーツク東部 パトロールし周知 北海道新聞デジタル",
@@ -10378,6 +10527,19 @@
    "species": [],
    "hakodate": true,
    "firstSeen": "2026-11-05T13:15:28.807938+09:00"
+  },
+  {
+   "title": "GREEの人気ソーシャルゲーム「釣り★スタ」「探検ドリランド」が年末年始に伝説の大人気作品「北斗の拳」とコラボを開催！ - 株式会社コアミックス",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EeVBVQXpONkZtd1h5WHB4aGhqRXpuNVpILU0tcV8zT05yWUhTeVBDSWw5YkI4ZmowaHdmelJYSGxUcXJTeFhkNHhGLWdpX2VqbXJSNDNqV3lmcHdrbUNIaXRrRUV0dw?oc=5",
+   "summary": "GREEの人気ソーシャルゲーム「釣り★スタ」「探検ドリランド」が年末年始に伝説の大人気作品「北斗の拳」とコラボを開催！ 株式会社コアミックス",
+   "date": "2024-12-31T01:43:12+00:00",
+   "source": "Google ニュース（北斗市 釣り）",
+   "places": [
+    "北斗"
+   ],
+   "species": [],
+   "hakodate": true,
+   "firstSeen": "2026-12-03T11:29:17.971476+09:00"
   },
   {
    "title": "ロックフィッシュ開幕！【日本列島縦断テスト釣行旅 in 北海道 】～トモ清水のガッ釣りソルト～ - LureNews",

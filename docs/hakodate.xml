@@ -4,7 +4,43 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Wed, 02 Dec 2026 11:47:52 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:29:17 +0900</lastBuildDate>
+    <item>
+      <title>えりものおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/02/180000</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/02/180000</guid>
+      <pubDate>Wed, 02 Dec 2026 18:00:00 +0900</pubDate>
+      <description>※2026年12月に公開しました。ポイントの立入可否やルールは変わることがあるため、出かける前に最新情報の確認をお願いします。 えりもは、日高地方の最南端、襟裳岬を擁する港町で、えりも港を中心に堤防や港内から冬の魚を狙えるエリアです。この記事では、えりも港と襟裳岬を中心とした釣り場の見方、12月に中心となるコマイ・カレイ・カジカ、投げ釣りと堤防・港内での狙い分けをわかりやすく紹介します。 えりも港を中心とした釣り場の見方 えりも港は南部家川の河口に位置する規模の大きな港で、24時間利用可とされる港です。外側の堤防と、足場のよい港内の岸壁で狙い方を分けるのが基本です。外側は潮の動きがあり、投げ釣りで沖の砂地を探る釣りに向いています。港内は足場がよく、サビキ釣りやちょい投げで手軽に楽しめます。 特定の立入禁止区域をここで断定することはしません。作業中の場所や関係者以外の立入ができない場所もある… ｜ 場所: えりも港・えりも・襟裳岬・港町・日高 / 魚種: コマイ・カレイ・カジカ（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:place>えりも港</fog:place>
+      <fog:lat>42.01668</fog:lat>
+      <fog:lon>143.14231</fog:lon>
+      <fog:species>コマイ・カレイ・カジカ</fog:species>
+    </item>
+    <item>
+      <title>様似のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/02/120000</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/02/120000</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0900</pubDate>
+      <description>※2026年12月に公開しました。ポイントの立入可否やルールは変わることがあるため、出かける前に最新情報の確認をお願いします。 様似は、日高地方の太平洋に面した港町で、様似漁港を中心に堤防や港内から冬の魚を狙えるエリアです。この記事では、様似漁港とエンルム岬を中心とした釣り場の見方、12月に中心となるコマイ・チカ・カジカ、投げ釣りと堤防・港内での狙い分けをわかりやすく紹介します。 様似漁港を中心とした釣り場の見方 様似漁港は様似町最大の港で、外側の長い防波堤と、足場のよい港内の岸壁で狙い方を分けるのが基本です。外側は潮の動きがあり、投げ釣りで沖の砂地を探る釣りに向いています。港内は足場がよく、サビキ釣りやちょい投げで手軽に楽しめます。 特定の立入禁止区域をここで断定することはしません。作業中の場所や関係者以外の立入ができない場所もあるため、現地の表示が最優先です。 様似漁港のポイント：外東… ｜ 場所: 様似漁港・港町・日高・様似 / 魚種: コマイ・チカ・カジカ（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:place>様似漁港</fog:place>
+      <fog:lat>42.12056</fog:lat>
+      <fog:lon>142.91639</fog:lon>
+      <fog:species>コマイ・チカ・カジカ</fog:species>
+    </item>
+    <item>
+      <title>63 HIT うみきち🎣🦑 さん 2026-12-02 19:00 その他(軟体動物)：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 今日もミミイカです。 マメイカの雰囲気有りません😅 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1330713</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1330713</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
     <item>
       <title>浦河のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/12/01/190000</link>
@@ -2241,6 +2277,17 @@
       <fog:place>八雲</fog:place>
       <fog:lat>42.25400</fog:lat>
       <fog:lon>140.26500</fog:lon>
+    </item>
+    <item>
+      <title>GREEの人気ソーシャルゲーム「釣り★スタ」「探検ドリランド」が年末年始に伝説の大人気作品「北斗の拳」とコラボを開催！ - 株式会社コアミックス</title>
+      <link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EeVBVQXpONkZtd1h5WHB4aGhqRXpuNVpILU0tcV8zT05yWUhTeVBDSWw5YkI4ZmowaHdmelJYSGxUcXJTeFhkNHhGLWdpX2VqbXJSNDNqV3lmcHdrbUNIaXRrRUV0dw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EeVBVQXpONkZtd1h5WHB4aGhqRXpuNVpILU0tcV8zT05yWUhTeVBDSWw5YkI4ZmowaHdmelJYSGxUcXJTeFhkNHhGLWdpX2VqbXJSNDNqV3lmcHdrbUNIaXRrRUV0dw?oc=5</guid>
+      <pubDate>Tue, 31 Dec 2024 01:43:12 +0000</pubDate>
+      <description>GREEの人気ソーシャルゲーム「釣り★スタ」「探検ドリランド」が年末年始に伝説の大人気作品「北斗の拳」とコラボを開催！ 株式会社コアミックス ｜ 場所: 北斗（Google ニュース（北斗市 釣り））</description>
+      <category>Google ニュース（北斗市 釣り）</category>
+      <fog:place>北斗</fog:place>
+      <fog:lat>41.82400</fog:lat>
+      <fog:lon>140.65300</fog:lon>
     </item>
     <item>
       <title>ロックフィッシュ開幕！【日本列島縦断テスト釣行旅 in 北海道 】～トモ清水のガッ釣りソルト～ - LureNews</title>
