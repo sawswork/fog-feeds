@@ -4,7 +4,7 @@
     <title>北海道の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>北海道全域の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Fri, 04 Dec 2026 23:57:01 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:33:16 +0900</lastBuildDate>
     <item>
       <title>1月に今釣れるおすすめの魚！ワカサギ・チカ・ホッケなど</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/06/073309</link>
@@ -22,6 +22,18 @@
       <description>1月の北海道は、一年で最も寒さが厳しい時期です。雪と氷に覆われた景色の中でも、釣りの楽しみはしっかりあります。氷上でのワカサギ釣りが本番を迎え、港ではチカやホッケの数釣りも楽しめる季節です。 この記事では、1月に北海道で今釣れるおすすめの魚を5つ紹介します。極寒の中での釣りになるので、防寒と安全にしっかり気をつけて、真冬の釣りを楽しみましょう。 1月に今釣れる魚！ ワカサギ （写真はイメージです） ワカサギは、1月の氷上釣りシーズン本番の主役です。氷に穴を開けて狙うワカサギ釣りは、北海道の冬ならではの楽しみで、群れに当たればたくさんの釣果が期待できます。ただし、氷上釣りができるのは解禁した場所だけで、氷の厚さや状態は日々変わります。必ず現地の解禁情報と氷の状態を確認してから出かけましょう。詳しくは、こちらのワカサギ釣りの始め方ガイドも参考にしてください。 ワカサギ釣りの始め方｜氷上釣りの道… ｜ 魚種: チカ・ホッケ（みんなの北海道釣り情報）</description>
       <category>みんなの北海道釣り情報</category>
       <fog:species>チカ・ホッケ</fog:species>
+    </item>
+    <item>
+      <title>11月生スルメイカ10年で最多 函館魚市場取扱量162トン 小型船「釣り漁」好調 価格低く - 北海道新聞デジタル</title>
+      <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTFBubllxWnJNZkVuelFkbXlpWnFBcFlZVTBXX1lZcU8wWDY4N0JtYzFSZ3c4dDh3TS1WMnA3c05uY3Uxb2t5emxKZVQ3OW53UHhnMGxDVmhUZFBCZw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiWkFVX3lxTFBubllxWnJNZkVuelFkbXlpWnFBcFlZVTBXX1lZcU8wWDY4N0JtYzFSZ3c4dDh3TS1WMnA3c05uY3Uxb2t5emxKZVQ3OW53UHhnMGxDVmhUZFBCZw?oc=5</guid>
+      <pubDate>Fri, 04 Dec 2026 19:00:00 +0000</pubDate>
+      <description>11月生スルメイカ10年で最多 函館魚市場取扱量162トン 小型船「釣り漁」好調 価格低く 北海道新聞デジタル ｜ 場所: 函館 / 魚種: スルメイカ（Google ニュース（北海道 釣り））</description>
+      <category>Google ニュース（北海道 釣り）</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>スルメイカ</fog:species>
     </item>
     <item>
       <title>浦幌のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
@@ -211,6 +223,24 @@
       <title>63 HIT フルさん さん 2026-12-02 16:30 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 何とか反応はあるが渋い 詳細ページ →</title>
       <link>https://www.yamaria.com/catches/1331165</link>
       <guid isPermaLink="true">https://www.yamaria.com/catches/1331165</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>30 HIT フルさん さん 2026-12-02 21:05 ツツイカ：100g〜300g 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 ライントラブルのあと当たりが全くなくなり キャストの繰り返し、ラインがゆるくな</title>
+      <link>https://www.yamaria.com/catches/1331455</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1331455</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>24 HIT フルさん さん 2026-12-02 17:59 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 ライントラブルで組み直しタイムロスようやくキャッチ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1331454</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1331454</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
       <description>魚種: イカ（エギCOM 北海道）</description>
       <category>エギCOM 北海道</category>
@@ -1316,6 +1346,14 @@
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMihwFBVV95cUxNVERTdm04QjRYeFhxOFl3cDlOQWJIcThmS1dRUDJmY1Nfd1p6Q01WM05HTnpQeWt1aThhbVQ2b1diVUp1T2FYZ090LS1zdmJNZDdnbTMyck4zNTNTQ2VuLTZnaXJXQzdORDNDWGR4UUVJQlFhcTJnZkEwd2FrSThlU0FLWE1sckU?oc=5</guid>
       <pubDate>Mon, 23 Nov 2026 11:50:00 +0000</pubDate>
       <description>「釣り人が海に落ち浮いている」釣り人の男性（28）が死亡 北海道・上ノ国町（2026年11月23日掲載）｜STV NEWS NNN 日テレNEWS NNN（Google ニュース（北海道 釣り））</description>
+      <category>Google ニュース（北海道 釣り）</category>
+    </item>
+    <item>
+      <title>「釣り人が海に落ち浮いている」釣り人の男性（28）が死亡 北海道・上ノ国町（2026年11月23日掲載） - 日テレNEWS NNN</title>
+      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE1KR29UWUc2RXRLbGstM1hvYWxLMngyWGtuQUJYU1RnWWJNb3dYN3NrU0hwcDh1SjhpVGRfekhUMHNCTW1GaUxHX191eV9TUDk2UDdMcEwwbnI4cnU4d21uVkU4dlBpSUtydF9mLVFPUlRFWWd0b1pvOGtxNUpKR2c?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMif0FVX3lxTE1KR29UWUc2RXRLbGstM1hvYWxLMngyWGtuQUJYU1RnWWJNb3dYN3NrU0hwcDh1SjhpVGRfekhUMHNCTW1GaUxHX191eV9TUDk2UDdMcEwwbnI4cnU4d21uVkU4dlBpSUtydF9mLVFPUlRFWWd0b1pvOGtxNUpKR2c?oc=5</guid>
+      <pubDate>Mon, 23 Nov 2026 11:50:00 +0000</pubDate>
+      <description>「釣り人が海に落ち浮いている」釣り人の男性（28）が死亡 北海道・上ノ国町（2026年11月23日掲載） 日テレNEWS NNN（Google ニュース（北海道 釣り））</description>
       <category>Google ニュース（北海道 釣り）</category>
     </item>
     <item>
@@ -2732,6 +2770,17 @@
       <fog:lat>41.76870</fog:lat>
       <fog:lon>140.72900</fog:lon>
       <fog:species>カジカ</fog:species>
+    </item>
+    <item>
+      <title>釣り中に海中転落か「黒のダウンを着た男性が浮いている」目撃者が119番通報、50代～60代くらいの男性死亡 北海道石狩市 - TBS NEWS DIG</title>
+      <link>https://news.google.com/rss/articles/CBMic0FVX3lxTE1vMmJYN3hqVVdlRjZXVVd5YlliZkRGZE1mTWVISTJqTGhLaGt1UE1RaUZCV0N6NmgzdXpONnZmU0tFYlVQZzdLRGhxSWY3MUM3RjRKUG9mSDBlc1VTYnN1S1ZLNjl4SDVZd2kyNFRudmFMNDg?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMic0FVX3lxTE1vMmJYN3hqVVdlRjZXVVd5YlliZkRGZE1mTWVISTJqTGhLaGt1UE1RaUZCV0N6NmgzdXpONnZmU0tFYlVQZzdLRGhxSWY3MUM3RjRKUG9mSDBlc1VTYnN1S1ZLNjl4SDVZd2kyNFRudmFMNDg?oc=5</guid>
+      <pubDate>Sun, 15 Nov 2026 08:00:00 +0000</pubDate>
+      <description>釣り中に海中転落か「黒のダウンを着た男性が浮いている」目撃者が119番通報、50代～60代くらいの男性死亡 北海道石狩市 TBS NEWS DIG ｜ 場所: 石狩（Google ニュース（北海道 釣り））</description>
+      <category>Google ニュース（北海道 釣り）</category>
+      <fog:place>石狩</fog:place>
+      <fog:lat>43.17100</fog:lat>
+      <fog:lon>141.31500</fog:lon>
     </item>
     <item>
       <title>近くに釣り竿が・・・石狩湾新港に浮いていた男性の死亡を確認 釣り人が海中転落したか - Yahoo!ニュース</title>
@@ -5090,6 +5139,18 @@
       <fog:lon>144.28610</fog:lon>
     </item>
     <item>
+      <title>生鮮スルメイカ取扱量１０月１２０トン 今季月別で最多 小型釣り漁けん引【函館】 - 北海道ニュースリンク</title>
+      <link>https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNSjNmOTg0QWdMcktGdHRWdVZiZ3NOaXZqcGhIQ0hFSU9FekFRTHhpakJJaFdobGh0WGgzOGoyd2h6WUlJQnlQZ0RoMG8?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNSjNmOTg0QWdMcktGdHRWdVZiZ3NOaXZqcGhIQ0hFSU9FekFRTHhpakJJaFdobGh0WGgzOGoyd2h6WUlJQnlQZ0RoMG8?oc=5</guid>
+      <pubDate>Thu, 05 Nov 2026 08:00:00 +0000</pubDate>
+      <description>生鮮スルメイカ取扱量１０月１２０トン 今季月別で最多 小型釣り漁けん引【函館】 北海道ニュースリンク ｜ 場所: 函館 / 魚種: スルメイカ（Google ニュース（函館 釣り））</description>
+      <category>Google ニュース（函館 釣り）</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>スルメイカ</fog:species>
+    </item>
+    <item>
       <title>『Mスペース』さらにお求めやすくなった ”新価格”</title>
       <link>https://fishland.jp/2026/11/%e3%80%8em%e3%82%b9%e3%83%9a%e3%83%bc%e3%82%b9%e3%80%8f%e3%81%95%e3%82%89%e3%81%ab%e3%81%8a%e6%b1%82%e3%82%81%e3%82%84%e3%81%99%e3%81%8f%e3%81%aa%e3%81%a3%e3%81%9f-%e6%96%b0%e4%be%a1%e6%a0%bc/</link>
       <guid isPermaLink="true">https://fishland.jp/2026/11/%e3%80%8em%e3%82%b9%e3%83%9a%e3%83%bc%e3%82%b9%e3%80%8f%e3%81%95%e3%82%89%e3%81%ab%e3%81%8a%e6%b1%82%e3%82%81%e3%82%84%e3%81%99%e3%81%8f%e3%81%aa%e3%81%a3%e3%81%9f-%e6%96%b0%e4%be%a1%e6%a0%bc/</guid>
@@ -6613,6 +6674,14 @@
       <fog:lon>141.00000</fog:lon>
     </item>
     <item>
+      <title>【クマ出没】車に連続で突進「パニックになった」ドラレコが記録した衝突の一部始終 運転手が当時の恐怖を証言 近くには釣りスポット 警察が注意呼びかけ 北海道美深町 - TBS NEWS DIG</title>
+      <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE92aUtaaC1PV1NCN2dhN1JWSE5vSEZ2d04yS290T2pVNVFFUnlpWlBhNWVkTU5sS0xaOUNETm5yckphenBOMzBMZ09nd29BS2lhdzVrSm54dkF1QQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiWkFVX3lxTE92aUtaaC1PV1NCN2dhN1JWSE5vSEZ2d04yS290T2pVNVFFUnlpWlBhNWVkTU5sS0xaOUNETm5yckphenBOMzBMZ09nd29BS2lhdzVrSm54dkF1QQ?oc=5</guid>
+      <pubDate>Wed, 30 Sep 2026 07:00:00 +0000</pubDate>
+      <description>【クマ出没】車に連続で突進「パニックになった」ドラレコが記録した衝突の一部始終 運転手が当時の恐怖を証言 近くには釣りスポット 警察が注意呼びかけ 北海道美深町 TBS NEWS DIG（Google ニュース（北海道 釣り））</description>
+      <category>Google ニュース（北海道 釣り）</category>
+    </item>
+    <item>
       <title>北海道籍小型いか釣り漁船の検挙（禁止区域内操業）について - 山口県ホームページ トップページ</title>
       <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QTEJ6VWZJZVYtYkFfZ3lGSnNNVnpISnM2RTFpVDFJZXV1ZnVndzRvUVZBVVdMeGRNampxUDZma09zdm5iREtpYVk0NXlYdGc3amt2MW00X3FiTTF1R0pz?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QTEJ6VWZJZVYtYkFfZ3lGSnNNVnpISnM2RTFpVDFJZXV1ZnVndzRvUVZBVVdMeGRNampxUDZma09zdm5iREtpYVk0NXlYdGc3amt2MW00X3FiTTF1R0pz?oc=5</guid>
@@ -7318,18 +7387,6 @@
       <fog:species>サケ</fog:species>
     </item>
     <item>
-      <title>【函館】スルメイカ漁解禁も「イカがいないので、もう帰る」価格は20年前と比べて約4倍に高騰 専門家が指摘する不漁の要因 - TBS NEWS DIG</title>
-      <link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmdUVtUEJzQlQwUTJyazBSZ3duOERMeTBMVkE5eWpxblZMMGRkMzlqNklnZ0FDWFZjTklSSnlwTHJ4LWdLRTRlSnU3enFZWDJOMFZKZDlnVjBONWJVU1lHczNtcTFDV1k?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmdUVtUEJzQlQwUTJyazBSZ3duOERMeTBMVkE5eWpxblZMMGRkMzlqNklnZ0FDWFZjTklSSnlwTHJ4LWdLRTRlSnU3enFZWDJOMFZKZDlnVjBONWJVU1lHczNtcTFDV1k?oc=5</guid>
-      <pubDate>Mon, 01 Jun 2026 07:00:00 +0000</pubDate>
-      <description>【函館】スルメイカ漁解禁も「イカがいないので、もう帰る」価格は20年前と比べて約4倍に高騰 専門家が指摘する不漁の要因 TBS NEWS DIG ｜ 場所: 函館 / 魚種: スルメイカ・イカ（Google ニュース（函館 釣り））</description>
-      <category>Google ニュース（函館 釣り）</category>
-      <fog:place>函館</fog:place>
-      <fog:lat>41.76870</fog:lat>
-      <fog:lon>140.72900</fog:lon>
-      <fog:species>スルメイカ・イカ</fog:species>
-    </item>
-    <item>
       <title>釣らない釣りクラブ、人脈「釣れた」 江差で転勤族ら活動 交流人口創出に貢献 - 北海道新聞デジタル</title>
       <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdVN5NlplcTZRd1NDTndKNWpnZGlYX3Z6SFB3Q1RWT3pwOFpaQUNBd0Jlb0JFN0dQZzBuQzQ2VWNDZG5LTTQ2Z0RPa1BZRmZfS3hkNnJETDk4QW1CellmWk5ueHdGd0dJbGRkaHFsOVJGUTNLWngyNDlnY3RRbXBFaVhESmxMejZT?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdVN5NlplcTZRd1NDTndKNWpnZGlYX3Z6SFB3Q1RWT3pwOFpaQUNBd0Jlb0JFN0dQZzBuQzQ2VWNDZG5LTTQ2Z0RPa1BZRmZfS3hkNnJETDk4QW1CellmWk5ueHdGd0dJbGRkaHFsOVJGUTNLWngyNDlnY3RRbXBFaVhESmxMejZT?oc=5</guid>
@@ -7748,6 +7805,17 @@
       <description>北海道・出来澗海岸 ヒラメ60ｃｍヒット 日刊スポーツ ｜ 魚種: ヒラメ（Google ニュース（鹿部 釣り））</description>
       <category>Google ニュース（鹿部 釣り）</category>
       <fog:species>ヒラメ</fog:species>
+    </item>
+    <item>
+      <title>北海道・木直漁港 タカノハ最盛期 - 日刊スポーツ</title>
+      <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxQXy0tTWstQWk5X1FWLWIwNklYb2xBbDJOQXRhMENtSUgtMjRPN05SbnBxZ1FMR3d1bUo2YWdEV2lIb0h2ZmNRMVhwVlVJekRmQWE3dnRQWVBtYk5BNm9nQTc4T2ZYQlU3cTFVRUFlMzNxRzUyd0hTdS1nSTlWMUJTbmpWaV8xZw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMihgFBVV95cUxQXy0tTWstQWk5X1FWLWIwNklYb2xBbDJOQXRhMENtSUgtMjRPN05SbnBxZ1FMR3d1bUo2YWdEV2lIb0h2ZmNRMVhwVlVJekRmQWE3dnRQWVBtYk5BNm9nQTc4T2ZYQlU3cTFVRUFlMzNxRzUyd0hTdS1nSTlWMUJTbmpWaV8xZw?oc=5</guid>
+      <pubDate>Wed, 24 Nov 2010 08:00:00 +0000</pubDate>
+      <description>北海道・木直漁港 タカノハ最盛期 日刊スポーツ ｜ 場所: 木直漁港（Google ニュース（鹿部 釣り））</description>
+      <category>Google ニュース（鹿部 釣り）</category>
+      <fog:place>木直漁港</fog:place>
+      <fog:lat>41.88700</fog:lat>
+      <fog:lon>141.06802</fog:lon>
     </item>
     <item>
       <title>北海道・鹿部漁港でアブラコ50センチ - 日刊スポーツ</title>

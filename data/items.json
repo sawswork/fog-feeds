@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T23:57:01.058188+09:00",
+ "updatedAt": "2026-12-05T07:33:16.727799+09:00",
  "stats": [
   {
    "source": "Google ニュース（北海道 釣果）",
@@ -10,20 +10,20 @@
   {
    "source": "Google ニュース（北海道 釣り）",
    "status": "OK",
-   "links": 54,
-   "new": 27
+   "links": 100,
+   "new": 30
   },
   {
    "source": "Google ニュース（函館 釣り）",
    "status": "OK",
-   "links": 41,
+   "links": 76,
    "new": 30
   },
   {
    "source": "Google ニュース（道南 釣果）",
    "status": "OK",
-   "links": 24,
-   "new": 3
+   "links": 40,
+   "new": 6
   },
   {
    "source": "FISHLAND（道内全店）",
@@ -35,7 +35,7 @@
    "source": "みんなの北海道釣り情報",
    "status": "OK",
    "links": 30,
-   "new": 1
+   "new": 0
   },
   {
    "source": "フィッシングショップ・インパクト（ブログ）",
@@ -47,7 +47,7 @@
    "source": "エギCOM 北海道",
    "status": "OK",
    "links": 8,
-   "new": 0
+   "new": 2
   },
   {
    "source": "エギCOM 函館",
@@ -59,7 +59,7 @@
    "source": "タックルベリー函館店",
    "status": "OK",
    "links": 6,
-   "new": 1
+   "new": 0
   },
   {
    "source": "TSURINEWS",
@@ -118,26 +118,26 @@
   {
    "source": "Google ニュース（噴火湾 釣り）",
    "status": "OK",
-   "links": 32,
-   "new": 21
+   "links": 56,
+   "new": 17
   },
   {
    "source": "Google ニュース（鹿部 釣り）",
    "status": "OK",
-   "links": 10,
-   "new": 0
+   "links": 29,
+   "new": 1
   },
   {
    "source": "Google ニュース（八雲 釣り）",
    "status": "OK",
-   "links": 8,
-   "new": 2
+   "links": 41,
+   "new": 4
   },
   {
    "source": "Google ニュース（森町 釣り）",
    "status": "OK",
-   "links": 14,
-   "new": 4
+   "links": 36,
+   "new": 10
   },
   {
    "source": "Google ニュース（北斗市 釣り）",
@@ -149,7 +149,7 @@
    "source": "Google ニュース（松前 江差 釣り）",
    "status": "OK",
    "links": 63,
-   "new": 7
+   "new": 5
   }
  ],
  "items": [
@@ -180,6 +180,21 @@
    ],
    "hakodate": false,
    "firstSeen": "2026-11-07T22:10:29.321923+09:00"
+  },
+  {
+   "title": "11月生スルメイカ10年で最多 函館魚市場取扱量162トン 小型船「釣り漁」好調 価格低く - 北海道新聞デジタル",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBubllxWnJNZkVuelFkbXlpWnFBcFlZVTBXX1lZcU8wWDY4N0JtYzFSZ3c4dDh3TS1WMnA3c05uY3Uxb2t5emxKZVQ3OW53UHhnMGxDVmhUZFBCZw?oc=5",
+   "summary": "11月生スルメイカ10年で最多 函館魚市場取扱量162トン 小型船「釣り漁」好調 価格低く 北海道新聞デジタル",
+   "date": "2026-12-04T19:00:00+00:00",
+   "source": "Google ニュース（北海道 釣り）",
+   "places": [
+    "函館"
+   ],
+   "species": [
+    "スルメイカ"
+   ],
+   "hakodate": true,
+   "firstSeen": "2026-12-05T07:33:16.727799+09:00"
   },
   {
    "title": "浦幌のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！",
@@ -464,6 +479,32 @@
    ],
    "hakodate": false,
    "firstSeen": "2026-12-04T13:26:13.851347+09:00"
+  },
+  {
+   "title": "30 HIT フルさん さん 2026-12-02 21:05 ツツイカ：100g〜300g 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 ライントラブルのあと当たりが全くなくなり キャストの繰り返し、ラインがゆるくな",
+   "link": "https://www.yamaria.com/catches/1331455",
+   "summary": "",
+   "date": "2026-12-02T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-05T07:33:16.727799+09:00"
+  },
+  {
+   "title": "24 HIT フルさん さん 2026-12-02 17:59 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 ライントラブルで組み直しタイムロスようやくキャッチ 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1331454",
+   "summary": "",
+   "date": "2026-12-02T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-05T07:33:16.727799+09:00"
   },
   {
    "title": "浦河のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！",
@@ -2058,6 +2099,17 @@
    "species": [],
    "hakodate": false,
    "firstSeen": "2026-11-25T17:43:50.917609+09:00"
+  },
+  {
+   "title": "「釣り人が海に落ち浮いている」釣り人の男性（28）が死亡 北海道・上ノ国町（2026年11月23日掲載） - 日テレNEWS NNN",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KR29UWUc2RXRLbGstM1hvYWxLMngyWGtuQUJYU1RnWWJNb3dYN3NrU0hwcDh1SjhpVGRfekhUMHNCTW1GaUxHX191eV9TUDk2UDdMcEwwbnI4cnU4d21uVkU4dlBpSUtydF9mLVFPUlRFWWd0b1pvOGtxNUpKR2c?oc=5",
+   "summary": "「釣り人が海に落ち浮いている」釣り人の男性（28）が死亡 北海道・上ノ国町（2026年11月23日掲載） 日テレNEWS NNN",
+   "date": "2026-11-23T11:50:00+00:00",
+   "source": "Google ニュース（北海道 釣り）",
+   "places": [],
+   "species": [],
+   "hakodate": false,
+   "firstSeen": "2026-12-05T07:33:16.727799+09:00"
   },
   {
    "title": "釣り中に海中転落か 上ノ国で男性死亡 - 北海道新聞デジタル",
@@ -4068,6 +4120,19 @@
    ],
    "hakodate": true,
    "firstSeen": "2026-12-04T13:26:13.851347+09:00"
+  },
+  {
+   "title": "釣り中に海中転落か「黒のダウンを着た男性が浮いている」目撃者が119番通報、50代～60代くらいの男性死亡 北海道石狩市 - TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vMmJYN3hqVVdlRjZXVVd5YlliZkRGZE1mTWVISTJqTGhLaGt1UE1RaUZCV0N6NmgzdXpONnZmU0tFYlVQZzdLRGhxSWY3MUM3RjRKUG9mSDBlc1VTYnN1S1ZLNjl4SDVZd2kyNFRudmFMNDg?oc=5",
+   "summary": "釣り中に海中転落か「黒のダウンを着た男性が浮いている」目撃者が119番通報、50代～60代くらいの男性死亡 北海道石狩市 TBS NEWS DIG",
+   "date": "2026-11-15T08:00:00+00:00",
+   "source": "Google ニュース（北海道 釣り）",
+   "places": [
+    "石狩"
+   ],
+   "species": [],
+   "hakodate": false,
+   "firstSeen": "2026-12-05T07:33:16.727799+09:00"
   },
   {
    "title": "近くに釣り竿が・・・石狩湾新港に浮いていた男性の死亡を確認 釣り人が海中転落したか - Yahoo!ニュース",
@@ -7325,6 +7390,21 @@
    "firstSeen": "2026-11-25T08:56:10.503520+09:00"
   },
   {
+   "title": "生鮮スルメイカ取扱量１０月１２０トン 今季月別で最多 小型釣り漁けん引【函館】 - 北海道ニュースリンク",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNSjNmOTg0QWdMcktGdHRWdVZiZ3NOaXZqcGhIQ0hFSU9FekFRTHhpakJJaFdobGh0WGgzOGoyd2h6WUlJQnlQZ0RoMG8?oc=5",
+   "summary": "生鮮スルメイカ取扱量１０月１２０トン 今季月別で最多 小型釣り漁けん引【函館】 北海道ニュースリンク",
+   "date": "2026-11-05T08:00:00+00:00",
+   "source": "Google ニュース（函館 釣り）",
+   "places": [
+    "函館"
+   ],
+   "species": [
+    "スルメイカ"
+   ],
+   "hakodate": true,
+   "firstSeen": "2026-12-05T07:33:16.727799+09:00"
+  },
+  {
    "title": "『Mスペース』さらにお求めやすくなった ”新価格”",
    "link": "https://fishland.jp/2026/11/%e3%80%8em%e3%82%b9%e3%83%9a%e3%83%bc%e3%82%b9%e3%80%8f%e3%81%95%e3%82%89%e3%81%ab%e3%81%8a%e6%b1%82%e3%82%81%e3%82%84%e3%81%99%e3%81%8f%e3%81%aa%e3%81%a3%e3%81%9f-%e6%96%b0%e4%be%a1%e6%a0%bc/",
    "summary": "いつもご覧いただきありがとうございます。 2階アウトドアフロアからのご案内です。 『M SPACE』 Mスペースはテント、寝袋、チェアやテーブル、焚火台、クーラーなどのキャンプギアから釣具まで展開するフィッシュランドのプライベートブランドです。 コスパが良く使いやすい製品が多いのですが、さらにお求めやすい価格で提供させていただきます。 期間は11月6日から11月16日まで。 （※7日はフィッシュランドポイント5倍） フロア中央部にて展示中。 赤い“新価格”のPOPが目印です。 お気軽にお手にとってご覧くださいね。 皆様のお越しをスタッフ一同お待ちしております。 #MSPACE #Mスペース #…",
@@ -9417,6 +9497,17 @@
    "firstSeen": "2026-12-01T14:50:59.492089+09:00"
   },
   {
+   "title": "【クマ出没】車に連続で突進「パニックになった」ドラレコが記録した衝突の一部始終 運転手が当時の恐怖を証言 近くには釣りスポット 警察が注意呼びかけ 北海道美深町 - TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92aUtaaC1PV1NCN2dhN1JWSE5vSEZ2d04yS290T2pVNVFFUnlpWlBhNWVkTU5sS0xaOUNETm5yckphenBOMzBMZ09nd29BS2lhdzVrSm54dkF1QQ?oc=5",
+   "summary": "【クマ出没】車に連続で突進「パニックになった」ドラレコが記録した衝突の一部始終 運転手が当時の恐怖を証言 近くには釣りスポット 警察が注意呼びかけ 北海道美深町 TBS NEWS DIG",
+   "date": "2026-09-30T07:00:00+00:00",
+   "source": "Google ニュース（北海道 釣り）",
+   "places": [],
+   "species": [],
+   "hakodate": false,
+   "firstSeen": "2026-12-05T07:33:16.727799+09:00"
+  },
+  {
    "title": "北海道籍小型いか釣り漁船の検挙（禁止区域内操業）について - 山口県ホームページ トップページ",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QTEJ6VWZJZVYtYkFfZ3lGSnNNVnpISnM2RTFpVDFJZXV1ZnVndzRvUVZBVVdMeGRNampxUDZma09zdm5iREtpYVk0NXlYdGc3amt2MW00X3FiTTF1R0pz?oc=5",
    "summary": "北海道籍小型いか釣り漁船の検挙（禁止区域内操業）について 山口県ホームページ トップページ",
@@ -10337,22 +10428,6 @@
    "firstSeen": "2026-11-05T12:56:58.716106+09:00"
   },
   {
-   "title": "【函館】スルメイカ漁解禁も「イカがいないので、もう帰る」価格は20年前と比べて約4倍に高騰 専門家が指摘する不漁の要因 - TBS NEWS DIG",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmdUVtUEJzQlQwUTJyazBSZ3duOERMeTBMVkE5eWpxblZMMGRkMzlqNklnZ0FDWFZjTklSSnlwTHJ4LWdLRTRlSnU3enFZWDJOMFZKZDlnVjBONWJVU1lHczNtcTFDV1k?oc=5",
-   "summary": "【函館】スルメイカ漁解禁も「イカがいないので、もう帰る」価格は20年前と比べて約4倍に高騰 専門家が指摘する不漁の要因 TBS NEWS DIG",
-   "date": "2026-06-01T07:00:00+00:00",
-   "source": "Google ニュース（函館 釣り）",
-   "places": [
-    "函館"
-   ],
-   "species": [
-    "スルメイカ",
-    "イカ"
-   ],
-   "hakodate": true,
-   "firstSeen": "2026-11-24T11:16:13.742448+09:00"
-  },
-  {
    "title": "釣らない釣りクラブ、人脈「釣れた」 江差で転勤族ら活動 交流人口創出に貢献 - 北海道新聞デジタル",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdVN5NlplcTZRd1NDTndKNWpnZGlYX3Z6SFB3Q1RWT3pwOFpaQUNBd0Jlb0JFN0dQZzBuQzQ2VWNDZG5LTTQ2Z0RPa1BZRmZfS3hkNnJETDk4QW1CellmWk5ueHdGd0dJbGRkaHFsOVJGUTNLWngyNDlnY3RRbXBFaVhESmxMejZT?oc=5",
    "summary": "釣らない釣りクラブ、人脈「釣れた」 江差で転勤族ら活動 交流人口創出に貢献 北海道新聞デジタル",
@@ -10887,6 +10962,19 @@
    ],
    "hakodate": true,
    "firstSeen": "2026-11-05T13:15:28.807938+09:00"
+  },
+  {
+   "title": "北海道・木直漁港 タカノハ最盛期 - 日刊スポーツ",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQXy0tTWstQWk5X1FWLWIwNklYb2xBbDJOQXRhMENtSUgtMjRPN05SbnBxZ1FMR3d1bUo2YWdEV2lIb0h2ZmNRMVhwVlVJekRmQWE3dnRQWVBtYk5BNm9nQTc4T2ZYQlU3cTFVRUFlMzNxRzUyd0hTdS1nSTlWMUJTbmpWaV8xZw?oc=5",
+   "summary": "北海道・木直漁港 タカノハ最盛期 日刊スポーツ",
+   "date": "2010-11-24T08:00:00+00:00",
+   "source": "Google ニュース（鹿部 釣り）",
+   "places": [
+    "木直漁港"
+   ],
+   "species": [],
+   "hakodate": true,
+   "firstSeen": "2026-12-05T07:33:16.727799+09:00"
   },
   {
    "title": "北海道・鹿部漁港でアブラコ50センチ - 日刊スポーツ",

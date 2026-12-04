@@ -4,7 +4,19 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Fri, 04 Dec 2026 23:57:01 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:33:16 +0900</lastBuildDate>
+    <item>
+      <title>11月生スルメイカ10年で最多 函館魚市場取扱量162トン 小型船「釣り漁」好調 価格低く - 北海道新聞デジタル</title>
+      <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTFBubllxWnJNZkVuelFkbXlpWnFBcFlZVTBXX1lZcU8wWDY4N0JtYzFSZ3c4dDh3TS1WMnA3c05uY3Uxb2t5emxKZVQ3OW53UHhnMGxDVmhUZFBCZw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiWkFVX3lxTFBubllxWnJNZkVuelFkbXlpWnFBcFlZVTBXX1lZcU8wWDY4N0JtYzFSZ3c4dDh3TS1WMnA3c05uY3Uxb2t5emxKZVQ3OW53UHhnMGxDVmhUZFBCZw?oc=5</guid>
+      <pubDate>Fri, 04 Dec 2026 19:00:00 +0000</pubDate>
+      <description>11月生スルメイカ10年で最多 函館魚市場取扱量162トン 小型船「釣り漁」好調 価格低く 北海道新聞デジタル ｜ 場所: 函館 / 魚種: スルメイカ（Google ニュース（北海道 釣り））</description>
+      <category>Google ニュース（北海道 釣り）</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>スルメイカ</fog:species>
+    </item>
     <item>
       <title>2026/12/04 △▲△ブラックフライデーセール！！△▲△</title>
       <link>https://www.tackleberry.co.jp/shop/30011066/2026/12/04/%e2%96%b3%e2%96%b2%e2%96%b3%e3%83%96%e3%83%a9%e3%83%83%e3%82%af%e3%83%95%e3%83%a9%e3%82%a4%e3%83%87%e3%83%bc%e3%82%bb%e3%83%bc%e3%83%ab%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3-6/</link>
@@ -1097,6 +1109,18 @@
       <fog:species>ヒラメ</fog:species>
     </item>
     <item>
+      <title>生鮮スルメイカ取扱量１０月１２０トン 今季月別で最多 小型釣り漁けん引【函館】 - 北海道ニュースリンク</title>
+      <link>https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNSjNmOTg0QWdMcktGdHRWdVZiZ3NOaXZqcGhIQ0hFSU9FekFRTHhpakJJaFdobGh0WGgzOGoyd2h6WUlJQnlQZ0RoMG8?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNSjNmOTg0QWdMcktGdHRWdVZiZ3NOaXZqcGhIQ0hFSU9FekFRTHhpakJJaFdobGh0WGgzOGoyd2h6WUlJQnlQZ0RoMG8?oc=5</guid>
+      <pubDate>Thu, 05 Nov 2026 08:00:00 +0000</pubDate>
+      <description>生鮮スルメイカ取扱量１０月１２０トン 今季月別で最多 小型釣り漁けん引【函館】 北海道ニュースリンク ｜ 場所: 函館 / 魚種: スルメイカ（Google ニュース（函館 釣り））</description>
+      <category>Google ニュース（函館 釣り）</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>スルメイカ</fog:species>
+    </item>
+    <item>
       <title>シマノ FS-060Q を買いました｜ラジアルスパイクはピン8本の「堤防用」。磯・船との履き分けも整理</title>
       <link>https://xn--nbkzd3exd059r6ngg8p23x0w5ekjd.com/shimano-fs060q-radial-spike/</link>
       <guid isPermaLink="true">https://xn--nbkzd3exd059r6ngg8p23x0w5ekjd.com/shimano-fs060q-radial-spike/</guid>
@@ -2016,18 +2040,6 @@
       <fog:species>サバ・ヤリイカ・アブラコ</fog:species>
     </item>
     <item>
-      <title>【函館】スルメイカ漁解禁も「イカがいないので、もう帰る」価格は20年前と比べて約4倍に高騰 専門家が指摘する不漁の要因 - TBS NEWS DIG</title>
-      <link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmdUVtUEJzQlQwUTJyazBSZ3duOERMeTBMVkE5eWpxblZMMGRkMzlqNklnZ0FDWFZjTklSSnlwTHJ4LWdLRTRlSnU3enFZWDJOMFZKZDlnVjBONWJVU1lHczNtcTFDV1k?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmdUVtUEJzQlQwUTJyazBSZ3duOERMeTBMVkE5eWpxblZMMGRkMzlqNklnZ0FDWFZjTklSSnlwTHJ4LWdLRTRlSnU3enFZWDJOMFZKZDlnVjBONWJVU1lHczNtcTFDV1k?oc=5</guid>
-      <pubDate>Mon, 01 Jun 2026 07:00:00 +0000</pubDate>
-      <description>【函館】スルメイカ漁解禁も「イカがいないので、もう帰る」価格は20年前と比べて約4倍に高騰 専門家が指摘する不漁の要因 TBS NEWS DIG ｜ 場所: 函館 / 魚種: スルメイカ・イカ（Google ニュース（函館 釣り））</description>
-      <category>Google ニュース（函館 釣り）</category>
-      <fog:place>函館</fog:place>
-      <fog:lat>41.76870</fog:lat>
-      <fog:lon>140.72900</fog:lon>
-      <fog:species>スルメイカ・イカ</fog:species>
-    </item>
-    <item>
       <title>釣らない釣りクラブ、人脈「釣れた」 江差で転勤族ら活動 交流人口創出に貢献 - 北海道新聞デジタル</title>
       <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdVN5NlplcTZRd1NDTndKNWpnZGlYX3Z6SFB3Q1RWT3pwOFpaQUNBd0Jlb0JFN0dQZzBuQzQ2VWNDZG5LTTQ2Z0RPa1BZRmZfS3hkNnJETDk4QW1CellmWk5ueHdGd0dJbGRkaHFsOVJGUTNLWngyNDlnY3RRbXBFaVhESmxMejZT?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdVN5NlplcTZRd1NDTndKNWpnZGlYX3Z6SFB3Q1RWT3pwOFpaQUNBd0Jlb0JFN0dQZzBuQzQ2VWNDZG5LTTQ2Z0RPa1BZRmZfS3hkNnJETDk4QW1CellmWk5ueHdGd0dJbGRkaHFsOVJGUTNLWngyNDlnY3RRbXBFaVhESmxMejZT?oc=5</guid>
@@ -2446,6 +2458,17 @@
       <description>北海道・出来澗海岸 ヒラメ60ｃｍヒット 日刊スポーツ ｜ 魚種: ヒラメ（Google ニュース（鹿部 釣り））</description>
       <category>Google ニュース（鹿部 釣り）</category>
       <fog:species>ヒラメ</fog:species>
+    </item>
+    <item>
+      <title>北海道・木直漁港 タカノハ最盛期 - 日刊スポーツ</title>
+      <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxQXy0tTWstQWk5X1FWLWIwNklYb2xBbDJOQXRhMENtSUgtMjRPN05SbnBxZ1FMR3d1bUo2YWdEV2lIb0h2ZmNRMVhwVlVJekRmQWE3dnRQWVBtYk5BNm9nQTc4T2ZYQlU3cTFVRUFlMzNxRzUyd0hTdS1nSTlWMUJTbmpWaV8xZw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMihgFBVV95cUxQXy0tTWstQWk5X1FWLWIwNklYb2xBbDJOQXRhMENtSUgtMjRPN05SbnBxZ1FMR3d1bUo2YWdEV2lIb0h2ZmNRMVhwVlVJekRmQWE3dnRQWVBtYk5BNm9nQTc4T2ZYQlU3cTFVRUFlMzNxRzUyd0hTdS1nSTlWMUJTbmpWaV8xZw?oc=5</guid>
+      <pubDate>Wed, 24 Nov 2010 08:00:00 +0000</pubDate>
+      <description>北海道・木直漁港 タカノハ最盛期 日刊スポーツ ｜ 場所: 木直漁港（Google ニュース（鹿部 釣り））</description>
+      <category>Google ニュース（鹿部 釣り）</category>
+      <fog:place>木直漁港</fog:place>
+      <fog:lat>41.88700</fog:lat>
+      <fog:lon>141.06802</fog:lon>
     </item>
     <item>
       <title>北海道・鹿部漁港でアブラコ50センチ - 日刊スポーツ</title>
