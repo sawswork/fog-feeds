@@ -4,7 +4,7 @@
     <title>北海道の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>北海道全域の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Fri, 04 Dec 2026 13:26:13 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:57:01 +0900</lastBuildDate>
     <item>
       <title>1月に今釣れるおすすめの魚！ワカサギ・チカ・ホッケなど</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/06/073309</link>
@@ -24,6 +24,17 @@
       <fog:species>チカ・ホッケ</fog:species>
     </item>
     <item>
+      <title>浦幌のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/04/180000</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/04/180000</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 +0900</pubDate>
+      <description>※2026年12月に公開しました。ポイントの立入可否やルールは変わることがあるため、出かける前に最新情報の確認をお願いします。 浦幌町は、十勝地方の東部、太平洋に面した町です。厚内漁港を中心に、浦幌川や厚内エリアの海岸まで、投げ釣りとサビキで楽しめるポイントがあります。浦幌港・十勝港方面へもアクセスしやすく、近隣の釣り場とあわせて楽しめるエリアです。この記事では、12月に釣れる魚と時期、釣り方・仕掛け、注意点をわかりやすくまとめます。 浦幌町の厚内漁港を中心とした釣り場の見方 浦幌の釣り場は、厚内漁港の堤防や岸壁が中心です。港内は足場がよく、ファミリーや初心者でも竿を出しやすい場所があります。一方で、漁港は漁業の作業場でもあるため、作業の妨げになる場所や立入禁止の表示がある場所には入らないのが基本です。堤防の先端など、立入禁止の表示がある場所には入らないようにしましょう。港の外側の海岸では… ｜ 場所: 厚内漁港・十勝港・浦幌・十勝（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:place>厚内漁港</fog:place>
+      <fog:lat>42.80333</fog:lat>
+      <fog:lon>143.82167</fog:lon>
+    </item>
+    <item>
       <title>豊頃のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/12/04/120000</link>
       <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/04/120000</guid>
@@ -34,6 +45,17 @@
       <fog:lat>42.70875</fog:lat>
       <fog:lon>143.69408</fog:lon>
       <fog:species>サケ</fog:species>
+    </item>
+    <item>
+      <title>2026/12/04 △▲△ブラックフライデーセール！！△▲△</title>
+      <link>https://www.tackleberry.co.jp/shop/30011066/2026/12/04/%e2%96%b3%e2%96%b2%e2%96%b3%e3%83%96%e3%83%a9%e3%83%83%e3%82%af%e3%83%95%e3%83%a9%e3%82%a4%e3%83%87%e3%83%bc%e3%82%bb%e3%83%bc%e3%83%ab%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3-6/</link>
+      <guid isPermaLink="true">https://www.tackleberry.co.jp/shop/30011066/2026/12/04/%e2%96%b3%e2%96%b2%e2%96%b3%e3%83%96%e3%83%a9%e3%83%83%e3%82%af%e3%83%95%e3%83%a9%e3%82%a4%e3%83%87%e3%83%bc%e3%82%bb%e3%83%bc%e3%83%ab%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3-6/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+      <description>Just another 釣具の販売｜中古釣具オークション、高価買取、通販【タックルベリー】サイト site ｜ 場所: 函館（タックルベリー函館店）</description>
+      <category>タックルベリー函館店</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
     </item>
     <item>
       <title>沖根スタート！５０クラスも</title>
