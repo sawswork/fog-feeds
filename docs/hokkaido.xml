@@ -4,7 +4,7 @@
     <title>北海道の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>北海道全域の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Sat, 05 Dec 2026 07:33:16 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:55:43 +0900</lastBuildDate>
     <item>
       <title>1月に今釣れるおすすめの魚！ワカサギ・チカ・ホッケなど</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/06/073309</link>
@@ -22,6 +22,26 @@
       <description>1月の北海道は、一年で最も寒さが厳しい時期です。雪と氷に覆われた景色の中でも、釣りの楽しみはしっかりあります。氷上でのワカサギ釣りが本番を迎え、港ではチカやホッケの数釣りも楽しめる季節です。 この記事では、1月に北海道で今釣れるおすすめの魚を5つ紹介します。極寒の中での釣りになるので、防寒と安全にしっかり気をつけて、真冬の釣りを楽しみましょう。 1月に今釣れる魚！ ワカサギ （写真はイメージです） ワカサギは、1月の氷上釣りシーズン本番の主役です。氷に穴を開けて狙うワカサギ釣りは、北海道の冬ならではの楽しみで、群れに当たればたくさんの釣果が期待できます。ただし、氷上釣りができるのは解禁した場所だけで、氷の厚さや状態は日々変わります。必ず現地の解禁情報と氷の状態を確認してから出かけましょう。詳しくは、こちらのワカサギ釣りの始め方ガイドも参考にしてください。 ワカサギ釣りの始め方｜氷上釣りの道… ｜ 魚種: チカ・ホッケ（みんなの北海道釣り情報）</description>
       <category>みんなの北海道釣り情報</category>
       <fog:species>チカ・ホッケ</fog:species>
+    </item>
+    <item>
+      <title>堤防サビキ釣りの道具一式まとめ｜初心者が最初に揃えるもの全部入り</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/05/120000</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/05/120000</guid>
+      <pubDate>Sat, 05 Dec 2026 12:21:00 +0900</pubDate>
+      <description>※この記事は、北海道の堤防サビキ釣りを始める方向けの道具まとめです。価格や仕様は変わることがあるため、購入前に販売ページでご確認ください。 北海道の堤防では、サビキ釣りでチカやホッケ、サバなどを狙うことができます。サビキ釣りは、仕掛けとエサがそろえば、初めての人でも始めやすい釣り方です。この記事では、最初に揃えたい道具一式を、理由と使いどころ付きでまとめました。 堤防サビキ釣りに必要な道具一覧 竿：サビキ用の竿、または汎用の磯竿・投げ竿 リール：2000〜3000番のスピニングリール 仕掛け：サビキ仕掛け（堤防用） エサ：コマセ用のオキアミなど 天秤・オモリ・カゴなどの小物 ハサミ・バケツ・タオル・ライフジャケットなどの持ち物 まずはこの一式があれば、堤防サビキ釣りを始めることができます。以下で、ひとつずつ見ていきます。 竿とリール 竿は、サビキ釣り専用の竿が扱いやすく、長さは2.4〜3.… ｜ 魚種: チカ・ホッケ・サバ（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:species>チカ・ホッケ・サバ</fog:species>
+    </item>
+    <item>
+      <title>【函館市】大沼公園でわかさぎ釣りがスタート！ 手ぶらで楽しめる２つの釣り場をご紹介 - 地域ニュースサイト号外NET</title>
+      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HVEpfeDBjX1Y3M3FZMi0tdUFPcUFudzdoVHdoeS1aTGtvcVZTYU1hQ0ZmcmVzdzFXdk94bjJhYUVBbTRBLXZWYWtWTW1fRDFORjVQZ3NBRlpqTHVrNW50Yk9GRQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HVEpfeDBjX1Y3M3FZMi0tdUFPcUFudzdoVHdoeS1aTGtvcVZTYU1hQ0ZmcmVzdzFXdk94bjJhYUVBbTRBLXZWYWtWTW1fRDFORjVQZ3NBRlpqTHVrNW50Yk9GRQ?oc=5</guid>
+      <pubDate>Fri, 04 Dec 2026 22:58:31 +0000</pubDate>
+      <description>【函館市】大沼公園でわかさぎ釣りがスタート！ 手ぶらで楽しめる２つの釣り場をご紹介 地域ニュースサイト号外NET ｜ 場所: 函館・大沼（Google ニュース（函館 釣り））</description>
+      <category>Google ニュース（函館 釣り）</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
     </item>
     <item>
       <title>11月生スルメイカ10年で最多 函館魚市場取扱量162トン 小型船「釣り漁」好調 価格低く - 北海道新聞デジタル</title>
@@ -538,6 +558,36 @@
       <title>27 HIT タクポン さん 2026-11-28 17:45 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 居ました！ 詳細ページ →</title>
       <link>https://www.yamaria.com/catches/1331251</link>
       <guid isPermaLink="true">https://www.yamaria.com/catches/1331251</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>34 HIT タクポン さん 2026-11-28 20:01 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 小樽はもう終了と思ってましたが、他の方の投稿を見てまだいけそうなので来てみました。渋</title>
+      <link>https://www.yamaria.com/catches/1331591</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1331591</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
+      <description>場所: 小樽 / 魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:place>小樽</fog:place>
+      <fog:lat>43.19100</fog:lat>
+      <fog:lon>141.00000</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>35 HIT タクポン さん 2026-11-28 19:13 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 当たりが遠いこれも底付近ステイからの巻きでキャッチ！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1331589</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1331589</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>36 HIT タクポン さん 2026-11-28 18:48 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 底付近ネチネチでキャッチ！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1331587</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1331587</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
       <description>魚種: イカ（エギCOM 北海道）</description>
       <category>エギCOM 北海道</category>
@@ -6747,6 +6797,17 @@
       <fog:lon>143.35400</fog:lon>
     </item>
     <item>
+      <title>フィッシュパス、北海道・網走海区の「秋さけ船釣りライセンス制」のデジタル化を支援 - PR TIMES</title>
+      <link>https://news.google.com/rss/articles/CBMiakFVX3lxTE9EYUkwdWY3TGxCUV9kbkJMb1VXV2JIdTF2S3ZsTlBpVnZ0dS1FZ0tJZ09mVVpYX2x6VDlfZWNhYzd4Y0JWc3NQWEh6ZGthOUZXeXNnd2FIZ1plWGZNdy1ITDRSb0djV3dmUkE?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiakFVX3lxTE9EYUkwdWY3TGxCUV9kbkJMb1VXV2JIdTF2S3ZsTlBpVnZ0dS1FZ0tJZ09mVVpYX2x6VDlfZWNhYzd4Y0JWc3NQWEh6ZGthOUZXeXNnd2FIZ1plWGZNdy1ITDRSb0djV3dmUkE?oc=5</guid>
+      <pubDate>Thu, 24 Sep 2026 07:00:00 +0000</pubDate>
+      <description>フィッシュパス、北海道・網走海区の「秋さけ船釣りライセンス制」のデジタル化を支援 PR TIMES ｜ 場所: 網走（Google ニュース（北海道 釣り））</description>
+      <category>Google ニュース（北海道 釣り）</category>
+      <fog:place>網走</fog:place>
+      <fog:lat>44.02100</fog:lat>
+      <fog:lon>144.27300</fog:lon>
+    </item>
+    <item>
       <title>海上に男性遺体 行方不明の釣り人か…身元確認進める 北海道（2026年9月22日掲載）｜日テレNEWS NNN - 日テレNEWS NNN</title>
       <link>https://news.google.com/rss/articles/CBMifEFVX3lxTE1QYTFENTF4SlcyRjR4Q3FSS1A0WmwweXVvQU51QUpqQjBRU0haSG1LdWlBaXlhWWJZOVVSSGVuWlY4Nl9PS1d0dVJCYWNxb08yb21Oekhka2VDWmo0WXFNQ0xSR19EQ2huOHhIUE1KVmpRcEVxTk80Z1RmUWM?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMifEFVX3lxTE1QYTFENTF4SlcyRjR4Q3FSS1A0WmwweXVvQU51QUpqQjBRU0haSG1LdWlBaXlhWWJZOVVSSGVuWlY4Nl9PS1d0dVJCYWNxb08yb21Oekhka2VDWmo0WXFNQ0xSR19EQ2huOHhIUE1KVmpRcEVxTk80Z1RmUWM?oc=5</guid>
@@ -6993,14 +7054,6 @@
       <fog:species>ヒラメ</fog:species>
     </item>
     <item>
-      <title>【ヒグマ速報】わずか30m先の対岸に…巨大な”黒い生物”釣り人が約2mのクマ目撃→警察と役場が警戒強化〈北海道下川町〉 - Yahoo!ニュース</title>
-      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE9SaDlGYlZqSU9uQjgzaWt2dXlLa2FIYmpLbEhhYzNxOVh5MVFnR2dyYmNpQkU5SVNWWldGQm5zTVY2OFpJUE5DYXM3dkxlN1FOZzZzdy1GTDdTNUNJcFd2emVMWGZiZmlaOWNYcGFITU5sMzNCelpNOTB4d19uS2M?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMif0FVX3lxTE9SaDlGYlZqSU9uQjgzaWt2dXlLa2FIYmpLbEhhYzNxOVh5MVFnR2dyYmNpQkU5SVNWWldGQm5zTVY2OFpJUE5DYXM3dkxlN1FOZzZzdy1GTDdTNUNJcFd2emVMWGZiZmlaOWNYcGFITU5sMzNCelpNOTB4d19uS2M?oc=5</guid>
-      <pubDate>Sun, 06 Sep 2026 07:00:00 +0000</pubDate>
-      <description>【ヒグマ速報】わずか30m先の対岸に…巨大な”黒い生物”釣り人が約2mのクマ目撃→警察と役場が警戒強化〈北海道下川町〉 Yahoo!ニュース（Google ニュース（北海道 釣り））</description>
-      <category>Google ニュース（北海道 釣り）</category>
-    </item>
-    <item>
       <title>横津岳から袴腰岳へ</title>
       <link>http://vi159xz3.exblog.jp/31056052/</link>
       <guid isPermaLink="true">http://vi159xz3.exblog.jp/31056052/</guid>
@@ -7041,6 +7094,18 @@
       <fog:place>オホーツク</fog:place>
       <fog:lat>44.50000</fog:lat>
       <fog:lon>143.50000</fog:lon>
+      <fog:species>サケ</fog:species>
+    </item>
+    <item>
+      <title>北海道：秋サケ釣果規制開始 網走・小清水・斜里 全国初罰則付き：地域ニュース - 読売新聞</title>
+      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE91RzdHRFZEc1J0Sk16RWYyUVlpY3YtM0ZKc25Gbl8zUEVXVmluOU1XNmFzLUt6M0o3dW1Ia0RGNHRVczUycTBidEUxUE1LWHRueWZfZFZnalRlV3ZEN2hjUjd3RFlVSDBCYzFIa0VHTlVTUmdj?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMidEFVX3lxTE91RzdHRFZEc1J0Sk16RWYyUVlpY3YtM0ZKc25Gbl8zUEVXVmluOU1XNmFzLUt6M0o3dW1Ia0RGNHRVczUycTBidEUxUE1LWHRueWZfZFZnalRlV3ZEN2hjUjd3RFlVSDBCYzFIa0VHTlVTUmdj?oc=5</guid>
+      <pubDate>Wed, 02 Sep 2026 07:00:00 +0000</pubDate>
+      <description>北海道：秋サケ釣果規制開始 網走・小清水・斜里 全国初罰則付き：地域ニュース 読売新聞 ｜ 場所: 斜里・網走 / 魚種: サケ（Google ニュース（北海道 釣果））</description>
+      <category>Google ニュース（北海道 釣果）</category>
+      <fog:place>斜里</fog:place>
+      <fog:lat>43.91100</fog:lat>
+      <fog:lon>144.66600</fog:lon>
       <fog:species>サケ</fog:species>
     </item>
     <item>
@@ -7363,27 +7428,6 @@
       <fog:place>オホーツク</fog:place>
       <fog:lat>44.50000</fog:lat>
       <fog:lon>143.50000</fog:lon>
-      <fog:species>サケ</fog:species>
-    </item>
-    <item>
-      <title>北海道釣りツアー２０２６スタート！・大サバ、ヤリイカ、アブラコ、ダツ・函館港海岸町船だまり・函館湖西埠頭・木古内漁港・木古内サーフ「４年連続車中泊で北海道～沖縄日本全国釣りの旅」 - YouTube</title>
-      <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zOUhyeEhGN09yY2dIVDFzUi1NOEUzeEVsMld4SmJ3TjN4a3dWcjA4TjRGeGp6UmNNMjJwWkhXMzJNLWNfWU1CYXF4Y0k3SWpPdllDc0pJUEwtYWVM?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zOUhyeEhGN09yY2dIVDFzUi1NOEUzeEVsMld4SmJ3TjN4a3dWcjA4TjRGeGp6UmNNMjJwWkhXMzJNLWNfWU1CYXF4Y0k3SWpPdllDc0pJUEwtYWVM?oc=5</guid>
-      <pubDate>Sat, 13 Jun 2026 07:00:00 +0000</pubDate>
-      <description>北海道釣りツアー２０２６スタート！・大サバ、ヤリイカ、アブラコ、ダツ・函館港海岸町船だまり・函館湖西埠頭・木古内漁港・木古内サーフ「４年連続車中泊で北海道～沖縄日本全国釣りの旅」 YouTube ｜ 場所: 木古内漁港・函館港・木古内・海岸町・函館 / 魚種: サバ・ヤリイカ・アブラコ（Google ニュース（函館 釣り））</description>
-      <category>Google ニュース（函館 釣り）</category>
-      <fog:place>木古内漁港</fog:place>
-      <fog:lat>41.68617</fog:lat>
-      <fog:lon>140.44698</fog:lon>
-      <fog:species>サバ・ヤリイカ・アブラコ</fog:species>
-    </item>
-    <item>
-      <title>【北海道でチップ釣り】銀色の魚体も湖面もキラキラ！「チップ」と呼ばれるサケ科のヒメマス“水温低く”序盤の釣果は『厳しめ』―8月末ごろまで〈北海道千歳市〉 - UHB 北海道文化放送</title>
-      <link>https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hOF93NGZ4V3Z2SHY3bmhiR2JrSzJuajJiUXJJdGowSGR1UjVqV0RFOGRlNXZOUFUtdEs1cDRXUk9tcTdsSWs3S3Vwa002TFIzc1U1YTJFUQ?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hOF93NGZ4V3Z2SHY3bmhiR2JrSzJuajJiUXJJdGowSGR1UjVqV0RFOGRlNXZOUFUtdEs1cDRXUk9tcTdsSWs3S3Vwa002TFIzc1U1YTJFUQ?oc=5</guid>
-      <pubDate>Fri, 05 Jun 2026 07:00:00 +0000</pubDate>
-      <description>【北海道でチップ釣り】銀色の魚体も湖面もキラキラ！「チップ」と呼ばれるサケ科のヒメマス“水温低く”序盤の釣果は『厳しめ』―8月末ごろまで〈北海道千歳市〉 UHB 北海道文化放送 ｜ 魚種: サケ（Google ニュース（北海道 釣果））</description>
-      <category>Google ニュース（北海道 釣果）</category>
       <fog:species>サケ</fog:species>
     </item>
     <item>
