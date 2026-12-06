@@ -4,7 +4,7 @@
     <title>北海道の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>北海道全域の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Sun, 06 Dec 2026 16:42:13 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:56:52 +0900</lastBuildDate>
     <item>
       <title>1月に今釣れるおすすめの魚！ワカサギ・チカ・ホッケなど</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/06/073309</link>
@@ -22,6 +22,18 @@
       <description>1月の北海道は、一年で最も寒さが厳しい時期です。雪と氷に覆われた景色の中でも、釣りの楽しみはしっかりあります。氷上でのワカサギ釣りが本番を迎え、港ではチカやホッケの数釣りも楽しめる季節です。 この記事では、1月に北海道で今釣れるおすすめの魚を5つ紹介します。極寒の中での釣りになるので、防寒と安全にしっかり気をつけて、真冬の釣りを楽しみましょう。 1月に今釣れる魚！ ワカサギ （写真はイメージです） ワカサギは、1月の氷上釣りシーズン本番の主役です。氷に穴を開けて狙うワカサギ釣りは、北海道の冬ならではの楽しみで、群れに当たればたくさんの釣果が期待できます。ただし、氷上釣りができるのは解禁した場所だけで、氷の厚さや状態は日々変わります。必ず現地の解禁情報と氷の状態を確認してから出かけましょう。詳しくは、こちらのワカサギ釣りの始め方ガイドも参考にしてください。 ワカサギ釣りの始め方｜氷上釣りの道… ｜ 魚種: チカ・ホッケ（みんなの北海道釣り情報）</description>
       <category>みんなの北海道釣り情報</category>
       <fog:species>チカ・ホッケ</fog:species>
+    </item>
+    <item>
+      <title>むかわのおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/06/180000</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/06/180000</guid>
+      <pubDate>Sun, 06 Dec 2026 18:00:00 +0900</pubDate>
+      <description>※2026年12月に公開しました。ポイントの立入可否やルールは変わることがあるため、出かける前に最新情報の確認をお願いします。特に鵡川河口まわりにはサケ・マスの河口規制があるため、必ず最新の公式情報を確認してください。 むかわ町は胆振東部、苫小牧と日高の中間に位置する太平洋側の町です。鵡川漁港と富浜漁港を中心に、冬はコマイの投げ釣り、秋から冬はチカのサビキやカジカが狙えます。この記事では、むかわの釣りポイントの見方と、釣れる魚・時期・注意点をわかりやすくまとめます。 むかわで釣りができる主なエリア 鵡川漁港：町中心部に近い主力の港です。港内ではサビキでチカ、外向きでは投げ釣りでコマイやカジカ、カレイが狙えます。ただし鵡川河口にはサケ・マスの河口規制（期間・範囲あり）がかかるため、河口まわりでは必ず規制を確認してください 富浜漁港：鵡川漁港の東にある静かな漁港です。チカ・コマイ・クロソイ・ア… ｜ 場所: 富浜漁港・鵡川漁港・苫小牧・むかわ・日高 / 魚種: サケ・コマイ・チカ・カジカ・カレイ・クロソイ（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:place>富浜漁港</fog:place>
+      <fog:lat>42.49362</fog:lat>
+      <fog:lon>142.01845</fog:lon>
+      <fog:species>サケ・コマイ・チカ・カジカ・カレイ・クロソイ</fog:species>
     </item>
     <item>
       <title>【速報】網走湖のワカサギ釣りは2027年1月30日解禁｜例年より約3週間遅く、資源減少が理由</title>
@@ -56,6 +68,60 @@
       <title>6 HIT じょー作 さん 2026-12-06 00:30 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 場所を転々として、やっと最後のポイントで🦑 なかなか渋い(T ^ T)最後のバカ当たり</title>
       <link>https://www.yamaria.com/catches/1332233</link>
       <guid isPermaLink="true">https://www.yamaria.com/catches/1332233</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>36 HIT しん さん 2026-12-06 15:41 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 この後も入れ食い状態で活性も高く終始イカパンチ喰らってました😂 490ブルーが一番良かっ</title>
+      <link>https://www.yamaria.com/catches/1332380</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332380</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>39 HIT うみきち🎣🦑 さん 2026-12-06 15:09 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレＸ2026 入れ食いです。 この後も連続ヒットでした。 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332365</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332365</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>48 HIT しん さん 2026-12-06 15:40 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 中層にて連チャンです🙂 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332364</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332364</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>38 HIT うみきち🎣🦑 さん 2026-12-06 15:06 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレＸ2026 連続で来てます。 良い日に当たりました。😊 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332363</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332363</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>47 HIT しん さん 2026-12-06 15:38 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 久々にマメイカです🙂 例年より2～3週間早いシーズンINでビックリです😵 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332362</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332362</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>36 HIT うみきち🎣🦑 さん 2026-12-06 14:58 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレＸ2026 明るい時間から釣れてます。 中層です。 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332361</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332361</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
       <description>魚種: イカ（エギCOM 北海道）</description>
       <category>エギCOM 北海道</category>
@@ -6824,6 +6890,18 @@
       <title>【サケ釣り】秋の風物詩 28年の歴史に幕 最終日に密着 メモリアルな１尾も！ 北海道浜益川 - TBS NEWS DIG</title>
       <link>https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Pc1U3c05tM1dsaGxyZXNUc2NiQWhaNVYzSTBVVUw5T3JqVEFmbGtva2pNdmZ6dlF2Q1RfY3V2anZZY1pFbHZLZGpQc1ZldTA2a3hkQm5oWQ?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Pc1U3c05tM1dsaGxyZXNUc2NiQWhaNVYzSTBVVUw5T3JqVEFmbGtva2pNdmZ6dlF2Q1RfY3V2anZZY1pFbHZLZGpQc1ZldTA2a3hkQm5oWQ?oc=5</guid>
+      <pubDate>Thu, 22 Oct 2026 07:00:00 +0000</pubDate>
+      <description>【サケ釣り】秋の風物詩 28年の歴史に幕 最終日に密着 メモリアルな１尾も！ 北海道浜益川 TBS NEWS DIG ｜ 場所: 浜益 / 魚種: サケ（Google ニュース（北海道 釣り））</description>
+      <category>Google ニュース（北海道 釣り）</category>
+      <fog:place>浜益</fog:place>
+      <fog:lat>43.59000</fog:lat>
+      <fog:lon>141.39000</fog:lon>
+      <fog:species>サケ</fog:species>
+    </item>
+    <item>
+      <title>【サケ釣り】秋の風物詩 28年の歴史に幕 最終日に密着 メモリアルな１尾も！ 北海道浜益川 - TBS NEWS DIG</title>
+      <link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HX1B3OFNSd3hOOHJtdk83cmd0Y003bW9GZk9yOXozVFUzRXFvQUxucTJCTGw5RWtYNDFaOWZXbXF3MkExWk5pWF93elBQVTZsSE1XZVlQa2lxZVltMTNiNnZiWW8zY0E?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HX1B3OFNSd3hOOHJtdk83cmd0Y003bW9GZk9yOXozVFUzRXFvQUxucTJCTGw5RWtYNDFaOWZXbXF3MkExWk5pWF93elBQVTZsSE1XZVlQa2lxZVltMTNiNnZiWW8zY0E?oc=5</guid>
       <pubDate>Thu, 22 Oct 2026 07:00:00 +0000</pubDate>
       <description>【サケ釣り】秋の風物詩 28年の歴史に幕 最終日に密着 メモリアルな１尾も！ 北海道浜益川 TBS NEWS DIG ｜ 場所: 浜益 / 魚種: サケ（Google ニュース（北海道 釣り））</description>
       <category>Google ニュース（北海道 釣り）</category>
