@@ -4,7 +4,7 @@
     <title>北海道の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>北海道全域の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Mon, 07 Dec 2026 02:56:52 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:19:00 +0900</lastBuildDate>
     <item>
       <title>1月に今釣れるおすすめの魚！ワカサギ・チカ・ホッケなど</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/06/073309</link>
@@ -122,6 +122,33 @@
       <title>36 HIT うみきち🎣🦑 さん 2026-12-06 14:58 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレＸ2026 明るい時間から釣れてます。 中層です。 詳細ページ →</title>
       <link>https://www.yamaria.com/catches/1332361</link>
       <guid isPermaLink="true">https://www.yamaria.com/catches/1332361</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>7 HIT Bマサ さん 2026-12-06 15:28 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 同じパターンで連発！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332504</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332504</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>7 HIT Bマサ さん 2026-12-06 15:26 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 活性高そうなのでベーシックに変えて 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332503</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332503</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>9 HIT Bマサ さん 2026-12-06 15:17 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 フォール中にフケアタリ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332501</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332501</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
       <description>魚種: イカ（エギCOM 北海道）</description>
       <category>エギCOM 北海道</category>
@@ -348,6 +375,42 @@
       <fog:place>函館</fog:place>
       <fog:lat>41.76870</fog:lat>
       <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>0 HIT タクポン さん 2026-12-05 16:35 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 とうとう積雪です。 防波堤は滑るので要注意です！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332518</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332518</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>33 HIT kuro さん 2026-12-05 16:36 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 スッテとタブルで！ 中層でした！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332469</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332469</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>32 HIT kuro さん 2026-12-05 16:14 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 こちらもスッテで！ ずっと釣れ続けてます🎵 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332467</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332467</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>32 HIT kuro さん 2026-12-05 16:06 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 スッテにも！ 同じパターンで！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332466</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332466</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
       <fog:species>イカ</fog:species>
     </item>
     <item>
@@ -578,6 +641,15 @@
       <description>魚種: イカ（エギCOM 北海道）</description>
       <category>エギCOM 北海道</category>
       <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>0 HIT タクポン さん 2026-12-02 16:47 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 ヤリイカ狙って２号エギにチェンジしてみたらマメでした！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332517</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332517</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ・ヤリイカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ・ヤリイカ</fog:species>
     </item>
     <item>
       <title>浦河のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
