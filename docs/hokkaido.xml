@@ -4,7 +4,7 @@
     <title>北海道の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>北海道全域の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Mon, 07 Dec 2026 09:19:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:39:30 +0900</lastBuildDate>
     <item>
       <title>1月に今釣れるおすすめの魚！ワカサギ・チカ・ホッケなど</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/06/073309</link>
@@ -22,6 +22,65 @@
       <description>1月の北海道は、一年で最も寒さが厳しい時期です。雪と氷に覆われた景色の中でも、釣りの楽しみはしっかりあります。氷上でのワカサギ釣りが本番を迎え、港ではチカやホッケの数釣りも楽しめる季節です。 この記事では、1月に北海道で今釣れるおすすめの魚を5つ紹介します。極寒の中での釣りになるので、防寒と安全にしっかり気をつけて、真冬の釣りを楽しみましょう。 1月に今釣れる魚！ ワカサギ （写真はイメージです） ワカサギは、1月の氷上釣りシーズン本番の主役です。氷に穴を開けて狙うワカサギ釣りは、北海道の冬ならではの楽しみで、群れに当たればたくさんの釣果が期待できます。ただし、氷上釣りができるのは解禁した場所だけで、氷の厚さや状態は日々変わります。必ず現地の解禁情報と氷の状態を確認してから出かけましょう。詳しくは、こちらのワカサギ釣りの始め方ガイドも参考にしてください。 ワカサギ釣りの始め方｜氷上釣りの道… ｜ 魚種: チカ・ホッケ（みんなの北海道釣り情報）</description>
       <category>みんなの北海道釣り情報</category>
       <fog:species>チカ・ホッケ</fog:species>
+    </item>
+    <item>
+      <title>厚真のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/07/180000</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/07/180000</guid>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 +0900</pubDate>
+      <description>※2026年12月に公開しました。 厚真町は、北海道胆振地方の太平洋側に位置する町です。むかわ町と苫小牧市のあいだにあり、浜厚真や上厚真方面の港を中心とした堤防釣りが楽しめるエリアです。この記事では、厚真のおすすめ釣りポイント、冬に釣れる魚と時期、釣り方・仕掛け、注意点をわかりやすくまとめます。釣果を保証するものではなく、魚種のシーズンや釣り場の一般的な情報をもとに紹介します。 冬の港の様子（写真：Pexels） 厚真のおすすめ釣りポイント 厚真の釣りの中心は、浜厚真や上厚真方面の港です。港内の堤防や岸壁は足場が比較的整っており、投げ釣りを中心に、サビキ釣りも楽しめる場所です。冬は風が強く、海が荒れる日もあるため、港内の静かな場所から釣りを始めるのが無理のない方法です。 厚真は、東側のむかわ、西側の苫小牧と近いエリアです。同じ胆振の太平洋側の釣り場として、むかわや苫小牧の釣り情報とあわせて… ｜ 場所: 苫小牧・むかわ・厚真（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:place>苫小牧</fog:place>
+      <fog:lat>42.63400</fog:lat>
+      <fog:lon>141.60600</fog:lon>
+    </item>
+    <item>
+      <title>ワカサギ釣り 来月30日解禁 大会は中止 - 北海道新聞デジタル</title>
+      <link>https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4dTFuV2tlMHBfeUdKd1JXaFRfVTQ5WjdTRDcyVDA5S0RsbkZtREdocDdXZEJyeHcxeWFKME1jWDFWU0VhTVFScDkyNnZJcUp4STBGOVd2NHE?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4dTFuV2tlMHBfeUdKd1JXaFRfVTQ5WjdTRDcyVDA5S0RsbkZtREdocDdXZEJyeHcxeWFKME1jWDFWU0VhTVFScDkyNnZJcUp4STBGOVd2NHE?oc=5</guid>
+      <pubDate>Mon, 07 Dec 2026 03:00:00 +0000</pubDate>
+      <description>Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.（Google ニュース（北海道 釣り））</description>
+      <category>Google ニュース（北海道 釣り）</category>
+    </item>
+    <item>
+      <title>白老のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/07/120000</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/07/120000</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0900</pubDate>
+      <description>※2026年12月に公開しました。 白老町は、北海道胆振地方の太平洋側に位置する町です。苫小牧と登別・室蘭のあいだにあり、白老港を中心とした堤防釣りが楽しめるエリアとして知られています。この記事では、白老のおすすめ釣りポイント、冬に釣れる魚と時期、釣り方・仕掛け、注意点をわかりやすくまとめます。釣果を保証するものではなく、魚種のシーズンや釣り場の一般的な情報をもとに紹介します。 冬の港の様子（写真：Pexels） 白老のおすすめ釣りポイント 白老の釣りの中心は白老港です。港内の堤防や岸壁は足場が比較的整っており、投げ釣りとサビキ釣りの両方がしやすい場所です。冬は風が強く、海が荒れる日もあるため、港内の静かな場所から釣りを始めるのが無理のない方法です。 ポイント選びの目安は次のとおりです。 港内の岸壁・堤防：足場が安定し、サビキ釣りやちょい投げに向いています。 堤防の先端付近：潮通しがよい場… ｜ 場所: 白老港・苫小牧・室蘭・登別・白老（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:place>白老港</fog:place>
+      <fog:lat>42.51797</fog:lat>
+      <fog:lon>141.32020</fog:lon>
+    </item>
+    <item>
+      <title>0 HIT T君 さん 2026-12-07 21:38 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ダブルとかあって予想以上に釣れた 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332667</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332667</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>0 HIT T君 さん 2026-12-07 21:09 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ☔️ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332663</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332663</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>2026/12/07 △▲△ｴｸﾞｻﾞﾘｽ入荷しました！！△▲△</title>
+      <link>https://www.tackleberry.co.jp/shop/30011066/2026/12/07/%e2%96%b3%e2%96%b2%e2%96%b3%ef%bd%b4%ef%bd%b8%ef%be%9e%ef%bd%bb%ef%be%9e%ef%be%98%ef%bd%bd%e5%85%a5%e8%8d%b7%e3%81%97%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3/</link>
+      <guid isPermaLink="true">https://www.tackleberry.co.jp/shop/30011066/2026/12/07/%e2%96%b3%e2%96%b2%e2%96%b3%ef%bd%b4%ef%bd%b8%ef%be%9e%ef%bd%bb%ef%be%9e%ef%be%98%ef%bd%bd%e5%85%a5%e8%8d%b7%e3%81%97%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館（タックルベリー函館店）</description>
+      <category>タックルベリー函館店</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
     </item>
     <item>
       <title>むかわのおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
@@ -149,6 +208,24 @@
       <title>9 HIT Bマサ さん 2026-12-06 15:17 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 フォール中にフケアタリ 詳細ページ →</title>
       <link>https://www.yamaria.com/catches/1332501</link>
       <guid isPermaLink="true">https://www.yamaria.com/catches/1332501</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>7 HIT ごンた さん 2026-12-06 14:48 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 14時からの1時間限定、反応あって何とかつ抜け達成しました。 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332619</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332619</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>14 HIT ロデム さん 2026-12-06 16:55 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：磯 #エギチャレX2026 ヤリ狙いだったのに、マメ一杯で終了。 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332557</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332557</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
       <description>魚種: イカ（エギCOM 北海道）</description>
       <category>エギCOM 北海道</category>
@@ -408,6 +485,15 @@
       <title>32 HIT kuro さん 2026-12-05 16:06 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 スッテにも！ 同じパターンで！ 詳細ページ →</title>
       <link>https://www.yamaria.com/catches/1332466</link>
       <guid isPermaLink="true">https://www.yamaria.com/catches/1332466</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>78 HIT タクポン さん 2026-12-05 16:53 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 今日は手が冷たくてかじかんでるのエギチェン無し！ 信頼のオールピンクのみで勝負します</title>
+      <link>https://www.yamaria.com/catches/1332519</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332519</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
       <description>魚種: イカ（エギCOM 北海道）</description>
       <category>エギCOM 北海道</category>
