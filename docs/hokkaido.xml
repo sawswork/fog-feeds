@@ -4,7 +4,7 @@
     <title>北海道の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>北海道全域の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Mon, 07 Dec 2026 22:39:30 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:26:32 +0900</lastBuildDate>
     <item>
       <title>1月に今釣れるおすすめの魚！ワカサギ・チカ・ホッケなど</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/06/073309</link>
@@ -22,6 +22,76 @@
       <description>1月の北海道は、一年で最も寒さが厳しい時期です。雪と氷に覆われた景色の中でも、釣りの楽しみはしっかりあります。氷上でのワカサギ釣りが本番を迎え、港ではチカやホッケの数釣りも楽しめる季節です。 この記事では、1月に北海道で今釣れるおすすめの魚を5つ紹介します。極寒の中での釣りになるので、防寒と安全にしっかり気をつけて、真冬の釣りを楽しみましょう。 1月に今釣れる魚！ ワカサギ （写真はイメージです） ワカサギは、1月の氷上釣りシーズン本番の主役です。氷に穴を開けて狙うワカサギ釣りは、北海道の冬ならではの楽しみで、群れに当たればたくさんの釣果が期待できます。ただし、氷上釣りができるのは解禁した場所だけで、氷の厚さや状態は日々変わります。必ず現地の解禁情報と氷の状態を確認してから出かけましょう。詳しくは、こちらのワカサギ釣りの始め方ガイドも参考にしてください。 ワカサギ釣りの始め方｜氷上釣りの道… ｜ 魚種: チカ・ホッケ（みんなの北海道釣り情報）</description>
       <category>みんなの北海道釣り情報</category>
       <fog:species>チカ・ホッケ</fog:species>
+    </item>
+    <item>
+      <title>オススメの冬用グローブをご紹介！</title>
+      <link>http://blog.fs-impact.com/?eid=1718</link>
+      <guid isPermaLink="true">http://blog.fs-impact.com/?eid=1718</guid>
+      <pubDate>Tue, 08 Dec 2026 12:30:44 +0900</pubDate>
+      <description>寒さ対策は万全ですか？ 冬の釣りを快適にするグローブを各種ご用意しています！ 暖かさ重視の防寒モデルから、操作性に優れた薄手タイプ、細かな作業がしやすい指先オープンタイプ、人気の完全防水モデルまでラインナップ！ ... ｜ 場所: 函館（フィッシングショップ・インパクト（ブログ））</description>
+      <category>フィッシングショップ・インパクト（ブログ）</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+    </item>
+    <item>
+      <title>北海道・道東の凍った風蓮湖で、冬のプライベート氷上ツアーを開始 ワカサギの穴釣りとワシに会いに行く氷上トレッキング - RBB TODAY</title>
+      <link>https://news.google.com/rss/articles/CBMieEFVX3lxTE5zLVBmbzA4cTNhZHJEcWhEOXJCSGdpU1c0T0YxZm1WVmFTOUV5MFZIUGc1Mlh5eXlPdmdIYjhONzRKbFpsc3VrcUY3aTh0V2M5WXdHbDBOc1pNR0t1eUhpS2Q1TDRpaWp4Y3hhdGdLazVHNmo1X0JLeA?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMieEFVX3lxTE5zLVBmbzA4cTNhZHJEcWhEOXJCSGdpU1c0T0YxZm1WVmFTOUV5MFZIUGc1Mlh5eXlPdmdIYjhONzRKbFpsc3VrcUY3aTh0V2M5WXdHbDBOc1pNR0t1eUhpS2Q1TDRpaWp4Y3hhdGdLazVHNmo1X0JLeA?oc=5</guid>
+      <pubDate>Tue, 08 Dec 2026 03:16:15 +0000</pubDate>
+      <description>北海道・道東の凍った風蓮湖で、冬のプライベート氷上ツアーを開始 ワカサギの穴釣りとワシに会いに行く氷上トレッキング RBB TODAY ｜ 場所: 道東（Google ニュース（北海道 釣り））</description>
+      <category>Google ニュース（北海道 釣り）</category>
+      <fog:place>道東</fog:place>
+      <fog:lat>43.30000</fog:lat>
+      <fog:lon>144.50000</fog:lon>
+    </item>
+    <item>
+      <title>生スルメイカ、10年間で最多 11月の函館魚市場取扱量 小型船「釣り漁」好調 - 47NEWS</title>
+      <link>https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUTFpGY29lOUJSSTJ6SVE4dnR3bnJDZEstdmpTSWlvbkI0RzN6NE51U19XajRtdERDc01GSWZlYTZBRlpBRm1FcXdmYw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUTFpGY29lOUJSSTJ6SVE4dnR3bnJDZEstdmpTSWlvbkI0RzN6NE51U19XajRtdERDc01GSWZlYTZBRlpBRm1FcXdmYw?oc=5</guid>
+      <pubDate>Tue, 08 Dec 2026 03:16:09 +0000</pubDate>
+      <description>生スルメイカ、10年間で最多 11月の函館魚市場取扱量 小型船「釣り漁」好調 47NEWS ｜ 場所: 函館 / 魚種: スルメイカ（Google ニュース（函館 釣り））</description>
+      <category>Google ニュース（函館 釣り）</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>スルメイカ</fog:species>
+    </item>
+    <item>
+      <title>生スルメイカ、10年間で最多 11月の函館魚市場取扱量 小型船「釣り漁」好調 - 北海道新聞デジタル</title>
+      <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZOU1mcGpwZDY1LVVfelJGRUQ5cVJSa3IyUEcwNXpfNkpQd3VwU3J3ZTRiblU5RFB3bVJMWF9zNmlGckFNeVUydHk1UTA4NUJZQnlRSzhUY3NMdw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZOU1mcGpwZDY1LVVfelJGRUQ5cVJSa3IyUEcwNXpfNkpQd3VwU3J3ZTRiblU5RFB3bVJMWF9zNmlGckFNeVUydHk1UTA4NUJZQnlRSzhUY3NMdw?oc=5</guid>
+      <pubDate>Tue, 08 Dec 2026 02:13:34 +0000</pubDate>
+      <description>生スルメイカ、10年間で最多 11月の函館魚市場取扱量 小型船「釣り漁」好調 北海道新聞デジタル ｜ 場所: 函館 / 魚種: スルメイカ（Google ニュース（北海道 釣り））</description>
+      <category>Google ニュース（北海道 釣り）</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>スルメイカ</fog:species>
+    </item>
+    <item>
+      <title>生スルメイカ、10年間で最多 函館魚市場の取扱量 小型船「釣り漁」好調 - 北海道新聞デジタル</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tUTJpTVA4QTZJdEVDRDZ2M2dSR21RVzh4N0RReEVwZmR6ejZzM3BsMzFGLUJvYkRBU01yWk40dUs4cHA3LVV6WlRvREloa3B2T0UtVUpnYVNoRlFvaUh0OFh6QVo?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tUTJpTVA4QTZJdEVDRDZ2M2dSR21RVzh4N0RReEVwZmR6ejZzM3BsMzFGLUJvYkRBU01yWk40dUs4cHA3LVV6WlRvREloa3B2T0UtVUpnYVNoRlFvaUh0OFh6QVo?oc=5</guid>
+      <pubDate>Tue, 08 Dec 2026 02:13:34 +0000</pubDate>
+      <description>生スルメイカ、10年間で最多 函館魚市場の取扱量 小型船「釣り漁」好調 北海道新聞デジタル ｜ 場所: 函館 / 魚種: スルメイカ（Google ニュース（函館 釣り））</description>
+      <category>Google ニュース（函館 釣り）</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>スルメイカ</fog:species>
+    </item>
+    <item>
+      <title>登別のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/08/093138</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/08/093138</guid>
+      <pubDate>Tue, 08 Dec 2026 09:31:38 +0900</pubDate>
+      <description>※2026年12月に公開しました。 方・仕掛け、注意点をわかりやすくまとめます。釣果を保証するものではなく、魚種のシーズンや釣り場の一般的な情報をもとに紹介します。 冬の海の様子（写真：Pexels） 登別のおすすめ釣りポイント 登別の釣りの中心は登別漁港です。港内の堤防や岸壁は足場が比較的整っており、投げ釣りとサビキ釣りの両方がしやすい場所です。冬は風が強く、海が荒れる日もあるため、港内の静かな場所から釣りを始めるのが無理のない方法です。 ポイント選びの目安は次のとおりです。 港内の岸壁・堤防：足場が安定し、サビキ釣りやちょい投げに向いています。 堤防の先端付近：潮通しがよい場所ですが、風や波の影響を受けやすいため、天候を確認してから向かいます。 テトラや消波ブロックの周辺：穴釣りでカジカやソイを狙える場所ですが、足元が不安定なため、無理に立ち入らないことが大切です。 港は漁業や荷役など… ｜ 場所: 登別漁港・登別 / 魚種: カジカ・ソイ（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:place>登別漁港</fog:place>
+      <fog:lat>42.45360</fog:lat>
+      <fog:lon>141.18492</fog:lon>
+      <fog:species>カジカ・ソイ</fog:species>
     </item>
     <item>
       <title>厚真のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
@@ -226,6 +296,42 @@
       <title>14 HIT ロデム さん 2026-12-06 16:55 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：磯 #エギチャレX2026 ヤリ狙いだったのに、マメ一杯で終了。 詳細ページ →</title>
       <link>https://www.yamaria.com/catches/1332557</link>
       <guid isPermaLink="true">https://www.yamaria.com/catches/1332557</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>17 HIT kuro さん 2026-12-06 14:02 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 少し風があります！ 本日も一投目から🎵 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332767</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332767</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>14 HIT Bマサ さん 2026-12-06 15:45 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 サイトで！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332737</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332737</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>14 HIT Bマサ さん 2026-12-06 15:34 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 1.8号に変えて落ちパクでした 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332736</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332736</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>15 HIT Bマサ さん 2026-12-06 15:31 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 フォールでガツンと！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332735</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332735</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
       <description>魚種: イカ（エギCOM 北海道）</description>
       <category>エギCOM 北海道</category>
@@ -494,6 +600,24 @@
       <title>78 HIT タクポン さん 2026-12-05 16:53 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 今日は手が冷たくてかじかんでるのエギチェン無し！ 信頼のオールピンクのみで勝負します</title>
       <link>https://www.yamaria.com/catches/1332519</link>
       <guid isPermaLink="true">https://www.yamaria.com/catches/1332519</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>13 HIT kuro さん 2026-12-05 17:09 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 浮いてました！ 結果68パイ🎵 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332766</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332766</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>13 HIT kuro さん 2026-12-05 16:46 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 マズメ時間にタブルでかかってます！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1332765</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1332765</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
       <description>魚種: イカ（エギCOM 北海道）</description>
       <category>エギCOM 北海道</category>
@@ -7669,17 +7793,6 @@
       <fog:lon>140.72900</fog:lon>
     </item>
     <item>
-      <title>【北海道・函館】早起き必須！朝市名物「活いか釣り」に行って来た（トンちゃん） - エキスパート - Yahoo!ニュース</title>
-      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVzRMLWl2ZXFHNG1NMGxpZDVpXzd2LS1sd3duejdBR2NCbzRhVl9YSG9nT1BZZTZOU2M3SjdaU3B3NmJtX2xhSjZCMXFpWjlzWkZxT0I1LTJOR0FKYmoxMW8tbW5UeFdweU1WSWp0RHFxdS1MN05fMTl3T0tzalRTTTlaeGNKcjBE?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVzRMLWl2ZXFHNG1NMGxpZDVpXzd2LS1sd3duejdBR2NCbzRhVl9YSG9nT1BZZTZOU2M3SjdaU3B3NmJtX2xhSjZCMXFpWjlzWkZxT0I1LTJOR0FKYmoxMW8tbW5UeFdweU1WSWp0RHFxdS1MN05fMTl3T0tzalRTTTlaeGNKcjBE?oc=5</guid>
-      <pubDate>Tue, 11 Aug 2026 07:00:00 +0000</pubDate>
-      <description>【北海道・函館】早起き必須！朝市名物「活いか釣り」に行って来た（トンちゃん） - エキスパート Yahoo!ニュース ｜ 場所: 函館（Google ニュース（函館 釣り））</description>
-      <category>Google ニュース（函館 釣り）</category>
-      <fog:place>函館</fog:place>
-      <fog:lat>41.76870</fog:lat>
-      <fog:lon>140.72900</fog:lon>
-    </item>
-    <item>
       <title>2026青物釣行記⑨（朝チョコ）＆⑩</title>
       <link>https://sshiimaaa.hatenablog.com/entry/2026/08/10/225639</link>
       <guid isPermaLink="true">https://sshiimaaa.hatenablog.com/entry/2026/08/10/225639</guid>
@@ -7775,18 +7888,6 @@
       <fog:species>サバ・ブリ</fog:species>
     </item>
     <item>
-      <title>フラットフィッシュダービー情報</title>
-      <link>http://blog.fs-impact.com/?eid=1703</link>
-      <guid isPermaLink="true">http://blog.fs-impact.com/?eid=1703</guid>
-      <pubDate>Wed, 29 Jul 2026 11:33:00 +0900</pubDate>
-      <description>7月28日（火）お一人からマゴチ、お二人からヒラメの登録がありました！ 今期初のマゴチの登録！ダービーはいよいよ7月31日の20:00まで！ 登録お待ちしております！ #フラットフィッシュダービー #ヒラメ #釣り #イン... ｜ 場所: 函館 / 魚種: ヒラメ（フィッシングショップ・インパクト（ブログ））</description>
-      <category>フィッシングショップ・インパクト（ブログ）</category>
-      <fog:place>函館</fog:place>
-      <fog:lat>41.76870</fog:lat>
-      <fog:lon>140.72900</fog:lon>
-      <fog:species>ヒラメ</fog:species>
-    </item>
-    <item>
       <title>北海道噴火湾エリアで43cmアイナメ手中！ 大潮の上げ潮で価値ある良型ヒット - TSURINEWS</title>
       <link>https://news.google.com/rss/articles/CBMiQkFVX3lxTE1YOFpXUUVxMlhGdlFBaHFXMzBMWEczZy1rV0lBUGlwTW0xQXNzT3ViQlFTbEhrOUpDWGdMU1FIY3ZtUQ?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiQkFVX3lxTE1YOFpXUUVxMlhGdlFBaHFXMzBMWEczZy1rV0lBUGlwTW0xQXNzT3ViQlFTbEhrOUpDWGdMU1FIY3ZtUQ?oc=5</guid>
@@ -7862,18 +7963,6 @@
       <description>絶対ブリ釣るマンに成り果てた僕は、完全にタガが外れてしまいました。 頻度高くいき過ぎた結果、記事にするのが追いつかなかったため、３回分になります💦 ④（朝チョコ） 7/1 日本海側某磯 3:00〜4:20 これぞ朝チョコ！ 天気予報を見ながら、平日も虎視眈々と釣行日を見定めます。完全にイカれてますね。 これで今年ブリが釣れなかったら、僕はどうなってしまうのでしょう（笑） この日は足元に7，8cmのイワシがびっしり！！ 超期待できましたが、隣の人のダイビングペンシルにブリがかかったのを見ながら、無念のタイムアップ。 これはこれで悔しい。 余裕もなかったため、写真もありません（笑） ⑤ 7/4 日本海側某磯 もはや書く必要がないほどに同じ内容！ たまにボイルしますが、目の前では起こらず。 この日も何事もなく終了。 ⑥ 7/11 海峡サーフ 3:30〜5:00 ここ最近サーフの釣果を目にしたため… ｜ 魚種: ブリ・イカ・イワシ（気ままに道南釣行記）</description>
       <category>気ままに道南釣行記</category>
       <fog:species>ブリ・イカ・イワシ</fog:species>
-    </item>
-    <item>
-      <title>スルメイカ６月２・７トン 過去最低を更新 函館市水産物地方卸売市場 | 2026/7/2 函館新聞社／函館地域ニュース - e-HAKODATE</title>
-      <link>https://news.google.com/rss/articles/CBMiakFVX3lxTE9PWktua3pWeGRQeU1QazFTQWM4TlNrUjJZWURhY0c2M0NLRlZrSl95TjU0RnZ2T2U1NTdGU1ppaFhkU3hJclNTOGE3T0s0Rl9HbU9rZHhrZXhHVGR5YWdoZ0tUVk9RWG1HeWc?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiakFVX3lxTE9PWktua3pWeGRQeU1QazFTQWM4TlNrUjJZWURhY0c2M0NLRlZrSl95TjU0RnZ2T2U1NTdGU1ppaFhkU3hJclNTOGE3T0s0Rl9HbU9rZHhrZXhHVGR5YWdoZ0tUVk9RWG1HeWc?oc=5</guid>
-      <pubDate>Thu, 02 Jul 2026 07:00:00 +0000</pubDate>
-      <description>スルメイカ６月２・７トン 過去最低を更新 函館市水産物地方卸売市場 | 2026/7/2 函館新聞社／函館地域ニュース e-HAKODATE ｜ 場所: 函館 / 魚種: スルメイカ（Google ニュース（函館 釣り））</description>
-      <category>Google ニュース（函館 釣り）</category>
-      <fog:place>函館</fog:place>
-      <fog:lat>41.76870</fog:lat>
-      <fog:lon>140.72900</fog:lon>
-      <fog:species>スルメイカ</fog:species>
     </item>
     <item>
       <title>アユ釣り解禁 夏の恵み 黒松内・朱太川に愛好家ら続々 - 北海道新聞デジタル</title>
