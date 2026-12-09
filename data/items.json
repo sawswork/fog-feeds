@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T14:52:13.905413+09:00",
+ "updatedAt": "2026-12-10T06:11:56.482615+09:00",
  "stats": [
   {
    "source": "Google ニュース（北海道 釣果）",
@@ -53,7 +53,7 @@
    "source": "エギCOM 函館",
    "status": "OK",
    "links": 8,
-   "new": 1
+   "new": 0
   },
   {
    "source": "タックルベリー函館店",
@@ -118,7 +118,7 @@
   {
    "source": "Google ニュース（噴火湾 釣り）",
    "status": "OK",
-   "links": 50,
+   "links": 51,
    "new": 17
   },
   {
@@ -130,7 +130,7 @@
   {
    "source": "Google ニュース（八雲 釣り）",
    "status": "OK",
-   "links": 41,
+   "links": 47,
    "new": 4
   },
   {
@@ -142,14 +142,14 @@
   {
    "source": "Google ニュース（北斗市 釣り）",
    "status": "OK",
-   "links": 76,
+   "links": 72,
    "new": 0
   },
   {
    "source": "Google ニュース（松前 江差 釣り）",
    "status": "OK",
-   "links": 60,
-   "new": 4
+   "links": 58,
+   "new": 3
   }
  ],
  "items": [
@@ -180,6 +180,30 @@
    ],
    "hakodate": false,
    "firstSeen": "2026-11-07T22:10:29.321923+09:00"
+  },
+  {
+   "title": "豊浦のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！",
+   "link": "https://fishinglife.hatenadiary.jp/entry/2026/12/09/180000",
+   "summary": "北海道虻田郡豊浦町は、噴火湾・内浦湾側に面し、伊達市の西隣に位置する町です。豊浦漁港・大岸漁港・礼文漁港など町内の漁港を中心に、堤防や岸壁から気軽に楽しめる釣り場が点在しています。この記事では、豊浦で狙える魚や時期、仕掛け、注意点をわかりやすくまとめます。 豊浦はどんな釣り場？ 豊浦町は、噴火湾（内浦湾）の東側に位置し、伊達市の西隣にあります。町内には豊浦漁港、大岸漁港、礼文漁港などの漁港があり、いずれも堤防・岸壁から釣りができる、北海道らしい漁港の釣り場です。車で移動しながら複数の漁港を巡ることもできますが、漁港は仕事の場でもあります。作業の邪魔にならない場所を選び、譲り合って楽しみましょう。 釣れる魚と時期 豊浦の漁港で堤防・岸壁から狙える魚は、季節によって変わります。12月はコマイが中心シーズンとされる時期で、ほかにもカジカ、チカ、カレイ、根魚類などが季節の魚として挙げられます。Fi…",
+   "date": "2026-12-09T18:00:00+09:00",
+   "source": "みんなの北海道釣り情報",
+   "places": [
+    "礼文漁港",
+    "豊浦漁港",
+    "大岸漁港",
+    "噴火湾",
+    "豊浦",
+    "伊達",
+    "虻田"
+   ],
+   "species": [
+    "コマイ",
+    "カジカ",
+    "チカ",
+    "カレイ"
+   ],
+   "hakodate": true,
+   "firstSeen": "2026-12-10T06:11:56.482615+09:00"
   },
   {
    "title": "カジカップを開催しました！",
@@ -221,6 +245,71 @@
    ],
    "hakodate": true,
    "firstSeen": "2026-12-09T14:52:13.905413+09:00"
+  },
+  {
+   "title": "0 HIT kuro さん 2026-12-09 18:42 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 友人はスッテで掛けてますが自分はエギに抱いてきます！ 同じパターンで！ 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1333209",
+   "summary": "",
+   "date": "2026-12-09T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-10T06:11:56.482615+09:00"
+  },
+  {
+   "title": "1 HIT kuro さん 2026-12-09 18:38 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 今日も連チャン🎵 レベルシンキング条件悪くても使いやすいです！ 同じパターンで！ 詳細",
+   "link": "https://www.yamaria.com/catches/1333207",
+   "summary": "",
+   "date": "2026-12-09T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-10T06:11:56.482615+09:00"
+  },
+  {
+   "title": "2 HIT kuro さん 2026-12-09 18:35 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 若干とウネリあります！ 一投目沈めるのに失敗して2投目で！😅 ボトム付近で！ 詳細ペー",
+   "link": "https://www.yamaria.com/catches/1333206",
+   "summary": "",
+   "date": "2026-12-09T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-10T06:11:56.482615+09:00"
+  },
+  {
+   "title": "26 HIT うみきち🎣🦑 さん 2026-12-09 15:54 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレＸ2026 とにかく活性高いです。 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1333147",
+   "summary": "",
+   "date": "2026-12-09T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-10T06:11:56.482615+09:00"
+  },
+  {
+   "title": "27 HIT うみきち🎣🦑 さん 2026-12-09 14:49 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレＸ2026 連続です。やはりフルキャスト後の中層で掛ります。 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1333145",
+   "summary": "",
+   "date": "2026-12-09T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-10T06:11:56.482615+09:00"
   },
   {
    "title": "北海道・網走湖の名物ワカサギ釣り、資源守るため2年連続で期間短縮 (朝日新聞) - Yahoo!ニュース",
@@ -314,6 +403,19 @@
    "firstSeen": "2026-12-09T03:38:36.801037+09:00"
   },
   {
+   "title": "網走湖のワカサギ釣り、漁獲量の大幅減少で営業期間を短縮 選手権大会も中止 北海道網走市 (STVニュース北海道) - Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTFBhWmlHME16THptMDl1WHRFcWZGMnhJRGJxNDlHWEI4SmpYdjJmMlBFRENQNGxJVTBWRi1qTEgxTkZoNVpMdmFWY2U2S1UzTHZqaHozNE9BWUNBejVIU1NpRUNWLVAzb0JKbklUV3lOdzVINEwwb2ZnbnBmVTRNVXdfbmVFS2JSX3NlbEl3?oc=5",
+   "summary": "網走湖のワカサギ釣り、漁獲量の大幅減少で営業期間を短縮 選手権大会も中止 北海道網走市 (STVニュース北海道) Yahoo!ニュース",
+   "date": "2026-12-08T09:06:00+00:00",
+   "source": "Google ニュース（北海道 釣り）",
+   "places": [
+    "網走"
+   ],
+   "species": [],
+   "hakodate": false,
+   "firstSeen": "2026-12-10T06:11:56.482615+09:00"
+  },
+  {
    "title": "伊達のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！",
    "link": "https://fishinglife.hatenadiary.jp/entry/2026/12/08/180000",
    "summary": "※2026年12月に公開しました。 伊達市は、北海道胆振地方の内浦湾（噴火湾）に面した市です。室蘭と洞爺湖のあいだにあり、伊達漁港や有珠方面を中心とした堤防釣りが楽しめるエリアとして知られています。この記事では、伊達のおすすめ釣りポイント、冬に釣れる魚と時期、釣り方・仕掛け、注意点をわかりやすくまとめます。釣果を保証するものではなく、魚種のシーズンや釣り場の一般的な情報をもとに紹介します。 冬の海の様子（写真：Pexels） 伊達のおすすめ釣りポイント 伊達の釣りの中心は伊達漁港です。港内の堤防や岸壁は足場が比較的整っており、投げ釣りとサビキ釣りの両方がしやすい場所です。冬は風が強く、海が荒れる日もあるため、港内の静かな場所から釣りを始めるのが無理のない方法です。内浦湾に面しているため、波の様子にも注意が必要です。 ポイント選びの目安は次のとおりです。 港内の岸壁・堤防：足場が安定し、サビ…",
@@ -394,6 +496,19 @@
    "species": [],
    "hakodate": true,
    "firstSeen": "2026-12-09T14:52:13.905413+09:00"
+  },
+  {
+   "title": "北海道・道東の凍った風蓮湖で、冬のプライベート氷上ツアーを開始 ワカサギの穴釣りとワシに会いに行く氷上トレッキング - ニコニコニュース",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmWXpsMG5SZ2FhVjcyZkE3ZzZzMzY3dU45Nk5idHVZMkM5d0tXdEIwWHBLdE5qc2hzSVp4RUhaMElwWVh1STYtSVlYUG5CekVMZFJHZHgyU0xFYndGeU5IQk9IODk3SWsxVVRFdGZ3WVdad3JOeVhiRzNCbw?oc=5",
+   "summary": "北海道・道東の凍った風蓮湖で、冬のプライベート氷上ツアーを開始 ワカサギの穴釣りとワシに会いに行く氷上トレッキング ニコニコニュース",
+   "date": "2026-12-08T05:45:18+00:00",
+   "source": "Google ニュース（北海道 釣り）",
+   "places": [
+    "道東"
+   ],
+   "species": [],
+   "hakodate": false,
+   "firstSeen": "2026-12-10T06:11:56.482615+09:00"
   },
   {
    "title": "オススメの冬用グローブをご紹介！",
@@ -642,6 +757,45 @@
    ],
    "hakodate": true,
    "firstSeen": "2026-12-09T03:38:36.801037+09:00"
+  },
+  {
+   "title": "0 HIT satokun さん 2026-12-08 19:53 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 中層でした 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1333208",
+   "summary": "",
+   "date": "2026-12-08T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-10T06:11:56.482615+09:00"
+  },
+  {
+   "title": "1 HIT satokun さん 2026-12-08 19:51 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 フォール中でした。 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1333205",
+   "summary": "",
+   "date": "2026-12-08T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-10T06:11:56.482615+09:00"
+  },
+  {
+   "title": "2 HIT satokun さん 2026-12-08 19:50 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 1投1杯ペースです 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1333204",
+   "summary": "",
+   "date": "2026-12-08T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-10T06:11:56.482615+09:00"
   },
   {
    "title": "厚真のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！",
@@ -10942,6 +11096,17 @@
    "firstSeen": "2026-12-05T07:33:16.727799+09:00"
   },
   {
+   "title": "クマが車に飛びかかる瞬間をドラレコが記録 突然の出来事に「パニックになった」運転手は無事 付近は釣りスポットで警察が注意呼びかけ 北海道美深町 - TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1teTRBb0VIczNUVnVfdkFGZi1rejNWR1ROUldHT2hzSzJPNnR6d09ZT3o4ZXRQZU5Fa18wQTc1ZWFhREpkVnpRUTNHMXI4Rkt1UW5GMVJydzM2VDJ6R08yTWw1Ym9XMTg?oc=5",
+   "summary": "クマが車に飛びかかる瞬間をドラレコが記録 突然の出来事に「パニックになった」運転手は無事 付近は釣りスポットで警察が注意呼びかけ 北海道美深町 TBS NEWS DIG",
+   "date": "2026-09-30T07:00:00+00:00",
+   "source": "Google ニュース（北海道 釣り）",
+   "places": [],
+   "species": [],
+   "hakodate": false,
+   "firstSeen": "2026-12-10T06:11:56.482615+09:00"
+  },
+  {
    "title": "北海道籍小型いか釣り漁船の検挙（禁止区域内操業）について - 山口県ホームページ トップページ",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QTEJ6VWZJZVYtYkFfZ3lGSnNNVnpISnM2RTFpVDFJZXV1ZnVndzRvUVZBVVdMeGRNampxUDZma09zdm5iREtpYVk0NXlYdGc3amt2MW00X3FiTTF1R0pz?oc=5",
    "summary": "北海道籍小型いか釣り漁船の検挙（禁止区域内操業）について 山口県ホームページ トップページ",
@@ -11318,34 +11483,6 @@
    ],
    "hakodate": false,
    "firstSeen": "2026-11-05T23:43:36.141097+09:00"
-  },
-  {
-   "title": "スルメイカ８月５９トン 桧山好調、函館にも波及か【函館】 - 北海道ニュースリンク",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GYzFRa2NCWnVKS3NaQnJxTGxTOEg0TS1Ia25XWDFMY2k2MTVrUDlibXU0SWFPd2lUVFZmSGpFblh1UGJNSGE4bEVYeE4?oc=5",
-   "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-   "date": "2026-09-10T07:00:00+00:00",
-   "source": "Google ニュース（函館 釣り）",
-   "places": [
-    "函館"
-   ],
-   "species": [
-    "スルメイカ"
-   ],
-   "hakodate": true,
-   "firstSeen": "2026-11-18T09:59:20.452641+09:00"
-  },
-  {
-   "title": "「秋サケ」全国の産地で“記録的不漁”…スーパーでは1匹“88万円” 「1人1日3匹まで」北海道で釣り規制も（2026年9月10日掲載） - 日テレNEWS NNN",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81Yzhvc1J2LUdBNjBoclhxVlotZ0tBWnktbEV0enJ1TGRER0J4djFYNThRa2F3bUFUSXNrOTBlUjBtaG9MUDh5OVU0c3N3NmVSYlpFazQ5S29ZNjFrVzViRnJqNG5LczhFSTJVQ0xET3RicUJvUlZrblI3eFg?oc=5",
-   "summary": "「秋サケ」全国の産地で“記録的不漁”…スーパーでは1匹“88万円” 「1人1日3匹まで」北海道で釣り規制も（2026年9月10日掲載） 日テレNEWS NNN",
-   "date": "2026-09-10T07:00:00+00:00",
-   "source": "Google ニュース（北海道 釣り）",
-   "places": [],
-   "species": [
-    "サケ"
-   ],
-   "hakodate": false,
-   "firstSeen": "2026-11-25T17:43:50.917609+09:00"
   },
   {
    "title": "横津岳から袴腰岳へ",

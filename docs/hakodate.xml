@@ -4,7 +4,19 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Wed, 09 Dec 2026 14:52:13 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:11:56 +0900</lastBuildDate>
+    <item>
+      <title>豊浦のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/09/180000</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/09/180000</guid>
+      <pubDate>Wed, 09 Dec 2026 18:00:00 +0900</pubDate>
+      <description>北海道虻田郡豊浦町は、噴火湾・内浦湾側に面し、伊達市の西隣に位置する町です。豊浦漁港・大岸漁港・礼文漁港など町内の漁港を中心に、堤防や岸壁から気軽に楽しめる釣り場が点在しています。この記事では、豊浦で狙える魚や時期、仕掛け、注意点をわかりやすくまとめます。 豊浦はどんな釣り場？ 豊浦町は、噴火湾（内浦湾）の東側に位置し、伊達市の西隣にあります。町内には豊浦漁港、大岸漁港、礼文漁港などの漁港があり、いずれも堤防・岸壁から釣りができる、北海道らしい漁港の釣り場です。車で移動しながら複数の漁港を巡ることもできますが、漁港は仕事の場でもあります。作業の邪魔にならない場所を選び、譲り合って楽しみましょう。 釣れる魚と時期 豊浦の漁港で堤防・岸壁から狙える魚は、季節によって変わります。12月はコマイが中心シーズンとされる時期で、ほかにもカジカ、チカ、カレイ、根魚類などが季節の魚として挙げられます。Fi… ｜ 場所: 礼文漁港・豊浦漁港・大岸漁港・噴火湾・豊浦・伊達・虻田 / 魚種: コマイ・カジカ・チカ・カレイ（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:place>礼文漁港</fog:place>
+      <fog:lat>42.57551</fog:lat>
+      <fog:lon>140.59969</fog:lon>
+      <fog:species>コマイ・カジカ・チカ・カレイ</fog:species>
+    </item>
     <item>
       <title>カジカップを開催しました！</title>
       <link>http://blog.fs-impact.com/?eid=1719</link>
@@ -2001,18 +2013,6 @@
       <fog:lat>42.57300</fog:lat>
       <fog:lon>140.69200</fog:lon>
       <fog:species>ヒラメ</fog:species>
-    </item>
-    <item>
-      <title>スルメイカ８月５９トン 桧山好調、函館にも波及か【函館】 - 北海道ニュースリンク</title>
-      <link>https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GYzFRa2NCWnVKS3NaQnJxTGxTOEg0TS1Ia25XWDFMY2k2MTVrUDlibXU0SWFPd2lUVFZmSGpFblh1UGJNSGE4bEVYeE4?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GYzFRa2NCWnVKS3NaQnJxTGxTOEg0TS1Ia25XWDFMY2k2MTVrUDlibXU0SWFPd2lUVFZmSGpFblh1UGJNSGE4bEVYeE4?oc=5</guid>
-      <pubDate>Thu, 10 Sep 2026 07:00:00 +0000</pubDate>
-      <description>Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News. ｜ 場所: 函館 / 魚種: スルメイカ（Google ニュース（函館 釣り））</description>
-      <category>Google ニュース（函館 釣り）</category>
-      <fog:place>函館</fog:place>
-      <fog:lat>41.76870</fog:lat>
-      <fog:lon>140.72900</fog:lon>
-      <fog:species>スルメイカ</fog:species>
     </item>
     <item>
       <title>横津岳から袴腰岳へ</title>
