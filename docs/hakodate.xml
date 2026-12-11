@@ -4,7 +4,19 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Fri, 11 Dec 2026 14:56:01 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:39:03 +0900</lastBuildDate>
+    <item>
+      <title>ヤリイカの仕掛け・道具まとめ｜エギングとウキ釣りの両対応</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/11/180000</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/11/180000</guid>
+      <pubDate>Fri, 11 Dec 2026 18:00:00 +0900</pubDate>
+      <description>12月から4月にかけて本格化する北海道のヤリイカ。道南や積丹などの堤防や漁港では、夜になるとヤリイカを狙う釣り人が増えます。この記事では、ヤリイカ釣りの2つの釣り方「エギング」と「ウキ釣り」の道具を、両対応でまとめます。初めてヤリイカ釣りの道具をそろえる人や、釣り方の使い分けを知りたい人向けの内容です。 （写真はイメージです。写真：Pexels） ヤリイカのエギングとは？夜の堤防から狙う エギングは、エギと呼ばれるイカ専用のルアーを投げて、シャクって（竿をあおって）誘う釣り方です。ヤリイカは夜に堤防の際まで寄ってくるため、常夜灯の明かりの周辺や、漁港の明かりが届く場所が狙い目とされています。エギを投げて広い範囲を探れるのが、エギングの大きな利点です。 ヤリイカのエギングでは、エギを底まで沈めてから、ゆっくりとシャクリを入れて誘うのが基本の流れです。イカはエギに抱きつくように掛かるため、アタ… ｜ 場所: 道南・積丹 / 魚種: ヤリイカ・イカ（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:place>道南</fog:place>
+      <fog:lat>41.90000</fog:lat>
+      <fog:lon>140.50000</fog:lon>
+      <fog:species>ヤリイカ・イカ</fog:species>
+    </item>
     <item>
       <title>沖根爆ったよーヽ(^。^)ノMAX５６ｃｍ</title>
       <link>https://www.magicalhour.net/2026/12/10/%E6%B2%96%E6%A0%B9%E7%88%86%E3%81%A3%E3%81%9F%E3%82%88%E3%83%BC%E3%83%BD-%E3%83%8Emax%EF%BC%95%EF%BC%96%EF%BD%83%EF%BD%8D/</link>
@@ -296,6 +308,30 @@
       <title>29 HIT kuro さん 2026-12-06 14:21 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 またスッテに！おっぱいスッテ釣れます！🤣 同じパターンで！ 詳細ページ →</title>
       <link>https://www.yamaria.com/catches/1333430</link>
       <guid isPermaLink="true">https://www.yamaria.com/catches/1333430</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>19 HIT kuro さん 2026-12-06 14:37 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 またまた可愛い黄色のスッテに！🤣 中層で！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1333710</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1333710</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>18 HIT kuro さん 2026-12-06 14:31 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 ダブルでも掛かってます！ 中層で！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1333709</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1333709</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
       <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
       <category>エギCOM 函館</category>
