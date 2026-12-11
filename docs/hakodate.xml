@@ -4,7 +4,7 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Thu, 10 Dec 2026 18:44:52 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:56:01 +0900</lastBuildDate>
     <item>
       <title>沖根爆ったよーヽ(^。^)ノMAX５６ｃｍ</title>
       <link>https://www.magicalhour.net/2026/12/10/%E6%B2%96%E6%A0%B9%E7%88%86%E3%81%A3%E3%81%9F%E3%82%88%E3%83%BC%E3%83%BD-%E3%83%8Emax%EF%BC%95%EF%BC%96%EF%BD%83%EF%BD%8D/</link>
@@ -27,6 +27,18 @@
       <fog:place>函館</fog:place>
       <fog:lat>41.76870</fog:lat>
       <fog:lon>140.72900</fog:lon>
+    </item>
+    <item>
+      <title>43 HIT satokun さん 2026-12-10 18:08 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 ＃エギチャレX2026 初ポイントに入りました 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1333439</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1333439</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
     </item>
     <item>
       <title>豊浦のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
@@ -260,6 +272,30 @@
       <title>16 HIT Bマサ さん 2026-12-06 16:17 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 ＃エギチャレX2026 ボトム付近で！ 詳細ページ →</title>
       <link>https://www.yamaria.com/catches/1332967</link>
       <guid isPermaLink="true">https://www.yamaria.com/catches/1332967</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>29 HIT kuro さん 2026-12-06 14:24 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 ず〜っと連チャン🎵 同じパターンで！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1333431</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1333431</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>29 HIT kuro さん 2026-12-06 14:21 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 またスッテに！おっぱいスッテ釣れます！🤣 同じパターンで！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1333430</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1333430</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
       <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
       <category>エギCOM 函館</category>
@@ -2026,18 +2062,6 @@
       <fog:species>ガヤ・クロソイ・ブリ</fog:species>
     </item>
     <item>
-      <title>ぼちぼちいい感じ！【フリーショット】逆フリーリグ？の解説【フリーダウンショット】</title>
-      <link>https://www.magicalhour.net/2026/09/11/%E3%81%BC%E3%81%A1%E3%81%BC%E3%81%A1%E3%81%84%E3%81%84%E6%84%9F%E3%81%98-%E3%83%95%E3%83%AA%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-%E9%80%86%E3%83%95%E3%83%AA%E3%83%BC%E3%83%AA%E3%82%B0-%E3%81%AE%E8%A7%A3%E8%AA%AC-%E3%83%95%E3%83%AA%E3%83%BC%E3%83%80%E3%82%A6%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88/</link>
-      <guid isPermaLink="true">https://www.magicalhour.net/2026/09/11/%E3%81%BC%E3%81%A1%E3%81%BC%E3%81%A1%E3%81%84%E3%81%84%E6%84%9F%E3%81%98-%E3%83%95%E3%83%AA%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-%E9%80%86%E3%83%95%E3%83%AA%E3%83%BC%E3%83%AA%E3%82%B0-%E3%81%AE%E8%A7%A3%E8%AA%AC-%E3%83%95%E3%83%AA%E3%83%BC%E3%83%80%E3%82%A6%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88/</guid>
-      <pubDate>Fri, 11 Sep 2026 19:03:10 +0900</pubDate>
-      <description>９月１０，１１日ヒラメ。ぼちぼち順調な釣れ具合。大型も出ました(^^)/ 平和な日が続きます。良い凪良い天気(*^_^*) １０日は良型が多かったです 朝から順調に数を伸ばし良型もそこそこ こちらは６６ｃｍ！ハリスの長さが鍵？おめでとうございます(^^)/ 今日も出ましたがお写真は無し。小ぶりなヒラメばかりでした 時間帯によって釣れたり釣れなかったり。時合いもあると思います サイズもまちまち。良型多数の日もあれば小型ばかりの日も。それも結果でしかなく、運の問題かと ともかく魚は居るので良いタイミングで掛けて下さい！ シシャモダウンショット うん、まぁ普通に釣れます 昔よくやっていたマジカルパニックの派生形です 釣れる釣れないで言えば釣れますが、良く釣れるかと聞かれればまぁ普通。バケの方が釣れるけどルアーよりは断然釣れる 沢山釣るための手段では無く、釣りを楽しみたい人向きの釣り方です ルアー… ｜ 場所: 豊浦 / 魚種: ヒラメ（マジカルアワー（噴火湾の遊漁船））</description>
-      <category>マジカルアワー（噴火湾の遊漁船）</category>
-      <fog:place>豊浦</fog:place>
-      <fog:lat>42.57300</fog:lat>
-      <fog:lon>140.69200</fog:lon>
-      <fog:species>ヒラメ</fog:species>
-    </item>
-    <item>
       <title>横津岳から袴腰岳へ</title>
       <link>http://vi159xz3.exblog.jp/31056052/</link>
       <guid isPermaLink="true">http://vi159xz3.exblog.jp/31056052/</guid>
@@ -2579,6 +2603,15 @@
       <fog:lon>140.26500</fog:lon>
     </item>
     <item>
+      <title>堤防アイナメ釣りシーズン別攻略法【北海道】 春夏秋冬の魚の習性を理解して釣果に繋げよう - TSURINEWS</title>
+      <link>https://news.google.com/rss/articles/CBMiQkFVX3lxTE84LUxMbUxpZ2pkdVBuRDNhaXRTX0NuNThfQzQ0b2NHUlVSMjRGVjhVVHBWVHEwclhja2xCeGlzaE42QQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiQkFVX3lxTE84LUxMbUxpZ2pkdVBuRDNhaXRTX0NuNThfQzQ0b2NHUlVSMjRGVjhVVHBWVHEwclhja2xCeGlzaE42QQ?oc=5</guid>
+      <pubDate>Sun, 23 Feb 2025 08:00:00 +0000</pubDate>
+      <description>堤防アイナメ釣りシーズン別攻略法【北海道】 春夏秋冬の魚の習性を理解して釣果に繋げよう TSURINEWS ｜ 魚種: アイナメ（Google ニュース（道南 釣果））</description>
+      <category>Google ニュース（道南 釣果）</category>
+      <fog:species>アイナメ</fog:species>
+    </item>
+    <item>
       <title>GREEの人気ソーシャルゲーム「釣り★スタ」「探検ドリランド」が年末年始に伝説の大人気作品「北斗の拳」とコラボを開催！ - 株式会社コアミックス</title>
       <link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EeVBVQXpONkZtd1h5WHB4aGhqRXpuNVpILU0tcV8zT05yWUhTeVBDSWw5YkI4ZmowaHdmelJYSGxUcXJTeFhkNHhGLWdpX2VqbXJSNDNqV3lmcHdrbUNIaXRrRUV0dw?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EeVBVQXpONkZtd1h5WHB4aGhqRXpuNVpILU0tcV8zT05yWUhTeVBDSWw5YkI4ZmowaHdmelJYSGxUcXJTeFhkNHhGLWdpX2VqbXJSNDNqV3lmcHdrbUNIaXRrRUV0dw?oc=5</guid>
@@ -2596,15 +2629,6 @@
       <pubDate>Sun, 03 Nov 2024 07:00:00 +0000</pubDate>
       <description>ロックフィッシュ開幕！【日本列島縦断テスト釣行旅 in 北海道 】～トモ清水のガッ釣りソルト～ LureNews（Google ニュース（道南 釣果））</description>
       <category>Google ニュース（道南 釣果）</category>
-    </item>
-    <item>
-      <title>大型のニジマスとアメマスを釣る秋の北海道 - ANA</title>
-      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GcGxVejM4Ry14S0dPMi1jakpxOGgzSEFVVlZ1XzlQX3JBWUU2bFZqdkM1ekhUN3dXSE12bE5aTUlRQVMxSnZmTUk1WVJmZlRxMDNYb1V5dXlpSWcycnA1Rg?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GcGxVejM4Ry14S0dPMi1jakpxOGgzSEFVVlZ1XzlQX3JBWUU2bFZqdkM1ekhUN3dXSE12bE5aTUlRQVMxSnZmTUk1WVJmZlRxMDNYb1V5dXlpSWcycnA1Rg?oc=5</guid>
-      <pubDate>Tue, 15 Oct 2024 07:00:00 +0000</pubDate>
-      <description>Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News. ｜ 魚種: ニジマス（Google ニュース（道南 釣果））</description>
-      <category>Google ニュース（道南 釣果）</category>
-      <fog:species>ニジマス</fog:species>
     </item>
     <item>
       <title>堤防ロックフィッシュゲームで50cmのアイナメをキャッチ！【北海道・噴火湾エリア】 - TSURINEWS</title>
