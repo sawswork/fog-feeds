@@ -4,7 +4,7 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Sat, 12 Dec 2026 23:52:24 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 14:58:51 +0900</lastBuildDate>
     <item>
       <title>2026ナイトロック②（初！ベイトタックル！）</title>
       <link>https://sshiimaaa.hatenablog.com/entry/2026/12/12/185339</link>
@@ -26,6 +26,18 @@
       <fog:lon>140.72900</fog:lon>
     </item>
     <item>
+      <title>55 HIT satokun さん 2026-12-12 21:41 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 ＃エギチャレX2026 色々と試してみましたが今日は全くダメ💦 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1334102</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1334102</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
       <title>ヤリイカの仕掛け・道具まとめ｜エギングとウキ釣りの両対応</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/12/11/180000</link>
       <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/11/180000</guid>
@@ -36,6 +48,18 @@
       <fog:lat>41.90000</fog:lat>
       <fog:lon>140.50000</fog:lon>
       <fog:species>ヤリイカ・イカ</fog:species>
+    </item>
+    <item>
+      <title>19 HIT Bマサ さん 2026-12-11 21:02 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 中層で！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1334205</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1334205</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
     </item>
     <item>
       <title>沖根爆ったよーヽ(^。^)ノMAX５６ｃｍ</title>
@@ -100,6 +124,18 @@
       <title>生スルメイカ、10年間で最多 11月の函館魚市場取扱量 小型船釣り漁好調 - 北海道新聞デジタル</title>
       <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxPck5XMUF4eG56bVlyamFJZXhTb212QXk1RTc4REdFSnBkdXZmZkpXRzhiUHhKUG1IQnoxWHQwazR4blVZQVNSNUplMnVaN0RwekNlVDNtYXFxVHhlbEs3QU5nRWVqVnRSZnI4WWJtTmdHNHpqMXViaHlrdXUyNTdoYWxKR0lBYlV5?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiiAFBVV95cUxPck5XMUF4eG56bVlyamFJZXhTb212QXk1RTc4REdFSnBkdXZmZkpXRzhiUHhKUG1IQnoxWHQwazR4blVZQVNSNUplMnVaN0RwekNlVDNtYXFxVHhlbEs3QU5nRWVqVnRSZnI4WWJtTmdHNHpqMXViaHlrdXUyNTdoYWxKR0lBYlV5?oc=5</guid>
+      <pubDate>Wed, 09 Dec 2026 00:16:22 +0000</pubDate>
+      <description>生スルメイカ、10年間で最多 11月の函館魚市場取扱量 小型船釣り漁好調 北海道新聞デジタル ｜ 場所: 函館 / 魚種: スルメイカ（Google ニュース（函館 釣り））</description>
+      <category>Google ニュース（函館 釣り）</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>スルメイカ</fog:species>
+    </item>
+    <item>
+      <title>生スルメイカ、10年間で最多 11月の函館魚市場取扱量 小型船釣り漁好調 - 北海道新聞デジタル</title>
+      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc0VjNldCWHdpUW1zVW56YzV2OG9mazhjbVRZVlJiTDh4NWQwMnJmRm93MHBPNW5VcVZuN3BnNGJjVHRnNXFJQmdQbnFjT3FvZlBUR0xRTGV0Q2kxaGZBVk54ZjRwMm0tVUdpNmZTZERXVWpaRFdXY3U1a05yVTBBYTNQUzRqVHJx?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc0VjNldCWHdpUW1zVW56YzV2OG9mazhjbVRZVlJiTDh4NWQwMnJmRm93MHBPNW5VcVZuN3BnNGJjVHRnNXFJQmdQbnFjT3FvZlBUR0xRTGV0Q2kxaGZBVk54ZjRwMm0tVUdpNmZTZERXVWpaRFdXY3U1a05yVTBBYTNQUzRqVHJx?oc=5</guid>
       <pubDate>Wed, 09 Dec 2026 00:16:22 +0000</pubDate>
       <description>生スルメイカ、10年間で最多 11月の函館魚市場取扱量 小型船釣り漁好調 北海道新聞デジタル ｜ 場所: 函館 / 魚種: スルメイカ（Google ニュース（函館 釣り））</description>
       <category>Google ニュース（函館 釣り）</category>
@@ -352,6 +388,42 @@
       <title>18 HIT kuro さん 2026-12-06 14:31 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 ダブルでも掛かってます！ 中層で！ 詳細ページ →</title>
       <link>https://www.yamaria.com/catches/1333709</link>
       <guid isPermaLink="true">https://www.yamaria.com/catches/1333709</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>27 HIT kuro さん 2026-12-06 18:35 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 そのままずっと釣れ続け100パイで終了です 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1334178</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1334178</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>26 HIT kuro さん 2026-12-06 14:47 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 中層で！ ずっと釣れてます🎵 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1334177</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1334177</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>26 HIT kuro さん 2026-12-06 14:40 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 タブルで🎵 中層です！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1334176</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1334176</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
       <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
       <category>エギCOM 函館</category>
