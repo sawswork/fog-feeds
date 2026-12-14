@@ -4,7 +4,7 @@
     <title>北海道の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>北海道全域の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Mon, 14 Dec 2026 06:47:41 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:19:19 +0900</lastBuildDate>
     <item>
       <title>1月に今釣れるおすすめの魚！ワカサギ・チカ・ホッケなど</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/06/073309</link>
@@ -22,6 +22,41 @@
       <description>1月の北海道は、一年で最も寒さが厳しい時期です。雪と氷に覆われた景色の中でも、釣りの楽しみはしっかりあります。氷上でのワカサギ釣りが本番を迎え、港ではチカやホッケの数釣りも楽しめる季節です。 この記事では、1月に北海道で今釣れるおすすめの魚を5つ紹介します。極寒の中での釣りになるので、防寒と安全にしっかり気をつけて、真冬の釣りを楽しみましょう。 1月に今釣れる魚！ ワカサギ （写真はイメージです） ワカサギは、1月の氷上釣りシーズン本番の主役です。氷に穴を開けて狙うワカサギ釣りは、北海道の冬ならではの楽しみで、群れに当たればたくさんの釣果が期待できます。ただし、氷上釣りができるのは解禁した場所だけで、氷の厚さや状態は日々変わります。必ず現地の解禁情報と氷の状態を確認してから出かけましょう。詳しくは、こちらのワカサギ釣りの始め方ガイドも参考にしてください。 ワカサギ釣りの始め方｜氷上釣りの道… ｜ 魚種: チカ・ホッケ（みんなの北海道釣り情報）</description>
       <category>みんなの北海道釣り情報</category>
       <fog:species>チカ・ホッケ</fog:species>
+    </item>
+    <item>
+      <title>神恵内のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/14/180000</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/14/180000</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0900</pubDate>
+      <description>※2026年12月に公開しました。ポイントの立入可否やルールは変わることがあるため、出かける前に最新情報の確認をお願いします。 神恵内漁港は、積丹半島の西側・古宇郡神恵内村にある漁港です。ホッケの魚影が濃いことで知られ、春と秋〜初冬に接岸するホッケの数釣りが楽しめます。冬はカジカやガヤ、ソイといった根魚の夜釣りも魅力です。この記事では、神恵内漁港のおすすめポイント、釣れる魚と時期、注意点をわかりやすくまとめます。 神恵内漁港で釣れる魚と時期 春：ホッケ（接岸の数釣り）、カレイ類（マガレイ・クロガシラ・スナガレイ）、アメマス・サクラマス（古宇川河口周辺、規制に注意） 夏：ヒラメ、ガヤ、ソイ 秋：ホッケ（10〜12月も接岸シーズン）、チカ、サケ（アキアジ、8月末〜10月頃・ルール確認必須） 冬：カジカ、ガヤ、クロソイ。南防波堤まわりは夜釣りのガヤ・ソイが狙えます 冬に狙える魚の全体像は 冬に今… ｜ 場所: 神恵内漁港・積丹 / 魚種: ホッケ・カジカ・ガヤ・ソイ・カレイ・マガレイ・クロガシラ・スナガレイ・サクラマス・ヒラメ・チカ・サケ・アキアジ・クロソイ（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:place>神恵内漁港</fog:place>
+      <fog:lat>43.14281</fog:lat>
+      <fog:lon>140.42151</fog:lon>
+      <fog:species>ホッケ・カジカ・ガヤ・ソイ・カレイ・マガレイ・クロガシラ・スナガレイ・サクラマス・ヒラメ・チカ・サケ・アキアジ・クロソイ</fog:species>
+    </item>
+    <item>
+      <title>岩内のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/14/120000</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/14/120000</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0900</pubDate>
+      <description>※2026年12月に公開しました。ポイントの立入可否やルールは変わることがあるため、出かける前に最新情報の確認をお願いします。 岩内港は、後志・岩内町にある北海道でも大型の港です。札幌からは車で約2時間。埠頭が広く、車横付けできる場所やトイレもあり、ファミリーからベテランまで楽しめる釣り場として長く親しまれています。この記事では、岩内港のおすすめポイント、釣れる魚と時期、注意点をわかりやすくまとめます。 岩内港で釣れる魚と時期 春：カレイ類（マガレイ・クロガシラ・スナガレイ）、ホッケ、ソイ 夏：マメイカ・マイカなどのイカ類、ヒラメ 秋：ホッケ、アイナメ（アブラコ）、チカ、サバ 冬：カジカ、アメマス。12月はアメマスが港内でホッケ狙いの合間に顔を出す時期です 冬に狙える魚の全体像は 冬に今釣れるおすすめの魚 の記事、近くの 余市のおすすめ釣りポイント の記事もあわせて参考にしてください。 ポ… ｜ 場所: 岩内港・札幌・余市・岩内 / 魚種: カレイ・マガレイ・クロガシラ・スナガレイ・ホッケ・ソイ・イカ・マイカ・ヒラメ・アイナメ・アブラコ・チカ・サバ・カジカ（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:place>岩内港</fog:place>
+      <fog:lat>42.99305</fog:lat>
+      <fog:lon>140.50957</fog:lon>
+      <fog:species>カレイ・マガレイ・クロガシラ・スナガレイ・ホッケ・ソイ・イカ・マイカ・ヒラメ・アイナメ・アブラコ・チカ・サバ・カジカ</fog:species>
+    </item>
+    <item>
+      <title>2026/12/14 △▲△ﾌﾞﾛｰｳｨﾝ!140S入荷しました！！△▲△</title>
+      <link>https://www.tackleberry.co.jp/shop/30011066/2026/12/14/%e2%96%b3%e2%96%b2%e2%96%b3%ef%be%8c%ef%be%9e%ef%be%9b%ef%bd%b0%ef%bd%b3%ef%bd%a8%ef%be%9d140s%e5%85%a5%e8%8d%b7%e3%81%97%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3-2/</link>
+      <guid isPermaLink="true">https://www.tackleberry.co.jp/shop/30011066/2026/12/14/%e2%96%b3%e2%96%b2%e2%96%b3%ef%be%8c%ef%be%9e%ef%be%9b%ef%bd%b0%ef%bd%b3%ef%bd%a8%ef%be%9d140s%e5%85%a5%e8%8d%b7%e3%81%97%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3-2/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+      <description>Just another 釣具の販売｜中古釣具オークション、高価買取、通販【タックルベリー】サイト site ｜ 場所: 函館（タックルベリー函館店）</description>
+      <category>タックルベリー函館店</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
     </item>
     <item>
       <title>余市のおすすめ釣りポイント｜釣れる魚・時期・注意点をわかりやすく！</title>
@@ -102,6 +137,24 @@
       <fog:place>函館</fog:place>
       <fog:lat>41.76870</fog:lat>
       <fog:lon>140.72900</fog:lon>
+    </item>
+    <item>
+      <title>19 HIT じょー作 さん 2026-12-13 01:30 ツツイカ：100g〜300g 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 一瞬マイカ🦑アタフタしてるうちにチャス逃しこの1杯で終了😭 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1334613</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1334613</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ・マイカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ・マイカ</fog:species>
+    </item>
+    <item>
+      <title>20 HIT じょー作 さん 2026-12-13 00:50 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 根掛かりの恐怖と戦いながら底で粘り🦑 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1334612</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1334612</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
     </item>
     <item>
       <title>2026ナイトロック②（初！ベイトタックル！）</title>
@@ -187,6 +240,33 @@
       <fog:place>函館</fog:place>
       <fog:lat>41.76870</fog:lat>
       <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>74 HIT タクポン さん 2026-12-12 15:25 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 明るいうちにベタ底でキャッチ！ 暗くなると釣れなくなるとの事なので、今のうちに投げま</title>
+      <link>https://www.yamaria.com/catches/1334640</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1334640</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>21 HIT Bマサ さん 2026-12-12 23:05 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 本日2ヶ所目イカの姿見えるけどヤル気無し。ボトムチョンチョンでようやく 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1334626</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1334626</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>22 HIT Bマサ さん 2026-12-12 21:30 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 同じパターンで！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1334625</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1334625</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
       <fog:species>イカ</fog:species>
     </item>
     <item>
@@ -301,6 +381,15 @@
       <fog:place>函館</fog:place>
       <fog:lat>41.76870</fog:lat>
       <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>21 HIT Bマサ さん 2026-12-11 21:51 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 表層だらっと！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1334624</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1334624</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
       <fog:species>イカ</fog:species>
     </item>
     <item>
@@ -498,6 +587,27 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
       <description>魚種: イカ（エギCOM 北海道）</description>
       <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>51 HIT タクポン さん 2026-12-10 20:27 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 中層付近探って2ハイ目キャッチ！ 時速1パイペースなので終了しました。 詳細ページ </title>
+      <link>https://www.yamaria.com/catches/1334638</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1334638</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>50 HIT タクポン さん 2026-12-10 19:53 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 積丹は全く反応無くなったので小樽に移動。 中層付近でキャッチ！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1334637</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1334637</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 小樽・積丹 / 魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:place>小樽</fog:place>
+      <fog:lat>43.19100</fog:lat>
+      <fog:lon>141.00000</fog:lon>
       <fog:species>イカ</fog:species>
     </item>
     <item>
@@ -4806,6 +4916,18 @@
       <fog:species>ソイ</fog:species>
     </item>
     <item>
+      <title>坊主で終われない-ソイ32㎝</title>
+      <link>https://vi159xz3.exblog.jp/31221321/</link>
+      <guid isPermaLink="true">https://vi159xz3.exblog.jp/31221321/</guid>
+      <pubDate>Sun, 15 Nov 2026 08:01:03 +0900</pubDate>
+      <description>デカアブを釣りに南茅部に行くことにした。 秋晴れの青空が眩しい。 南茅部南部の磯は風無く、釣りやすそうなコンディション。 順調なスタートだったが、釣りはかなりの苦戦となった。 アタリはあるものの、ガツンと食ってくれないお魚さんたち。 ２度食わせることに成功して、あげようとするも針を外されてしまう。 午前９時に釣り始め一度ポイントを変えて３時間、嫌な感じになってきた。 魚無しで帰れないので... ｜ 場所: 南茅部 / 魚種: ソイ（八雲の釣りブログ（exblog））</description>
+      <category>八雲の釣りブログ（exblog）</category>
+      <fog:place>南茅部</fog:place>
+      <fog:lat>41.93400</fog:lat>
+      <fog:lon>140.95900</fog:lon>
+      <fog:species>ソイ</fog:species>
+    </item>
+    <item>
       <title>20 HIT ふみ さん 2026-11-15 05:50 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 再びラインがピンと張りました👍 詳細ページ →</title>
       <link>https://www.yamaria.com/catches/1323430</link>
       <guid isPermaLink="true">https://www.yamaria.com/catches/1323430</guid>
@@ -6203,6 +6325,18 @@
       <title>秋の南茅部開幕-アブラコ40㎝</title>
       <link>http://vi159xz3.exblog.jp/31209385/</link>
       <guid isPermaLink="true">http://vi159xz3.exblog.jp/31209385/</guid>
+      <pubDate>Tue, 10 Nov 2026 18:57:39 +0900</pubDate>
+      <description>しばらく川釣りでイワナやヤマメを釣っていたので、 デカい海魚の強烈な引きが恋しくなった。 11月に入り、秋シーズンが開幕した南茅部の南部に行くことにした。 前日は波風が荒れて、釣りはちょっと無理かもという感じだったが、 今日は波が少し収まって磯に入れた。 それでも磯に波が被っていたので、入る場所に制限のある釣行となった。 向かい風を受けながら投げていると小さいアタリが何度か繰り返される... ｜ 場所: 南茅部 / 魚種: アブラコ・ヤマメ（八雲の釣りブログ（exblog））</description>
+      <category>八雲の釣りブログ（exblog）</category>
+      <fog:place>南茅部</fog:place>
+      <fog:lat>41.93400</fog:lat>
+      <fog:lon>140.95900</fog:lon>
+      <fog:species>アブラコ・ヤマメ</fog:species>
+    </item>
+    <item>
+      <title>秋南茅部開幕-アブラコ40㎝</title>
+      <link>https://vi159xz3.exblog.jp/31209385/</link>
+      <guid isPermaLink="true">https://vi159xz3.exblog.jp/31209385/</guid>
       <pubDate>Tue, 10 Nov 2026 18:57:39 +0900</pubDate>
       <description>しばらく川釣りでイワナやヤマメを釣っていたので、 デカい海魚の強烈な引きが恋しくなった。 11月に入り、秋シーズンが開幕した南茅部の南部に行くことにした。 前日は波風が荒れて、釣りはちょっと無理かもという感じだったが、 今日は波が少し収まって磯に入れた。 それでも磯に波が被っていたので、入る場所に制限のある釣行となった。 向かい風を受けながら投げていると小さいアタリが何度か繰り返される... ｜ 場所: 南茅部 / 魚種: アブラコ・ヤマメ（八雲の釣りブログ（exblog））</description>
       <category>八雲の釣りブログ（exblog）</category>
@@ -8206,6 +8340,17 @@
       <fog:lon>140.72900</fog:lon>
     </item>
     <item>
+      <title>キミを追いかけて-川雨鱒46㎝</title>
+      <link>https://vi159xz3.exblog.jp/31181845/</link>
+      <guid isPermaLink="true">https://vi159xz3.exblog.jp/31181845/</guid>
+      <pubDate>Sat, 31 Oct 2026 18:08:28 +0900</pubDate>
+      <description>先週逃がした大魚が頭を離れない。 釣れても釣れなくても良いので、一度、逃がしたポイントに行くことにした。朝もやのかかる林道。 場所は函館の市街地に河口を持つ、大きな川の上流。 大魚と共に、骨酒のネタになる小さなイワナも釣りたい。 木、金と雨が降っても川の水は綺麗なまま。 少し濁りが入ってくれたら良かったのだけど、透明感のある川の光景に癒されつつも、 イメージにあった大物を釣るためのシチ... ｜ 場所: 函館（八雲の釣りブログ（exblog））</description>
+      <category>八雲の釣りブログ（exblog）</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+    </item>
+    <item>
       <title>北海道の釣りが分かる情報サイト「TSURETA」 11月30日まで有料会員対象プレゼントキャンペーン実施中 - 北海道新聞デジタル</title>
       <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5UTk1VmxGTFl6THhqVTliejRYeTBBQW5oUnRtbUJBOE5Vb1h2VHhRQjFtdkExM0pNTUVPVTRkZHJOS3lGbjNmcWc4LWczU0RmeWthYjBCRVU2QQ?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5UTk1VmxGTFl6THhqVTliejRYeTBBQW5oUnRtbUJBOE5Vb1h2VHhRQjFtdkExM0pNTUVPVTRkZHJOS3lGbjNmcWc4LWczU0RmeWthYjBCRVU2QQ?oc=5</guid>
@@ -8228,6 +8373,17 @@
       <title>イワナの骨酒を飲むために</title>
       <link>http://vi159xz3.exblog.jp/31174701/</link>
       <guid isPermaLink="true">http://vi159xz3.exblog.jp/31174701/</guid>
+      <pubDate>Tue, 27 Oct 2026 21:45:49 +0900</pubDate>
+      <description>イワナの骨酒が飲みたくなった 寒くなってきた秋の夜に、沸騰させた日本酒をからからに焼いたイワナにかけて、 味わう一杯。 これは釣りに行くしかない。 函館市街地の東部地区に河口を持つ、大き目の川…。 ここはイワナが良く釣れる。 目的は20センチ以下の小さなイワナ。 生臭くならないようにからからに焼くので、火が通りやすい小さいイワナが骨酒には良い。 紅葉の進む森。 大きな雨が降った３日後... ｜ 場所: 函館（八雲の釣りブログ（exblog））</description>
+      <category>八雲の釣りブログ（exblog）</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+    </item>
+    <item>
+      <title>川で暴れる大魚を逃す</title>
+      <link>https://vi159xz3.exblog.jp/31174701/</link>
+      <guid isPermaLink="true">https://vi159xz3.exblog.jp/31174701/</guid>
       <pubDate>Tue, 27 Oct 2026 21:45:49 +0900</pubDate>
       <description>イワナの骨酒が飲みたくなった 寒くなってきた秋の夜に、沸騰させた日本酒をからからに焼いたイワナにかけて、 味わう一杯。 これは釣りに行くしかない。 函館市街地の東部地区に河口を持つ、大き目の川…。 ここはイワナが良く釣れる。 目的は20センチ以下の小さなイワナ。 生臭くならないようにからからに焼くので、火が通りやすい小さいイワナが骨酒には良い。 紅葉の進む森。 大きな雨が降った３日後... ｜ 場所: 函館（八雲の釣りブログ（exblog））</description>
       <category>八雲の釣りブログ（exblog）</category>
@@ -8456,6 +8612,18 @@
       <fog:species>アブラコ</fog:species>
     </item>
     <item>
+      <title>道なき道を行った恵山</title>
+      <link>https://vi159xz3.exblog.jp/31137064/</link>
+      <guid isPermaLink="true">https://vi159xz3.exblog.jp/31137064/</guid>
+      <pubDate>Wed, 07 Oct 2026 21:03:23 +0900</pubDate>
+      <description>駒ケ岳に行きたいと思っていたのだけど、噴火警戒レベルがあがって ゲートが閉じたので恵山を登ることにした。 南茅部経由で椴法華に向かう途中、磯を眺めた。 そろそろアブラコのシーズンになる。この写真の海にも来るかもしれない。 恵風ホテルの駐車場に車を停めて、登山を開始。 この時、ヤマップなどで登山口を確認しなかったので、間違えた道を行ってしまい。 そのせいで貴重な体験をすることに。 車を停... ｜ 場所: 南茅部・椴法華・恵山 / 魚種: アブラコ（八雲の釣りブログ（exblog））</description>
+      <category>八雲の釣りブログ（exblog）</category>
+      <fog:place>南茅部</fog:place>
+      <fog:lat>41.93400</fog:lat>
+      <fog:lon>140.95900</fog:lon>
+      <fog:species>アブラコ</fog:species>
+    </item>
+    <item>
       <title>釣り人が海岸近くにごみ投棄 クマ呼び寄せる恐れ サケ漁盛んな北海道斜里町 - テレ朝NEWS</title>
       <link>https://news.google.com/rss/articles/CBMickFVX3lxTFBhOGdVamEzVDBDdXc0cG9SbFlWQ2M0ejhVU0F0akhEQm5sLXJ0RkRaUXBOQTBDZGpFTjJNVUs3ODY2OE1odEtseFBRTUV5OHlkRmhhWG0wZzFranFJcHdobEMxNmVUUnNBMzhoelVoUkZpdw?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMickFVX3lxTFBhOGdVamEzVDBDdXc0cG9SbFlWQ2M0ejhVU0F0akhEQm5sLXJ0RkRaUXBOQTBDZGpFTjJNVUs3ODY2OE1odEtseFBRTUV5OHlkRmhhWG0wZzFranFJcHdobEMxNmVUUnNBMzhoelVoUkZpdw?oc=5</guid>
@@ -8519,6 +8687,17 @@
       <title>汐首山-夏の終わり</title>
       <link>http://vi159xz3.exblog.jp/31121429/</link>
       <guid isPermaLink="true">http://vi159xz3.exblog.jp/31121429/</guid>
+      <pubDate>Thu, 01 Oct 2026 20:24:08 +0900</pubDate>
+      <description>青空が余りにも青かったので9月末の週末に汐首山に行った。 夏の終わりに海を眺めたくなったのだ。 奥に見えるのが汐首岬。 頂上にある電波塔を目指す。 釜谷のバイパスの電光掲示板を超えてすぐ、山側に入る。 少し行くと汐首山の登山の起点となるゲートがある。 先行者の車を何台か見て、青空の元ゆっくりと歩き始める。 クワガタの雌も同じ道を歩いている。 30分ほど登ると稜線に出た。 函館山方面も... ｜ 場所: 函館山・釜谷・汐首（八雲の釣りブログ（exblog））</description>
+      <category>八雲の釣りブログ（exblog）</category>
+      <fog:place>函館山</fog:place>
+      <fog:lat>41.75900</fog:lat>
+      <fog:lon>140.70500</fog:lon>
+    </item>
+    <item>
+      <title>汐首山-夏の終わり</title>
+      <link>https://vi159xz3.exblog.jp/31121429/</link>
+      <guid isPermaLink="true">https://vi159xz3.exblog.jp/31121429/</guid>
       <pubDate>Thu, 01 Oct 2026 20:24:08 +0900</pubDate>
       <description>青空が余りにも青かったので9月末の週末に汐首山に行った。 夏の終わりに海を眺めたくなったのだ。 奥に見えるのが汐首岬。 頂上にある電波塔を目指す。 釜谷のバイパスの電光掲示板を超えてすぐ、山側に入る。 少し行くと汐首山の登山の起点となるゲートがある。 先行者の車を何台か見て、青空の元ゆっくりと歩き始める。 クワガタの雌も同じ道を歩いている。 30分ほど登ると稜線に出た。 函館山方面も... ｜ 場所: 函館山・釜谷・汐首（八雲の釣りブログ（exblog））</description>
       <category>八雲の釣りブログ（exblog）</category>
@@ -8715,6 +8894,17 @@
       <fog:species>ヒラメ</fog:species>
     </item>
     <item>
+      <title>SOUL JERKER 11｜北海道道南“北限のエギング”ロケ地・川上英佑のタックル｜9/21 06:00 - terukosan.com</title>
+      <link>https://news.google.com/rss/articles/CBMidkFVX3lxTFBYVVdHazgzS01qLVdaMFhOSThCcnhNMmJUNG16RV83YktQWWwzRmp0czdXQ0FCQk5sVjUwbFF1Ym9FUnhCZkZpY2QzWFdYc3FlQ1dDcTlud29sYlUzZFFiV2NNOHJqV3dwYWFFU213UkpUQnVVZVE?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMidkFVX3lxTFBYVVdHazgzS01qLVdaMFhOSThCcnhNMmJUNG16RV83YktQWWwzRmp0czdXQ0FCQk5sVjUwbFF1Ym9FUnhCZkZpY2QzWFdYc3FlQ1dDcTlud29sYlUzZFFiV2NNOHJqV3dwYWFFU213UkpUQnVVZVE?oc=5</guid>
+      <pubDate>Sun, 20 Sep 2026 07:00:00 +0000</pubDate>
+      <description>SOUL JERKER 11｜北海道道南“北限のエギング”ロケ地・川上英佑のタックル｜9/21 06:00 terukosan.com ｜ 場所: 道南（Google ニュース（松前 江差 釣り））</description>
+      <category>Google ニュース（松前 江差 釣り）</category>
+      <fog:place>道南</fog:place>
+      <fog:lat>41.90000</fog:lat>
+      <fog:lon>140.50000</fog:lon>
+    </item>
+    <item>
       <title>フラットフィッシュダービー結果発表！</title>
       <link>http://blog.fs-impact.com/?eid=1698</link>
       <guid isPermaLink="true">http://blog.fs-impact.com/?eid=1698</guid>
@@ -8773,6 +8963,17 @@
       <fog:lon>140.70500</fog:lon>
     </item>
     <item>
+      <title>立待岬側の寒川の洞窟</title>
+      <link>https://vi159xz3.exblog.jp/31081846/</link>
+      <guid isPermaLink="true">https://vi159xz3.exblog.jp/31081846/</guid>
+      <pubDate>Wed, 16 Sep 2026 21:17:55 +0900</pubDate>
+      <description>土曜日、青空と海を見るつもりで函館山裏の寒川の集落跡地に行った。 出発は午前9時くらい。 函館山を登り、つつじ山駐車場から千畳敷方面に向かう。 少し歩くと広場があり、入江山への分岐となる広場の脇から寒川の集落への旧登山道に入る。 人が定期的に入っているのか、旧道とはいえ、比較的歩きやすい。 しばらく降りると、つづら折りを曲がらないでまっすぐ行く分岐があり、その先を左手に降りて 寒川へ降りる... ｜ 場所: 函館山（八雲の釣りブログ（exblog））</description>
+      <category>八雲の釣りブログ（exblog）</category>
+      <fog:place>函館山</fog:place>
+      <fog:lat>41.75900</fog:lat>
+      <fog:lon>140.70500</fog:lon>
+    </item>
+    <item>
       <title>日本海でアジング釣行！</title>
       <link>http://blog.fs-impact.com/?eid=1699</link>
       <guid isPermaLink="true">http://blog.fs-impact.com/?eid=1699</guid>
@@ -8792,17 +8993,6 @@
       <description>9/6 S漁港 21:30〜23:30 実は密かにやってみたいと思っていました、アナゴ釣り！ 知人の話によれば、イソメを付けて投げておけば釣れるらしいので、安めの仕掛けとイソメを買って、出発です。 最初に行こうとした有名漁港はその知名度のせいか、夜の21時で人だらけ…。こんなに人がいるのは初めて見ました。 そこで近くのS漁港に入り直して、スタートです！ いざ実釣！ 用意した仕掛けはこれ。（使用後の写真ですが） なかなかにリーズナブルで、とりあえずには十分かと。 イソメを入れて投げ込めば、すぐにアタリが！ 真っ暗だったので写真も撮らずにリリースしましたが、ガヤやクロソイ、ドンコが頻繁に釣れてくれます！ 最近はボーズ覚悟のブリ狙いの釣りばかりだったので、こんなにも魚が釣れる釣りがあるなんて、楽しい〜！！ そして、同行者君の竿先につけた鈴が …チリン。 と静に鳴り、上げにいきましたが、すぐに根に… ｜ 魚種: ガヤ・クロソイ・ブリ（気ままに道南釣行記）</description>
       <category>気ままに道南釣行記</category>
       <fog:species>ガヤ・クロソイ・ブリ</fog:species>
-    </item>
-    <item>
-      <title>横津岳から袴腰岳へ</title>
-      <link>http://vi159xz3.exblog.jp/31056052/</link>
-      <guid isPermaLink="true">http://vi159xz3.exblog.jp/31056052/</guid>
-      <pubDate>Sun, 06 Sep 2026 08:41:37 +0900</pubDate>
-      <description>暑さが和らぎ、夏の終わりを感じるようになった9月初め、横津岳に行った。 標高高い1000ｍのゲートからスタートでき、傾斜の緩い登山行なので夏の登山に丁度良い感じだ。 去年も夏に来た。 高速を降りてすぐの林道を車で登っていく。 近年、横津山頂へ行く道の荒れ具合が酷い。 航空レーダー基地があるので、最低限の整備はするだろうけど、 こんな感じの溝が道にある。 時期が悪いと車で登れなくなる時も... ｜ 場所: 八雲（八雲の釣りブログ（exblog））</description>
-      <category>八雲の釣りブログ（exblog）</category>
-      <fog:place>八雲</fog:place>
-      <fog:lat>42.25400</fog:lat>
-      <fog:lon>140.26500</fog:lon>
     </item>
     <item>
       <title>【ヒグマ速報】わずか30m先の対岸に…巨大な”黒い生物”釣り人が約2mのクマ目撃→警察と役場が警戒強化〈北海道下川町〉 - UHB 北海道文化放送</title>
@@ -8882,17 +9072,6 @@
       <fog:species>サケ</fog:species>
     </item>
     <item>
-      <title>当別丸山</title>
-      <link>http://vi159xz3.exblog.jp/31018715/</link>
-      <guid isPermaLink="true">http://vi159xz3.exblog.jp/31018715/</guid>
-      <pubDate>Sun, 23 Aug 2026 09:05:26 +0900</pubDate>
-      <description>青空が映えていたので、北斗市の当別丸山を登った。トラピスト修道院の裏山である。 単独峰の綺麗な形の山だ。 トラピスト修道院の裏手が登山道に続いている。 修道院の裏手の駐車場に車を置かしてもらい、登り始める。 墓地を見て、牧草地を横目に白樺の並木を歩く。 熊の爪跡…。やはりいる。夜とかたまに修道院の近くまで熊出るんだろう。 森と集落の境界線だからね。 さて登るか。 登山道が整備されていて、登り... ｜ 場所: 北斗・当別（八雲の釣りブログ（exblog））</description>
-      <category>八雲の釣りブログ（exblog）</category>
-      <fog:place>北斗</fog:place>
-      <fog:lat>41.82400</fog:lat>
-      <fog:lon>140.65300</fog:lon>
-    </item>
-    <item>
       <title>日本最北の有人離島で釣りをしたら「ガヤ」が入れ食いに！【北海道・礼文島】納竿間際には良型アイナメも登場 - TSURINEWS</title>
       <link>https://news.google.com/rss/articles/CBMiQkFVX3lxTE95bUp1OTc5aWxqZTFQR3RDZWUyOGxvVEVUSnFrNEZWek00V0lOSTQ5d1JhTWROSXd3SkNrVXlMaG9IQQ?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiQkFVX3lxTE95bUp1OTc5aWxqZTFQR3RDZWUyOGxvVEVUSnFrNEZWek00V0lOSTQ5d1JhTWROSXd3SkNrVXlMaG9IQQ?oc=5</guid>
@@ -8915,17 +9094,6 @@
       <fog:lat>44.50000</fog:lat>
       <fog:lon>143.50000</fog:lon>
       <fog:species>サケ</fog:species>
-    </item>
-    <item>
-      <title>蝦夷松山</title>
-      <link>http://vi159xz3.exblog.jp/30998979/</link>
-      <guid isPermaLink="true">http://vi159xz3.exblog.jp/30998979/</guid>
-      <pubDate>Sat, 15 Aug 2026 18:51:36 +0900</pubDate>
-      <description>お盆休みが終わりそうな15日、最後のあがきのように登山に出かけた。 函館市内から登山できる蝦夷松山という初めての山だ。 陣川の温泉のあったあたりから、林道に入り登っていく。 登山口の目印となる十字路をまっすぐ進み、花の道コースを行くことにした。 登り始めてすぐに見たこともない大きい直径30㎝の傘のキノコを発見！ ラフレシアキノコと命名。 見たこともない五枚葉の植物…。 ウコギ類かなぁとは思う... ｜ 場所: 函館（八雲の釣りブログ（exblog））</description>
-      <category>八雲の釣りブログ（exblog）</category>
-      <fog:place>函館</fog:place>
-      <fog:lat>41.76870</fog:lat>
-      <fog:lon>140.72900</fog:lon>
     </item>
     <item>
       <title>2026青物釣行記⑨（朝チョコ）＆⑩</title>
@@ -9348,17 +9516,6 @@
       <description>「北海道ロックフィッシュゲームがハイシーズン間近！」堤防で40cm級アイナメを好捕 TSURINEWS ｜ 魚種: アイナメ（Google ニュース（噴火湾 釣り））</description>
       <category>Google ニュース（噴火湾 釣り）</category>
       <fog:species>アイナメ</fog:species>
-    </item>
-    <item>
-      <title>道南の無人島 釣りの楽園 松前小島 前編 - YouTube</title>
-      <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE02Ni1hSlhhUktXQWJuWFkxRXdjQ2xMLTh1UmtyYXlnRXlEc3Y2cDc1NGZOaW41ZXU2QjQtR2FwVUw5dnJwc1JnZmVsaE5RUWdoWWFWN1FqdnBVUjF6?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiXEFVX3lxTE02Ni1hSlhhUktXQWJuWFkxRXdjQ2xMLTh1UmtyYXlnRXlEc3Y2cDc1NGZOaW41ZXU2QjQtR2FwVUw5dnJwc1JnZmVsaE5RUWdoWWFWN1FqdnBVUjF6?oc=5</guid>
-      <pubDate>Tue, 17 Jun 2025 07:00:00 +0000</pubDate>
-      <description>道南の無人島 釣りの楽園 松前小島 前編 YouTube ｜ 場所: 松前・道南（Google ニュース（松前 江差 釣り））</description>
-      <category>Google ニュース（松前 江差 釣り）</category>
-      <fog:place>松前</fog:place>
-      <fog:lat>41.43000</fog:lat>
-      <fog:lon>140.10800</fog:lon>
     </item>
     <item>
       <title>ボート釣り、洋上事故に注意を 八雲町沖で転覆事故 室蘭海保「天候、部品確認を」 - 北海道新聞デジタル</title>
