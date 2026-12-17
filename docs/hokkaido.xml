@@ -4,7 +4,7 @@
     <title>北海道の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>北海道全域の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Thu, 17 Dec 2026 15:03:22 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:17:04 +0900</lastBuildDate>
     <item>
       <title>1月に今釣れるおすすめの魚！ワカサギ・チカ・ホッケなど</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/06/073309</link>
@@ -24,6 +24,15 @@
       <fog:species>チカ・ホッケ</fog:species>
     </item>
     <item>
+      <title>釣り納めと初釣りのすすめ｜年末年始に北海道で釣れる魚と注意点</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/17/180000</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/17/180000</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0900</pubDate>
+      <description>一年の締めくくりに「釣り納め」、新しい年の始まりに「初釣り」。年末年始は、北海道の釣り人にとっても特別な季節です。真冬の厳しい寒さの中でも、堤防や港ではこの時期ならではの魚が狙えます。 この記事では、年末年始に北海道で一般的に狙える魚と、釣り納め・初釣りの計画の立て方、防寒や凍結など冬ならではの注意点をまとめました。無理のない計画で、良い釣り納めと初釣りを迎えましょう。 写真はイメージです 年末年始に北海道で狙える魚 12月から1月にかけての北海道では、海水温の低下とともに冬の魚が主役になります。地域やその年の状況によって釣れ方は変わりますが、一般的にこの時期に狙いやすい魚を紹介します。月ごとの詳しいガイドは 12月に釣れる魚の記事 と 1月に釣れる魚の記事 をご覧ください。 コマイ 冬の北海道を代表する魚のひとつが コマイ（氷下魚） です。堤防からの投げ釣りや夜釣りで狙うのが定番で、年末… ｜ 魚種: コマイ（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:species>コマイ</fog:species>
+    </item>
+    <item>
       <title>釣り用防寒着・防寒ウェアのおすすめと選び方｜真冬の堤防と氷上に</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/12/17/150000</link>
       <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/17/150000</guid>
@@ -38,6 +47,44 @@
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
       <description>北海道の湖が氷に閉ざされ、氷上ワカサギ釣りのシーズンが近づいてくると、道具の準備で迷いやすいのが 電動リール です。手巻きリールでも十分楽しめますが、電動リールがあると仕掛けの上げ下げが格段に楽になり、群れが入ったタイミングを逃しにくくなります。 この記事では、氷上シーズン直前の今だからこそ押さえておきたい、ワカサギ電動リールのメリットと選び方、使い方の注意点を北海道の釣り事情に合わせて紹介します。初めての1台を探している方も、買い替えを考えている方も、ぜひ参考にしてください。 ワカサギ電動リールを使うメリット 手巻きリールとの違い 手巻きリールはシンプルで軽く、価格も手頃なのが魅力です。一方、電動リールはモーターで仕掛けを巻き上げるため、 手首や指への負担が少なく、巻き上げ速度も安定 します。ワカサギは群れが回ってくるタイミングが勝負になる釣りです。仕掛けを素早く回収して次の投入につなげ…（みんなの北海道釣り情報）</description>
       <category>みんなの北海道釣り情報</category>
+    </item>
+    <item>
+      <title>0 HIT satokun さん 2026-12-17 17:32 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 雨予報ですがなんとかもってます。 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1335360</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335360</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>0 HIT satokun さん 2026-12-17 17:30 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 こちらもスッテに… 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1335359</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335359</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>0 HIT satokun さん 2026-12-17 17:26 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 表層でスッテに掛けました 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1335358</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335358</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>2026/12/17 △▲△本日より年末買取りUPキャンペーン開催！！△▲△</title>
+      <link>https://www.tackleberry.co.jp/shop/30011066/2026/12/17/%e2%96%b3%e2%96%b2%e2%96%b3%e6%9c%ac%e6%97%a5%e3%82%88%e3%82%8a%e5%b9%b4%e6%9c%ab%e8%b2%b7%e5%8f%96%e3%82%8aup%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3%e9%96%8b%e5%82%ac%ef%bc%81%ef%bc%81/</link>
+      <guid isPermaLink="true">https://www.tackleberry.co.jp/shop/30011066/2026/12/17/%e2%96%b3%e2%96%b2%e2%96%b3%e6%9c%ac%e6%97%a5%e3%82%88%e3%82%8a%e5%b9%b4%e6%9c%ab%e8%b2%b7%e5%8f%96%e3%82%8aup%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3%e9%96%8b%e5%82%ac%ef%bc%81%ef%bc%81/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館（タックルベリー函館店）</description>
+      <category>タックルベリー函館店</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
     </item>
     <item>
       <title>北海道の魚図鑑｜魚から探す釣りガイド</title>
@@ -275,6 +322,18 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
       <description>魚種: イカ（エギCOM 北海道）</description>
       <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>61 HIT レオ（札幌） さん 2026-12-16 18:10 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 最初の磯で、全く反応が無くて、峠を越えて反対側に行きましたよ。 最初の一投で釣れ</title>
+      <link>https://www.yamaria.com/catches/1335310</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335310</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 札幌 / 魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:place>札幌</fog:place>
+      <fog:lat>43.06200</fog:lat>
+      <fog:lon>141.35400</fog:lon>
       <fog:species>イカ</fog:species>
     </item>
     <item>
@@ -821,6 +880,42 @@
       <fog:place>函館</fog:place>
       <fog:lat>41.76870</fog:lat>
       <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>10 HIT kuro さん 2026-12-11 23:59 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 サイトハンターでもダブル🎵 最後の方は渋くなったけど釣れ続けました！ カウンター10</title>
+      <link>https://www.yamaria.com/catches/1335336</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335336</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>11 HIT kuro さん 2026-12-11 22:45 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 少しスレてきたのでエギチェン！ また連チャンです🎵 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1335334</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335334</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>10 HIT kuro さん 2026-12-11 20:58 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 タブルの3連チャン🎵 風でラインが流されますが上手く制御して！中層より上です 詳細ペ</title>
+      <link>https://www.yamaria.com/catches/1335333</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335333</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>10 HIT kuro さん 2026-12-11 20:53 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 エギとスッテのタブルで🎵 ずっと釣れ続いてます 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1335331</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335331</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
       <fog:species>イカ</fog:species>
     </item>
     <item>
@@ -9438,18 +9533,6 @@
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMijgFBVV95cUxQUTNPMDBpd3BxUDJFVDJTRGM5U3ZJcXJfcVNvMFBkV0treWxjZlVPWV9fd3Q5S2hCaGdiUXpoNFlrMTJPMlMzeEJDNzRldHJnWk8tOGlpbFZrYUFyOXZ2NURiWURoMkJGOUVEaW84eEpzcEg4NnRGNGZWRG4xeER0OElhMFYxb3Buc1NLWURR?oc=5</guid>
       <pubDate>Sat, 19 Sep 2026 07:00:00 +0000</pubDate>
       <description>「クマがサケを持って行った」釣り人からの110番通報…カゴの中のサケが1匹減る 北海道石狩市 Yahoo!ニュース ｜ 場所: 石狩 / 魚種: サケ（Google ニュース（北海道 釣り））</description>
-      <category>Google ニュース（北海道 釣り）</category>
-      <fog:place>石狩</fog:place>
-      <fog:lat>43.17100</fog:lat>
-      <fog:lon>141.31500</fog:lon>
-      <fog:species>サケ</fog:species>
-    </item>
-    <item>
-      <title>「クマがサケを持って行った」釣り人からの110番通報…カゴの中のサケが1匹減る 北海道石狩市 - 日テレNEWS NNN</title>
-      <link>https://news.google.com/rss/articles/CBMihwFBVV95cUxQVGg0YnM5X1BXV2RsZ1NQQldmUHFXbTNjdkRmb09XbjFKSGdjNGMxdnlESmlTMmVHYmZwdmFtUXBmTXFuVlBvMWFGdTRfakUwMV91dmE1dlZ3ajRZd05wUnNGc0dKTXVNSDBYMl9ENGk4Z1ZxUVVOWGpPeXNUcm1UOUlTeXVuaFk?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMihwFBVV95cUxQVGg0YnM5X1BXV2RsZ1NQQldmUHFXbTNjdkRmb09XbjFKSGdjNGMxdnlESmlTMmVHYmZwdmFtUXBmTXFuVlBvMWFGdTRfakUwMV91dmE1dlZ3ajRZd05wUnNGc0dKTXVNSDBYMl9ENGk4Z1ZxUVVOWGpPeXNUcm1UOUlTeXVuaFk?oc=5</guid>
-      <pubDate>Fri, 18 Sep 2026 07:00:00 +0000</pubDate>
-      <description>「クマがサケを持って行った」釣り人からの110番通報…カゴの中のサケが1匹減る 北海道石狩市 日テレNEWS NNN ｜ 場所: 石狩 / 魚種: サケ（Google ニュース（北海道 釣り））</description>
       <category>Google ニュース（北海道 釣り）</category>
       <fog:place>石狩</fog:place>
       <fog:lat>43.17100</fog:lat>
