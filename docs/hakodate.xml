@@ -4,7 +4,7 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Thu, 17 Dec 2026 02:19:58 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:13:14 +0900</lastBuildDate>
     <item>
       <title>2026/12/16 △▲△年末買取りUPキャンペーン予告！！△▲△</title>
       <link>https://www.tackleberry.co.jp/shop/30011066/2026/12/16/%e2%96%b3%e2%96%b2%e2%96%b3%e5%b9%b4%e6%9c%ab%e8%b2%b7%e5%8f%96%e3%82%8aup%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3%e4%ba%88%e5%91%8a%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3-2/</link>
@@ -165,6 +165,41 @@
       <fog:lat>41.76870</fog:lat>
       <fog:lon>140.72900</fog:lon>
       <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>22 HIT kuro さん 2026-12-11 20:48 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 移動しました！ とりあえず1投目からダブル🎵 浮いてます 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1335233</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335233</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>21 HIT kuro さん 2026-12-11 20:15 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 遅めスタートでした！ 最初のポイントで1つ 中層で！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1335232</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335232</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>特捜AJIENT 11の函館・森町で釣りをするには？道南ロケ地と漁港の利用ルール【12月15日】｜12/15 5:00 - terukosan.com</title>
+      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE41RzBaNnZhcUYxXzk1ZHZvZFJtWlRVMnU5eW9EQ290QU5WVHNsdGZRS0NOZ1VqXzJGZTQxVkxZbmoxQnRTLWNEb2w5cTBmRzVFR0NTd1ZkOHBUV25ZMXhFOV9uZUhiblEyQ2JKaUhab1c4VHNlMklEUXoyelNhWlU?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMif0FVX3lxTE41RzBaNnZhcUYxXzk1ZHZvZFJtWlRVMnU5eW9EQ290QU5WVHNsdGZRS0NOZ1VqXzJGZTQxVkxZbmoxQnRTLWNEb2w5cTBmRzVFR0NTd1ZkOHBUV25ZMXhFOV9uZUhiblEyQ2JKaUhab1c4VHNlMklEUXoyelNhWlU?oc=5</guid>
+      <pubDate>Thu, 10 Dec 2026 14:03:25 +0000</pubDate>
+      <description>特捜AJIENT 11の函館・森町で釣りをするには？道南ロケ地と漁港の利用ルール【12月15日】｜12/15 5:00 terukosan.com ｜ 場所: 函館・森町・道南（Google ニュース（森町 釣り））</description>
+      <category>Google ニュース（森町 釣り）</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
     </item>
     <item>
       <title>沖根爆ったよーヽ(^。^)ノMAX５６ｃｍ</title>
@@ -2574,17 +2609,6 @@
       <fog:lat>42.25000</fog:lat>
       <fog:lon>140.60000</fog:lon>
       <fog:species>アイナメ</fog:species>
-    </item>
-    <item>
-      <title>【変死体】釣りに訪れた人が身元不明の遺体を発見し警察に通報_損傷が激しく“死後かなりの時間が経った状態”天塩町サラキシの海岸〈北海道〉 - UHB 北海道文化放送</title>
-      <link>https://news.google.com/rss/articles/CBMiV0FVX3lxTE45cm9FQllabjlEZnhjajAyeV9Tc3ZWenB0eGYyTTVqSW5jSEdoSjlzU1JMMGhmLWhMYTE5blBPMEVNVmh1SjFCLUFEeGl0NEpLX2syeC1fMA?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiV0FVX3lxTE45cm9FQllabjlEZnhjajAyeV9Tc3ZWenB0eGYyTTVqSW5jSEdoSjlzU1JMMGhmLWhMYTE5blBPMEVNVmh1SjFCLUFEeGl0NEpLX2syeC1fMA?oc=5</guid>
-      <pubDate>Sun, 17 May 2026 07:00:00 +0000</pubDate>
-      <description>【変死体】釣りに訪れた人が身元不明の遺体を発見し警察に通報_損傷が激しく“死後かなりの時間が経った状態”天塩町サラキシの海岸〈北海道〉 UHB 北海道文化放送 ｜ 場所: 天塩（Google ニュース（森町 釣り））</description>
-      <category>Google ニュース（森町 釣り）</category>
-      <fog:place>天塩</fog:place>
-      <fog:lat>44.89000</fog:lat>
-      <fog:lon>141.74300</fog:lon>
     </item>
     <item>
       <title>江差港西防波堤の釣りマナー向上検討へ 江差MINATOプロジェクト検討会が設立総会 - 北海道新聞デジタル</title>
