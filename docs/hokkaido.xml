@@ -4,7 +4,7 @@
     <title>北海道の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>北海道全域の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Fri, 18 Dec 2026 09:41:29 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:44:04 +0900</lastBuildDate>
     <item>
       <title>1月に今釣れるおすすめの魚！ワカサギ・チカ・ホッケなど</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/06/073309</link>
@@ -22,6 +22,59 @@
       <description>1月の北海道は、一年で最も寒さが厳しい時期です。雪と氷に覆われた景色の中でも、釣りの楽しみはしっかりあります。氷上でのワカサギ釣りが本番を迎え、港ではチカやホッケの数釣りも楽しめる季節です。 この記事では、1月に北海道で今釣れるおすすめの魚を5つ紹介します。極寒の中での釣りになるので、防寒と安全にしっかり気をつけて、真冬の釣りを楽しみましょう。 1月に今釣れる魚！ ワカサギ （写真はイメージです） ワカサギは、1月の氷上釣りシーズン本番の主役です。氷に穴を開けて狙うワカサギ釣りは、北海道の冬ならではの楽しみで、群れに当たればたくさんの釣果が期待できます。ただし、氷上釣りができるのは解禁した場所だけで、氷の厚さや状態は日々変わります。必ず現地の解禁情報と氷の状態を確認してから出かけましょう。詳しくは、こちらのワカサギ釣りの始め方ガイドも参考にしてください。 ワカサギ釣りの始め方｜氷上釣りの道… ｜ 魚種: チカ・ホッケ（みんなの北海道釣り情報）</description>
       <category>みんなの北海道釣り情報</category>
       <fog:species>チカ・ホッケ</fog:species>
+    </item>
+    <item>
+      <title>ポータブル魚探のおすすめと選び方｜ワカサギ・堤防・船で使える魚群探知機</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/18/180000</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/18/180000</guid>
+      <pubDate>Fri, 18 Dec 2026 18:00:00 +0900</pubDate>
+      <description>北海道の冬釣りで頼りになる道具のひとつが、持ち運びできるポータブル魚群探知機（魚探）です。氷上ワカサギの棚探しから、堤防や船での魚影確認まで、使い方に合った1台を選ぶと釣りの効率が大きく変わります。 写真はイメージです ポータブル魚探で何が分かる？ 魚探は、水中に超音波を送り、その反射から水深や魚の群れの位置を表示する道具です。ワカサギ釣りでは群れが入っている棚が分かり、仕掛けを合わせる目安になります。堤防や船では、ベイトの群れや海底の起伏を確認する手がかりになります。 ただし、魚探に映ったからといって必ず釣れるわけではありません。反応を見ながら棚や誘いを調整し、実際に当たるかどうかで判断することが大切です。 選び方のポイント 振動子の方式 有線で水中へ下ろすタイプは氷上や船で安定しやすく、ワイヤレスで投げるタイプは堤防や岸から手軽に使えます。使う場所に合わせて選びましょう。 画面 冬の屋…（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+    </item>
+    <item>
+      <title>重文の小樽港南防波堤、釣り人らの立ち入り禁止強化 看板やチェーン設置 - 北海道新聞デジタル</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aYjJoNXFYcXAyXzUzN1B6cjU2NzBRU3ZhYzdKZXFxWE9TeVRSNmJmR2JtQ2hoUjF2Q0tZQmIxa2dIS3JfNnJRQVRaR1AzWjFveHhhNXFoeXhqVlkzdHdvcTRXUmQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aYjJoNXFYcXAyXzUzN1B6cjU2NzBRU3ZhYzdKZXFxWE9TeVRSNmJmR2JtQ2hoUjF2Q0tZQmIxa2dIS3JfNnJRQVRaR1AzWjFveHhhNXFoeXhqVlkzdHdvcTRXUmQ?oc=5</guid>
+      <pubDate>Fri, 18 Dec 2026 07:44:33 +0000</pubDate>
+      <description>重文の小樽港南防波堤、釣り人らの立ち入り禁止強化 看板やチェーン設置 北海道新聞デジタル ｜ 場所: 小樽港（Google ニュース（北海道 釣り））</description>
+      <category>Google ニュース（北海道 釣り）</category>
+      <fog:place>小樽港</fog:place>
+      <fog:lat>43.20028</fog:lat>
+      <fog:lon>141.01861</fog:lon>
+    </item>
+    <item>
+      <title>重文の小樽港南防波堤、釣り人らの立ち入り禁止強化　看板やチェーン設置 - ｄメニューニュース</title>
+      <link>https://news.google.com/rss/articles/CBMifEFVX3lxTE8yY2w3dnVKeGJQYV9rMU0xcEI5UXVCV1FxM3FpalJ2Z1lqcHNpQXMybmRHLWg2YnEwbUtBT2ktdk8ySUhzdF9YUlRhSndMTnk2SjR3YWdMWGVKVW9pa3BnUXc5ZjhOdGFsY1ZJa1VQUjdvdnl0SWV6Z052dW7SAYIBQVVfeXFMUENqM1hjakd2SmFFbkZTWENFQVNUTm9BZ2NxNk9KWmpHZnlOV1dWR2NhcHMzMGNYUnJ0Tzctbk0xR09XVEszaE9oeHlCWlVrWVE2THJRd2dWeG9SdjBQZkpCZU53dGZkVmdjX3pUbWR5ckZfSTJaTmFCaEJ6dUpTcDRDQQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMifEFVX3lxTE8yY2w3dnVKeGJQYV9rMU0xcEI5UXVCV1FxM3FpalJ2Z1lqcHNpQXMybmRHLWg2YnEwbUtBT2ktdk8ySUhzdF9YUlRhSndMTnk2SjR3YWdMWGVKVW9pa3BnUXc5ZjhOdGFsY1ZJa1VQUjdvdnl0SWV6Z052dW7SAYIBQVVfeXFMUENqM1hjakd2SmFFbkZTWENFQVNUTm9BZ2NxNk9KWmpHZnlOV1dWR2NhcHMzMGNYUnJ0Tzctbk0xR09XVEszaE9oeHlCWlVrWVE2THJRd2dWeG9SdjBQZkpCZU53dGZkVmdjX3pUbWR5ckZfSTJaTmFCaEJ6dUpTcDRDQQ?oc=5</guid>
+      <pubDate>Fri, 18 Dec 2026 07:44:00 +0000</pubDate>
+      <description>重文の小樽港南防波堤、釣り人らの立ち入り禁止強化 看板やチェーン設置 ｄメニューニュース ｜ 場所: 小樽港（Google ニュース（北海道 釣り））</description>
+      <category>Google ニュース（北海道 釣り）</category>
+      <fog:place>小樽港</fog:place>
+      <fog:lat>43.20028</fog:lat>
+      <fog:lon>141.01861</fog:lon>
+    </item>
+    <item>
+      <title>【えりも釣果情報】えりも方面の漁港でチカ12〜20cm！ピンクのスキン仕掛けにニシンも（2026年12月16日）</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/18/120000</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/18/120000</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0900</pubDate>
+      <description>2026年12月16日、えりも方面の漁港でサビキ釣りを行い、12〜20cmのチカが釣れました。情報は、フィッシュランド西帯広店が2026年12月17日に投稿した釣果情報をもとにまとめています。 釣果データ 釣行日 2026年12月16日 釣り場 えりも方面の漁港 魚種 チカ（小型ニシン混じり） サイズ 12〜20cm 釣り方 サビキ釣り（ピンクのスキン系仕掛け） 情報元 フィッシュランド西帯広店（2026年12月17日投稿） 当日の様子 昼頃に漁港へ到着したところ、先行していた釣り人の竿に反応が出ていました。撒き餌を入れると小規模の群れが現れ、見えている棚に仕掛けを合わせると、1匹ずつ掛かってきたそうです。 報告者は約1時間で10匹ほどを釣り、先行者は30匹ほどを釣っていたとのことです。一方、ほかの漁港では反応がなかったとされています。群れの有無で釣果が大きく変わる時期だけに、現地で魚影や… ｜ 場所: えりも・帯広 / 魚種: チカ・ニシン（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:place>えりも</fog:place>
+      <fog:lat>41.92700</fog:lat>
+      <fog:lon>143.14700</fog:lon>
+      <fog:species>チカ・ニシン</fog:species>
+    </item>
+    <item>
+      <title>2026/12/18 △▲△ｼﾞｵﾋﾟｯｸQR入荷しました！！△▲△</title>
+      <link>https://www.tackleberry.co.jp/shop/30011066/2026/12/18/%e2%96%b3%e2%96%b2%e2%96%b3%ef%bd%bc%ef%be%9e%ef%bd%b5%ef%be%8b%ef%be%9f%ef%bd%af%ef%bd%b8qr%e5%85%a5%e8%8d%b7%e3%81%97%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3/</link>
+      <guid isPermaLink="true">https://www.tackleberry.co.jp/shop/30011066/2026/12/18/%e2%96%b3%e2%96%b2%e2%96%b3%ef%bd%bc%ef%be%9e%ef%bd%b5%ef%be%8b%ef%be%9f%ef%bd%af%ef%bd%b8qr%e5%85%a5%e8%8d%b7%e3%81%97%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館（タックルベリー函館店）</description>
+      <category>タックルベリー函館店</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
     </item>
     <item>
       <title>釣り納めと初釣りのすすめ｜年末年始に北海道で釣れる魚と注意点</title>
@@ -85,6 +138,33 @@
       <fog:place>函館</fog:place>
       <fog:lat>41.76870</fog:lat>
       <fog:lon>140.72900</fog:lon>
+    </item>
+    <item>
+      <title>41 HIT タクポン さん 2026-12-17 15:58 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 釣れますねぇ３連続キャッチです。 隣の外人さんが遠くで釣れるよぉ！…と教えてくれます</title>
+      <link>https://www.yamaria.com/catches/1335458</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335458</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>41 HIT タクポン さん 2026-12-17 15:51 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 初めての場所ですが結構釣れてます。 水が澄んでて底まで丸見えなのに、遠投ベタ底で釣れ</title>
+      <link>https://www.yamaria.com/catches/1335455</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335455</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>41 HIT タクポン さん 2026-12-17 15:46 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ♯エギチャレX2026 狙いのポイントではないが、遠目で防波堤の上に多数の人が見えたので行ってみたら釣れてる</title>
+      <link>https://www.yamaria.com/catches/1335454</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335454</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
     </item>
     <item>
       <title>北海道の魚図鑑｜魚から探す釣りガイド</title>
@@ -337,6 +417,33 @@
       <fog:species>イカ</fog:species>
     </item>
     <item>
+      <title>20 HIT キャプテン ポリッシュ さん 2026-12-16 18:08 ツツイカ：100g〜300g 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 隣で、友達のヤマシタの新エギが、1番釣れてましたね。私の倍釣って</title>
+      <link>https://www.yamaria.com/catches/1335468</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335468</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>20 HIT キャプテン ポリッシュ さん 2026-12-16 18:01 ツツイカ：100g〜300g 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 前後だめだめも、12/16の18-20時は、少し岸に寄ってきてよ</title>
+      <link>https://www.yamaria.com/catches/1335467</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335467</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>19 HIT キャプテン ポリッシュ さん 2026-12-16 07:06 ツツイカ：100g〜300g 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 日中渋い。 というか、全然釣れてない。 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1335466</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335466</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
       <title>【速報】檜山の船サクラマス、1月開始分のライセンス申請は12月18日まで｜1月10日からライセンス船だけ</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/12/15/180000</link>
       <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/15/180000</guid>
@@ -433,6 +540,90 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
       <description>魚種: イカ（エギCOM 北海道）</description>
       <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>32 HIT kuro さん 2026-12-15 21:48 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 そしてヤリイカの回遊🎵 マメイカ12ヤリ4つで終了です！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1335413</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335413</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ・ヤリイカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ・ヤリイカ</fog:species>
+    </item>
+    <item>
+      <title>32 HIT kuro さん 2026-12-15 21:11 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 またスッテに…😅 5連チャン🎵 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1335410</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335410</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>32 HIT kuro さん 2026-12-15 21:06 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 またスッテに！ 4連チャン🎵 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1335408</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335408</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>32 HIT kuro さん 2026-12-15 21:23 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 スッテに掛かるのが多いのでエギもサイズダウン！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1335407</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335407</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>30 HIT kuro さん 2026-12-15 21:02 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 3連チャン🎵 またスッテに！ 浮いてます！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1335403</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335403</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>27 HIT kuro さん 2026-12-15 19:48 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 連チャン🎵 同じパターンで！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1335401</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335401</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>28 HIT kuro さん 2026-12-15 19:44 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 遅めスタートからのさらにマメイカ調査！ 2投目でスッテにヒット！ 浮いてます🎵 詳細</title>
+      <link>https://www.yamaria.com/catches/1335399</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335399</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
       <fog:species>イカ</fog:species>
     </item>
     <item>
@@ -567,6 +758,18 @@
       <description>魚種: イカ（エギCOM 北海道）</description>
       <category>エギCOM 北海道</category>
       <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>24 HIT kuro さん 2026-12-13 18:58 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 今度はちゃんとマメイカ！ この日はその他サイトハンターの金アジで本物のアジを釣ると言</title>
+      <link>https://www.yamaria.com/catches/1335396</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335396</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ・アジ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ・アジ</fog:species>
     </item>
     <item>
       <title>2026ナイトロック②（初！ベイトタックル！）</title>
@@ -913,6 +1116,24 @@
       <title>10 HIT kuro さん 2026-12-11 20:53 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 エギとスッテのタブルで🎵 ずっと釣れ続いてます 詳細ページ →</title>
       <link>https://www.yamaria.com/catches/1335331</link>
       <guid isPermaLink="true">https://www.yamaria.com/catches/1335331</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>4 HIT ごンた さん 2026-12-11 16:28 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：磯 #エギチャレX2026 小型のヤリイカも1杯来ました。 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1335482</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335482</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ・ヤリイカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ・ヤリイカ</fog:species>
+    </item>
+    <item>
+      <title>4 HIT ごンた さん 2026-12-11 16:18 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：磯 #エギチャレX2026 夕方まだ明るい時間帯にボトムからマメイカを拾いました。 暗くなると止まりました・・。 詳細ペ</title>
+      <link>https://www.yamaria.com/catches/1335481</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1335481</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
       <description>魚種: イカ（エギCOM 北海道）</description>
       <category>エギCOM 北海道</category>
@@ -9526,18 +9747,6 @@
       <fog:lat>42.57300</fog:lat>
       <fog:lon>140.69200</fog:lon>
       <fog:species>ヒラメ</fog:species>
-    </item>
-    <item>
-      <title>「クマがサケを持って行った」釣り人からの110番通報…カゴの中のサケが1匹減る 北海道石狩市 - Yahoo!ニュース</title>
-      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxQUTNPMDBpd3BxUDJFVDJTRGM5U3ZJcXJfcVNvMFBkV0treWxjZlVPWV9fd3Q5S2hCaGdiUXpoNFlrMTJPMlMzeEJDNzRldHJnWk8tOGlpbFZrYUFyOXZ2NURiWURoMkJGOUVEaW84eEpzcEg4NnRGNGZWRG4xeER0OElhMFYxb3Buc1NLWURR?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMijgFBVV95cUxQUTNPMDBpd3BxUDJFVDJTRGM5U3ZJcXJfcVNvMFBkV0treWxjZlVPWV9fd3Q5S2hCaGdiUXpoNFlrMTJPMlMzeEJDNzRldHJnWk8tOGlpbFZrYUFyOXZ2NURiWURoMkJGOUVEaW84eEpzcEg4NnRGNGZWRG4xeER0OElhMFYxb3Buc1NLWURR?oc=5</guid>
-      <pubDate>Sat, 19 Sep 2026 07:00:00 +0000</pubDate>
-      <description>「クマがサケを持って行った」釣り人からの110番通報…カゴの中のサケが1匹減る 北海道石狩市 Yahoo!ニュース ｜ 場所: 石狩 / 魚種: サケ（Google ニュース（北海道 釣り））</description>
-      <category>Google ニュース（北海道 釣り）</category>
-      <fog:place>石狩</fog:place>
-      <fog:lat>43.17100</fog:lat>
-      <fog:lon>141.31500</fog:lon>
-      <fog:species>サケ</fog:species>
     </item>
     <item>
       <title>日本海でアジング釣行！</title>
