@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T04:45:57.225170+09:00",
+ "updatedAt": "2026-12-18T09:41:29.475284+09:00",
  "stats": [
   {
    "source": "Google ニュース（北海道 釣果）",
@@ -16,13 +16,13 @@
   {
    "source": "Google ニュース（函館 釣り）",
    "status": "OK",
-   "links": 78,
+   "links": 77,
    "new": 30
   },
   {
    "source": "Google ニュース（道南 釣果）",
    "status": "OK",
-   "links": 42,
+   "links": 41,
    "new": 8
   },
   {
@@ -76,7 +76,7 @@
   {
    "source": "TSURI HACK",
    "status": "OK",
-   "links": 52,
+   "links": 54,
    "new": 0
   },
   {
@@ -105,9 +105,9 @@
   },
   {
    "source": "八雲の釣りブログ（exblog）",
-   "status": "OK",
-   "links": 15,
-   "new": 9
+   "status": "失敗",
+   "links": 0,
+   "new": 0
   },
   {
    "source": "uosoku（釣り場まとめ）",
@@ -118,8 +118,8 @@
   {
    "source": "Google ニュース（噴火湾 釣り）",
    "status": "OK",
-   "links": 50,
-   "new": 19
+   "links": 49,
+   "new": 18
   },
   {
    "source": "Google ニュース（鹿部 釣り）",
@@ -136,7 +136,7 @@
   {
    "source": "Google ニュース（森町 釣り）",
    "status": "OK",
-   "links": 36,
+   "links": 35,
    "new": 9
   },
   {
@@ -148,7 +148,7 @@
   {
    "source": "Google ニュース（松前 江差 釣り）",
    "status": "OK",
-   "links": 62,
+   "links": 65,
    "new": 5
   }
  ],
