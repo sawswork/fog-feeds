@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T21:21:20.604059+09:00",
+ "updatedAt": "2026-12-20T04:08:14.673231+09:00",
  "stats": [
   {
    "source": "Google ニュース（北海道 釣果）",
@@ -22,7 +22,7 @@
   {
    "source": "Google ニュース（道南 釣果）",
    "status": "OK",
-   "links": 44,
+   "links": 43,
    "new": 8
   },
   {
@@ -35,7 +35,7 @@
    "source": "みんなの北海道釣り情報",
    "status": "OK",
    "links": 30,
-   "new": 1
+   "new": 0
   },
   {
    "source": "フィッシングショップ・インパクト（ブログ）",
@@ -47,7 +47,7 @@
    "source": "エギCOM 北海道",
    "status": "OK",
    "links": 8,
-   "new": 0
+   "new": 3
   },
   {
    "source": "エギCOM 函館",
@@ -76,7 +76,7 @@
   {
    "source": "TSURI HACK",
    "status": "OK",
-   "links": 52,
+   "links": 51,
    "new": 0
   },
   {
@@ -105,9 +105,9 @@
   },
   {
    "source": "八雲の釣りブログ（exblog）",
-   "status": "失敗",
-   "links": 0,
-   "new": 0
+   "status": "OK",
+   "links": 15,
+   "new": 9
   },
   {
    "source": "uosoku（釣り場まとめ）",
@@ -124,19 +124,19 @@
   {
    "source": "Google ニュース（鹿部 釣り）",
    "status": "OK",
-   "links": 33,
+   "links": 32,
    "new": 0
   },
   {
    "source": "Google ニュース（八雲 釣り）",
    "status": "OK",
-   "links": 36,
+   "links": 38,
    "new": 4
   },
   {
    "source": "Google ニュース（森町 釣り）",
    "status": "OK",
-   "links": 36,
+   "links": 35,
    "new": 11
   },
   {
@@ -148,7 +148,7 @@
   {
    "source": "Google ニュース（松前 江差 釣り）",
    "status": "OK",
-   "links": 60,
+   "links": 64,
    "new": 6
   }
  ],
@@ -208,6 +208,20 @@
    "species": [],
    "hakodate": false,
    "firstSeen": "2026-12-19T14:21:38.179943+09:00"
+  },
+  {
+   "title": "北海道・根室市と別海町にまたがる冬の風蓮湖で楽しむ1組貸切ツアー「氷上の穴釣り」「氷上トレッキング」予約受付中 - ガジェット通信",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qQ1l4ZG1vUlBfb1ItYklKemtFWXBiVHBWRlFQN2JUczkxYjFUV0FKclhCVFVNNEgxc3NlWmhfRXpyQUFLYmI3MlliTQ?oc=5",
+   "summary": "北海道・根室市と別海町にまたがる冬の風蓮湖で楽しむ1組貸切ツアー「氷上の穴釣り」「氷上トレッキング」予約受付中 ガジェット通信",
+   "date": "2026-12-19T04:30:00+00:00",
+   "source": "Google ニュース（北海道 釣り）",
+   "places": [
+    "根室",
+    "別海"
+   ],
+   "species": [],
+   "hakodate": false,
+   "firstSeen": "2026-12-20T04:08:14.673231+09:00"
   },
   {
    "title": "【速報】小樽港の南防波堤、立入禁止の措置を強化｜看板とチェーン設置、重文の防波堤には入らないで",
@@ -997,6 +1011,45 @@
    ],
    "hakodate": true,
    "firstSeen": "2026-12-19T14:21:38.179943+09:00"
+  },
+  {
+   "title": "0 HIT キャプテン ポリッシュ さん 2026-12-16 22:38 ツツイカ：100g〜300g 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 今後に期待 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1336102",
+   "summary": "",
+   "date": "2026-12-16T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-20T04:08:14.673231+09:00"
+  },
+  {
+   "title": "0 HIT キャプテン ポリッシュ さん 2026-12-16 22:26 ツツイカ：100g〜300g 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 触ってくる 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1336100",
+   "summary": "",
+   "date": "2026-12-16T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-20T04:08:14.673231+09:00"
+  },
+  {
+   "title": "0 HIT キャプテン ポリッシュ さん 2026-12-16 22:15 ツツイカ：100g〜300g 釣果場所： 全国 北海道 釣り場所：防波堤 #エギチャレX2026 中層 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1336096",
+   "summary": "",
+   "date": "2026-12-16T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-20T04:08:14.673231+09:00"
   },
   {
    "title": "【速報】檜山の船サクラマス、1月開始分のライセンス申請は12月18日まで｜1月10日からライセンス船だけ",
