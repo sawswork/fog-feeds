@@ -4,7 +4,30 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Sun, 20 Dec 2026 14:11:19 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:27:55 +0900</lastBuildDate>
+    <item>
+      <title>ホッケが生で食べられる日が来る？白老町が国内初の完全養殖に成功、漁獲量は134トン→9.5トン</title>
+      <link>https://fishinglife.hatenadiary.jp/entry/2026/12/20/200000</link>
+      <guid isPermaLink="true">https://fishinglife.hatenadiary.jp/entry/2026/12/20/200000</guid>
+      <pubDate>Sun, 20 Dec 2026 20:00:00 +0900</pubDate>
+      <description>北海道 白老町 が、陸上養殖で育てたホッケの卵を人工授精してふ化させる 完全養殖 に成功しました。町によると 国内初 です（2026年12月10日発表）。天然のホッケが減り続けるなかで、「生で食べられるホッケ」が養殖で作れるようになるかもしれません。 写真はイメージです ホッケ完全養殖とは（約7,500匹がふ化） 完全養殖とは、養殖で育てた親魚から卵を採り、人工授精させて次の世代を育てるサイクルが回るようになった状態を指します。白老町では、天然魚から採った卵を人工ふ化させ、水温 10度 の水槽で約 2年 飼育して成魚に育てました。その成魚から2026年10〜11月に3回採卵・人工授精を行い、11月末〜12月初旬にかけて、初回採卵分のほぼ半数にあたる約 7,500匹 がふ化しました。 体長約1cmの仔魚は、約 1年3カ月 で出荷可能な約 35cm に成長する見込みとされています。 なぜ養殖な… ｜ 場所: 白老 / 魚種: ホッケ（みんなの北海道釣り情報）</description>
+      <category>みんなの北海道釣り情報</category>
+      <fog:place>白老</fog:place>
+      <fog:lat>42.55100</fog:lat>
+      <fog:lon>141.35600</fog:lon>
+      <fog:species>ホッケ</fog:species>
+    </item>
+    <item>
+      <title>2026/12/20 △▲△買取りUPキャンペーン最終日です！！△▲△</title>
+      <link>https://www.tackleberry.co.jp/shop/30011066/2026/12/20/%e2%96%b3%e2%96%b2%e2%96%b3%e8%b2%b7%e5%8f%96%e3%82%8aup%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3%e6%9c%80%e7%b5%82%e6%97%a5%e3%81%a7%e3%81%99%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2-2/</link>
+      <guid isPermaLink="true">https://www.tackleberry.co.jp/shop/30011066/2026/12/20/%e2%96%b3%e2%96%b2%e2%96%b3%e8%b2%b7%e5%8f%96%e3%82%8aup%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3%e6%9c%80%e7%b5%82%e6%97%a5%e3%81%a7%e3%81%99%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2-2/</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館（タックルベリー函館店）</description>
+      <category>タックルベリー函館店</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+    </item>
     <item>
       <title>沖根ソイ上向き！大型も上がっています</title>
       <link>https://www.magicalhour.net/2026/12/18/%E6%B2%96%E6%A0%B9%E3%82%BD%E3%82%A4%E4%B8%8A%E5%90%91%E3%81%8D-%E5%A4%A7%E5%9E%8B%E3%82%82%E4%B8%8A%E3%81%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99/</link>
@@ -2468,18 +2491,6 @@
       <fog:lat>42.34200</fog:lat>
       <fog:lon>142.36900</fog:lon>
       <fog:species>サケ</fog:species>
-    </item>
-    <item>
-      <title>ヒラメ日和は親子でフィッシング！良型多数</title>
-      <link>https://www.magicalhour.net/2026/09/21/%E3%83%92%E3%83%A9%E3%83%A1%E6%97%A5%E5%92%8C%E3%81%AF%E8%A6%AA%E5%AD%90%E3%81%A7%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%B3%E3%82%B0-%E8%89%AF%E5%9E%8B%E5%A4%9A%E6%95%B0/</link>
-      <guid isPermaLink="true">https://www.magicalhour.net/2026/09/21/%E3%83%92%E3%83%A9%E3%83%A1%E6%97%A5%E5%92%8C%E3%81%AF%E8%A6%AA%E5%AD%90%E3%81%A7%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%B3%E3%82%B0-%E8%89%AF%E5%9E%8B%E5%A4%9A%E6%95%B0/</guid>
-      <pubDate>Mon, 21 Sep 2026 18:33:53 +0900</pubDate>
-      <description>９月２０，２１日ヒラメ。両日共に良型いっぱい！良く釣れました(^^)/ なんだかここに来て絶好調。掛かれば良型、アタリも多数。秋本番を感じます 先ずは昨日２０日 ２daysだったＫさん。実は前日は振るわずキープ２，３枚だったとか。この日は朝から絶好調！ロクマルクラス含め二桁安打でした(^^)/ みんな好調でロク絡みがポンポコポン。Ｓさんは６５ｃｍ！ ちゃんと計測していませんがロクマル数枚揃えた方も。掛かる時は一気に掛かるので計測が疎かになちゃうんですよね(^^; ダブルヒットでハイチーズヽ(^。^)ノとはいかない微妙なお写真 解説しますと先ずIさんが掛けるが高切れブレイク。ほぼ同時にＳさんヒットで大物の予感。慎重に上げてみるとロクマルちゃん。しかしどうにも重量感に対して・・・？よく見るとラインが絡んでる！ Ｉさんが切ったヒラメ＆バケも同時に釣り上げたのでめちゃくちゃ重たかったんですね。足し… ｜ 場所: 豊浦 / 魚種: ヒラメ（マジカルアワー（噴火湾の遊漁船））</description>
-      <category>マジカルアワー（噴火湾の遊漁船）</category>
-      <fog:place>豊浦</fog:place>
-      <fog:lat>42.57300</fog:lat>
-      <fog:lon>140.69200</fog:lon>
-      <fog:species>ヒラメ</fog:species>
     </item>
     <item>
       <title>SOUL JERKER 11｜北海道道南“北限のエギング”ロケ地・川上英佑のタックル｜9/21 06:00 - terukosan.com</title>
