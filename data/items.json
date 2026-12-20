@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T21:27:55.654116+09:00",
+ "updatedAt": "2026-12-21T04:22:20.648614+09:00",
  "stats": [
   {
    "source": "Google ニュース（北海道 釣果）",
@@ -22,7 +22,7 @@
   {
    "source": "Google ニュース（道南 釣果）",
    "status": "OK",
-   "links": 43,
+   "links": 42,
    "new": 8
   },
   {
@@ -35,7 +35,7 @@
    "source": "みんなの北海道釣り情報",
    "status": "OK",
    "links": 30,
-   "new": 3
+   "new": 0
   },
   {
    "source": "フィッシングショップ・インパクト（ブログ）",
@@ -47,7 +47,7 @@
    "source": "エギCOM 北海道",
    "status": "OK",
    "links": 8,
-   "new": 8
+   "new": 0
   },
   {
    "source": "エギCOM 函館",
@@ -59,7 +59,7 @@
    "source": "タックルベリー函館店",
    "status": "OK",
    "links": 6,
-   "new": 1
+   "new": 0
   },
   {
    "source": "TSURINEWS",
@@ -76,7 +76,7 @@
   {
    "source": "TSURI HACK",
    "status": "OK",
-   "links": 52,
+   "links": 50,
    "new": 0
   },
   {
@@ -95,7 +95,7 @@
    "source": "マジカルアワー（噴火湾の遊漁船）",
    "status": "OK",
    "links": 18,
-   "new": 3
+   "new": 4
   },
   {
    "source": "鹿部漁協（今日の鹿部漁港）",
@@ -105,9 +105,9 @@
   },
   {
    "source": "八雲の釣りブログ（exblog）",
-   "status": "OK",
-   "links": 15,
-   "new": 9
+   "status": "失敗",
+   "links": 0,
+   "new": 0
   },
   {
    "source": "uosoku（釣り場まとめ）",
@@ -119,36 +119,36 @@
    "source": "Google ニュース（噴火湾 釣り）",
    "status": "OK",
    "links": 46,
-   "new": 17
+   "new": 18
   },
   {
    "source": "Google ニュース（鹿部 釣り）",
    "status": "OK",
-   "links": 31,
-   "new": 0
+   "links": 32,
+   "new": 1
   },
   {
    "source": "Google ニュース（八雲 釣り）",
    "status": "OK",
-   "links": 35,
+   "links": 37,
    "new": 4
   },
   {
    "source": "Google ニュース（森町 釣り）",
    "status": "OK",
-   "links": 36,
-   "new": 10
+   "links": 35,
+   "new": 9
   },
   {
    "source": "Google ニュース（北斗市 釣り）",
    "status": "OK",
-   "links": 75,
+   "links": 76,
    "new": 0
   },
   {
    "source": "Google ニュース（松前 江差 釣り）",
    "status": "OK",
-   "links": 63,
+   "links": 62,
    "new": 7
   }
  ],
@@ -15113,6 +15113,19 @@
    "species": [],
    "hakodate": true,
    "firstSeen": "2026-11-05T12:56:58.716106+09:00"
+  },
+  {
+   "title": "北海道南部の二つの海域で漁船が転覆と漂流 男性1人死亡、1人不明 [北海道] - 朝日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxUXlxRmxwOTVka2lfSzBLQm1kTXd4WHhZaXhVU3czRVVSSUpQQ2pDVWxOeUNGdG4xUXNXT1dJZ0tOQU1KRGcyOVBOeVJQX2xUZVFlbG5xXzl4eHFhaXlsYTZ3SHBVbTA?oc=5",
+   "summary": "北海道南部の二つの海域で漁船が転覆と漂流 男性1人死亡、1人不明 [北海道] 朝日新聞",
+   "date": "2024-10-26T07:00:00+00:00",
+   "source": "Google ニュース（鹿部 釣り）",
+   "places": [
+    "道南"
+   ],
+   "species": [],
+   "hakodate": true,
+   "firstSeen": "2026-12-21T04:22:20.648614+09:00"
   },
   {
    "title": "堤防ロックフィッシュゲームで50cmのアイナメをキャッチ！【北海道・噴火湾エリア】 - TSURINEWS",
