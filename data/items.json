@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T19:44:41.100620+09:00",
+ "updatedAt": "2026-12-22T06:07:13.771650+09:00",
  "stats": [
   {
    "source": "Google ニュース（北海道 釣果）",
@@ -16,13 +16,13 @@
   {
    "source": "Google ニュース（函館 釣り）",
    "status": "OK",
-   "links": 76,
+   "links": 73,
    "new": 30
   },
   {
    "source": "Google ニュース（道南 釣果）",
    "status": "OK",
-   "links": 42,
+   "links": 43,
    "new": 8
   },
   {
@@ -35,7 +35,7 @@
    "source": "みんなの北海道釣り情報",
    "status": "OK",
    "links": 30,
-   "new": 2
+   "new": 0
   },
   {
    "source": "フィッシングショップ・インパクト（ブログ）",
@@ -47,7 +47,7 @@
    "source": "エギCOM 北海道",
    "status": "OK",
    "links": 8,
-   "new": 8
+   "new": 5
   },
   {
    "source": "エギCOM 函館",
@@ -76,7 +76,7 @@
   {
    "source": "TSURI HACK",
    "status": "OK",
-   "links": 52,
+   "links": 50,
    "new": 0
   },
   {
@@ -105,9 +105,9 @@
   },
   {
    "source": "八雲の釣りブログ（exblog）",
-   "status": "失敗",
-   "links": 0,
-   "new": 0
+   "status": "OK",
+   "links": 15,
+   "new": 9
   },
   {
    "source": "uosoku（釣り場まとめ）",
@@ -130,7 +130,7 @@
   {
    "source": "Google ニュース（八雲 釣り）",
    "status": "OK",
-   "links": 38,
+   "links": 39,
    "new": 4
   },
   {
@@ -148,7 +148,7 @@
   {
    "source": "Google ニュース（松前 江差 釣り）",
    "status": "OK",
-   "links": 63,
+   "links": 60,
    "new": 7
   }
  ],
@@ -260,6 +260,71 @@
    ],
    "hakodate": false,
    "firstSeen": "2026-12-21T19:44:41.100620+09:00"
+  },
+  {
+   "title": "31 HIT satokun さん 2026-12-21 18:58 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 非常に厳しい戦いです💦 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1336609",
+   "summary": "",
+   "date": "2026-12-21T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-22T06:07:13.771650+09:00"
+  },
+  {
+   "title": "31 HIT satokun さん 2026-12-21 17:51 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 スッテに掛かって空中でバラしましたがまさかの下エギでキャッチ。 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1336608",
+   "summary": "",
+   "date": "2026-12-21T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-22T06:07:13.771650+09:00"
+  },
+  {
+   "title": "41 HIT うみきち🎣🦑 さん 2026-12-21 17:16 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 だんだん風が強くなってきました。 エサ釣りの人も何人か居ますが、全くダメな感じです。 浮いてました。 詳",
+   "link": "https://www.yamaria.com/catches/1336582",
+   "summary": "",
+   "date": "2026-12-21T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-22T06:07:13.771650+09:00"
+  },
+  {
+   "title": "41 HIT うみきち🎣🦑 さん 2026-12-21 17:14 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 足元までシャクリを入れて掛けました。 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1336581",
+   "summary": "",
+   "date": "2026-12-21T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-22T06:07:13.771650+09:00"
+  },
+  {
+   "title": "41 HIT うみきち🎣🦑 さん 2026-12-21 17:07 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 昨日の濁りは少なくなりましたが、まだ濁ってます。 今日も厳しいです。 活性が悪いのか居ないのか分かりませ",
+   "link": "https://www.yamaria.com/catches/1336579",
+   "summary": "",
+   "date": "2026-12-21T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-22T06:07:13.771650+09:00"
   },
   {
    "title": "ホッケが生で食べられる日が来る？白老町が国内初の完全養殖に成功、漁獲量は134トン→9.5トン",
