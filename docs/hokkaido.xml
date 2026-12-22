@@ -4,7 +4,7 @@
     <title>北海道の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>北海道全域の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Tue, 22 Dec 2026 19:22:47 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:24:09 +0900</lastBuildDate>
     <item>
       <title>1月に今釣れるおすすめの魚！ワカサギ・チカ・ホッケなど</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/06/073309</link>
@@ -62,6 +62,15 @@
       <fog:place>函館</fog:place>
       <fog:lat>41.76870</fog:lat>
       <fog:lon>140.72900</fog:lon>
+    </item>
+    <item>
+      <title>35 HIT kuro さん 2026-12-22 18:03 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 今日はやっとこれ1つ…😅 この後2箇所徘徊して調査にならない調査をして終了！ エギでは無くてスッテにきました</title>
+      <link>https://www.yamaria.com/catches/1336815</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1336815</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
     </item>
     <item>
       <title>【速報】北海道・三陸沖後発地震注意情報が発表中｜12月25日22時まで、釣りに出る前に避難経路の確認を</title>
@@ -10325,6 +10334,17 @@
       <title>フィッシュパス、北海道・網走海区の「秋さけ船釣りライセンス制」のデジタル化を支援 - PR TIMES</title>
       <link>https://news.google.com/rss/articles/CBMiakFVX3lxTE9EYUkwdWY3TGxCUV9kbkJMb1VXV2JIdTF2S3ZsTlBpVnZ0dS1FZ0tJZ09mVVpYX2x6VDlfZWNhYzd4Y0JWc3NQWEh6ZGthOUZXeXNnd2FIZ1plWGZNdy1ITDRSb0djV3dmUkE?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiakFVX3lxTE9EYUkwdWY3TGxCUV9kbkJMb1VXV2JIdTF2S3ZsTlBpVnZ0dS1FZ0tJZ09mVVpYX2x6VDlfZWNhYzd4Y0JWc3NQWEh6ZGthOUZXeXNnd2FIZ1plWGZNdy1ITDRSb0djV3dmUkE?oc=5</guid>
+      <pubDate>Thu, 24 Sep 2026 07:00:00 +0000</pubDate>
+      <description>フィッシュパス、北海道・網走海区の「秋さけ船釣りライセンス制」のデジタル化を支援 PR TIMES ｜ 場所: 網走（Google ニュース（北海道 釣り））</description>
+      <category>Google ニュース（北海道 釣り）</category>
+      <fog:place>網走</fog:place>
+      <fog:lat>44.02100</fog:lat>
+      <fog:lon>144.27300</fog:lon>
+    </item>
+    <item>
+      <title>フィッシュパス、北海道・網走海区の「秋さけ船釣りライセンス制」のデジタル化を支援 - PR TIMES</title>
+      <link>https://news.google.com/rss/articles/CBMia0FVX3lxTE9qMlIzOGNpNUYxNURZRTY4SjRoUkxveUUyejdLdEtaVDJVLVNVWmsxSTdnWW5UTV9rbFBmUVA1WWIzaXhJa09KeVMtR25xOGk5RHVIb21iYU5nVHZNVEhJWTR3QmFIbXhRLUFj?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMia0FVX3lxTE9qMlIzOGNpNUYxNURZRTY4SjRoUkxveUUyejdLdEtaVDJVLVNVWmsxSTdnWW5UTV9rbFBmUVA1WWIzaXhJa09KeVMtR25xOGk5RHVIb21iYU5nVHZNVEhJWTR3QmFIbXhRLUFj?oc=5</guid>
       <pubDate>Thu, 24 Sep 2026 07:00:00 +0000</pubDate>
       <description>フィッシュパス、北海道・網走海区の「秋さけ船釣りライセンス制」のデジタル化を支援 PR TIMES ｜ 場所: 網走（Google ニュース（北海道 釣り））</description>
       <category>Google ニュース（北海道 釣り）</category>
