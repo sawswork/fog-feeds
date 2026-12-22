@@ -4,7 +4,18 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Tue, 22 Dec 2026 11:42:11 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:22:47 +0900</lastBuildDate>
+    <item>
+      <title>2026/12/22 △▲△飛ﾋﾞｷﾝｸﾞ105HS入荷しました！！△▲△</title>
+      <link>https://www.tackleberry.co.jp/shop/30011066/2026/12/22/%e2%96%b3%e2%96%b2%e2%96%b3%e9%a3%9b%ef%be%8b%ef%be%9e%ef%bd%b7%ef%be%9d%ef%bd%b8%ef%be%9e105hs%e5%85%a5%e8%8d%b7%e3%81%97%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3/</link>
+      <guid isPermaLink="true">https://www.tackleberry.co.jp/shop/30011066/2026/12/22/%e2%96%b3%e2%96%b2%e2%96%b3%e9%a3%9b%ef%be%8b%ef%be%9e%ef%bd%b7%ef%be%9d%ef%bd%b8%ef%be%9e105hs%e5%85%a5%e8%8d%b7%e3%81%97%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+      <description>Just another 釣具の販売｜中古釣具オークション、高価買取、通販【タックルベリー】サイト site ｜ 場所: 函館（タックルベリー函館店）</description>
+      <category>タックルベリー函館店</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+    </item>
     <item>
       <title>ホッケが生で食べられる日が来る？白老町が国内初の完全養殖に成功、漁獲量は134トン→9.5トン</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/12/20/200000</link>
