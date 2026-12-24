@@ -4,7 +4,7 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Thu, 24 Dec 2026 19:31:38 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:50:26 +0900</lastBuildDate>
     <item>
       <title>【苫小牧釣果情報】苫小牧のポイントでニシン仔が入れ食い！サビキ釣りで2時間（2026年12月22日）</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/12/24/080000</link>
@@ -27,6 +27,54 @@
       <fog:place>函館</fog:place>
       <fog:lat>41.76870</fog:lat>
       <fog:lon>140.72900</fog:lon>
+    </item>
+    <item>
+      <title>11 HIT Bマサ さん 2026-12-24 19:22 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 風強くてベーシックでもなかなか沈んでいかない中なんとか1杯目 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1337601</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1337601</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>29 HIT kuro さん 2026-12-24 19:30 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 風が弱まったタイミングで小さくてゆっくり目に沈むエギにチェンジ！ 中層で！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1337586</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1337586</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>28 HIT kuro さん 2026-12-24 19:08 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 2投目で🎵 横風でやりづらいですが中層で！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1337583</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1337583</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>27 HIT kuro さん 2026-12-24 17:04 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 風落ちる予報だったので行きましたが予報と違って強かったです…😅 一投目で釣れました🎵 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1337582</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1337582</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
     </item>
     <item>
       <title>2026/12/22 △▲△飛ﾋﾞｷﾝｸﾞ105HS入荷しました！！△▲△</title>
@@ -2837,6 +2885,17 @@
       <fog:lon>140.72900</fog:lon>
     </item>
     <item>
+      <title>第16回 日本一網走湖ワカサギ釣り選手権大会 - かわたびほっかいどう</title>
+      <link>https://news.google.com/rss/articles/CBMie0FVX3lxTFBBbGoxVzVUQkVwMFVlRkpiaGJBenNTOTVQSG5ZMThONXhYRGU2aTc0MjFpcHdnOFVvWTdKUnRLWW5MX2xKNXk2WE00aWJwU0tDaExpbHYwZVYtY3RLYm1FZ0VQUnZrN2JpYTh5THhjNGt3MHhaQWR6ZFRGTQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMie0FVX3lxTFBBbGoxVzVUQkVwMFVlRkpiaGJBenNTOTVQSG5ZMThONXhYRGU2aTc0MjFpcHdnOFVvWTdKUnRLWW5MX2xKNXk2WE00aWJwU0tDaExpbHYwZVYtY3RLYm1FZ0VQUnZrN2JpYTh5THhjNGt3MHhaQWR6ZFRGTQ?oc=5</guid>
+      <pubDate>Tue, 02 Dec 2025 08:00:00 +0000</pubDate>
+      <description>第16回 日本一網走湖ワカサギ釣り選手権大会 かわたびほっかいどう ｜ 場所: 網走（Google ニュース（道南 釣果））</description>
+      <category>Google ニュース（道南 釣果）</category>
+      <fog:place>網走</fog:place>
+      <fog:lat>44.02100</fog:lat>
+      <fog:lon>144.27300</fog:lon>
+    </item>
+    <item>
       <title>石狩湾の“座布団ヒラメ”を釣り上げろ〜照英 北海道・小樽〜 | 釣りびと万歳 - NHK ONE</title>
       <link>https://news.google.com/rss/articles/CBMie0FVX3lxTFBGUklLUzRxSUxmTVR1VEVySkdIeDVoVHhGeTk1X01BTWNodzRjd1NCVFBpYTZ0WWIwMU9abFpmd2h3cGF1c2hrQ3NsU1h5am5PTl9wN1RqWDYteEpzMU9lLUs4WE80Q3czQ09qeDNtb2pTVGhfLVBENkxHMA?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMie0FVX3lxTFBGUklLUzRxSUxmTVR1VEVySkdIeDVoVHhGeTk1X01BTWNodzRjd1NCVFBpYTZ0WWIwMU9abFpmd2h3cGF1c2hrQ3NsU1h5am5PTl9wN1RqWDYteEpzMU9lLUs4WE80Q3czQ09qeDNtb2pTVGhfLVBENkxHMA?oc=5</guid>
@@ -3053,14 +3112,6 @@
       <fog:place>北斗</fog:place>
       <fog:lat>41.82400</fog:lat>
       <fog:lon>140.65300</fog:lon>
-    </item>
-    <item>
-      <title>ロックフィッシュ開幕！【日本列島縦断テスト釣行旅 in 北海道 】～トモ清水のガッ釣りソルト～ - LureNews</title>
-      <link>https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fV3lPakNvT25UUEt0QUJiTUdEcXB5UWlLUngwNzh4MGEwLXFKWXp3al9qTFJSeUtNSW4waTE2UEVJOVNmeUE2WA?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fV3lPakNvT25UUEt0QUJiTUdEcXB5UWlLUngwNzh4MGEwLXFKWXp3al9qTFJSeUtNSW4waTE2UEVJOVNmeUE2WA?oc=5</guid>
-      <pubDate>Sun, 03 Nov 2024 07:00:00 +0000</pubDate>
-      <description>ロックフィッシュ開幕！【日本列島縦断テスト釣行旅 in 北海道 】～トモ清水のガッ釣りソルト～ LureNews（Google ニュース（道南 釣果））</description>
-      <category>Google ニュース（道南 釣果）</category>
     </item>
     <item>
       <title>北海道南部の二つの海域で漁船が転覆と漂流 男性1人死亡、1人不明 [北海道] - 朝日新聞</title>
