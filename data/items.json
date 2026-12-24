@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T10:31:01.343093+09:00",
+ "updatedAt": "2026-12-24T19:31:38.905534+09:00",
  "stats": [
   {
    "source": "Google ニュース（北海道 釣果）",
@@ -16,13 +16,13 @@
   {
    "source": "Google ニュース（函館 釣り）",
    "status": "OK",
-   "links": 75,
+   "links": 77,
    "new": 30
   },
   {
    "source": "Google ニュース（道南 釣果）",
    "status": "OK",
-   "links": 43,
+   "links": 44,
    "new": 8
   },
   {
@@ -33,9 +33,9 @@
   },
   {
    "source": "みんなの北海道釣り情報",
-   "status": "OK",
-   "links": 30,
-   "new": 1
+   "status": "失敗",
+   "links": 0,
+   "new": 0
   },
   {
    "source": "フィッシングショップ・インパクト（ブログ）",
@@ -59,7 +59,7 @@
    "source": "タックルベリー函館店",
    "status": "OK",
    "links": 6,
-   "new": 0
+   "new": 1
   },
   {
    "source": "TSURINEWS",
@@ -76,7 +76,7 @@
   {
    "source": "TSURI HACK",
    "status": "OK",
-   "links": 52,
+   "links": 51,
    "new": 0
   },
   {
@@ -118,25 +118,25 @@
   {
    "source": "Google ニュース（噴火湾 釣り）",
    "status": "OK",
-   "links": 48,
+   "links": 46,
    "new": 20
   },
   {
    "source": "Google ニュース（鹿部 釣り）",
    "status": "OK",
-   "links": 31,
+   "links": 32,
    "new": 0
   },
   {
    "source": "Google ニュース（八雲 釣り）",
    "status": "OK",
-   "links": 36,
-   "new": 4
+   "links": 35,
+   "new": 3
   },
   {
    "source": "Google ニュース（森町 釣り）",
    "status": "OK",
-   "links": 33,
+   "links": 32,
    "new": 9
   },
   {
@@ -148,7 +148,7 @@
   {
    "source": "Google ニュース（松前 江差 釣り）",
    "status": "OK",
-   "links": 60,
+   "links": 57,
    "new": 6
   }
  ],
@@ -199,6 +199,19 @@
    ],
    "hakodate": true,
    "firstSeen": "2026-12-24T10:31:01.343093+09:00"
+  },
+  {
+   "title": "2026/12/24 △▲△明日はタックルベリーDAY開催！！△▲△",
+   "link": "https://www.tackleberry.co.jp/shop/30011066/2026/12/24/%e2%96%b3%e2%96%b2%e2%96%b3%e6%98%8e%e6%97%a5%e3%81%af%e3%82%bf%e3%83%83%e3%82%af%e3%83%ab%e3%83%99%e3%83%aa%e3%83%bcday%e9%96%8b%e5%82%ac%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3-5/",
+   "summary": "Just another 釣具の販売｜中古釣具オークション、高価買取、通販【タックルベリー】サイト site",
+   "date": "2026-12-24T00:00:00+09:00",
+   "source": "タックルベリー函館店",
+   "places": [
+    "函館"
+   ],
+   "species": [],
+   "hakodate": true,
+   "firstSeen": "2026-12-24T19:31:38.905534+09:00"
   },
   {
    "title": "ウェーダーのおすすめと選び方｜サーフ・川・防波堤の立ち込みに",
@@ -319,6 +332,45 @@
    ],
    "hakodate": false,
    "firstSeen": "2026-12-24T04:03:27.311988+09:00"
+  },
+  {
+   "title": "38 HIT うみきち🎣🦑 さん 2026-12-23 19:32 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 海藻が引っ掛かり出しました。 イカが小さく引かないのでゴミが掛っても一瞬イカだと思ってしまいます🤣 詳細",
+   "link": "https://www.yamaria.com/catches/1337436",
+   "summary": "",
+   "date": "2026-12-23T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-24T19:31:38.905534+09:00"
+  },
+  {
+   "title": "37 HIT うみきち🎣🦑 さん 2026-12-23 19:20 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 活性悪くかなり丁寧にシャクリを入れないと掛けれません。 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1337434",
+   "summary": "",
+   "date": "2026-12-23T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-24T19:31:38.905534+09:00"
+  },
+  {
+   "title": "35 HIT うみきち🎣🦑 さん 2026-12-23 19:15 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 一投目から掛りましたが、一投目は水面から上がる時に落としました。 ニ投目です。 中層でした。 詳細ページ",
+   "link": "https://www.yamaria.com/catches/1337431",
+   "summary": "",
+   "date": "2026-12-23T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-24T19:31:38.905534+09:00"
   },
   {
    "title": "ショアジギングロッドのおすすめと選び方｜海サクラ・ブリ狙いの1本",
@@ -559,6 +611,45 @@
    ],
    "hakodate": false,
    "firstSeen": "2026-12-24T10:31:01.343093+09:00"
+  },
+  {
+   "title": "2 HIT キャプテン ポリッシュ さん 2026-12-22 05:13 ツツイカ：100g〜300g 釣果場所： 全国 北海道 釣り場所：防波堤 寒いしめげる。 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1337526",
+   "summary": "",
+   "date": "2026-12-22T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-24T19:31:38.905534+09:00"
+  },
+  {
+   "title": "2 HIT キャプテン ポリッシュ さん 2026-12-22 05:06 ツツイカ：100g〜300g 釣果場所： 全国 北海道 釣り場所：防波堤 皆、来ないよな〜。 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1337525",
+   "summary": "",
+   "date": "2026-12-22T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-24T19:31:38.905534+09:00"
+  },
+  {
+   "title": "4 HIT キャプテン ポリッシュ さん 2026-12-22 05:00 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 薄い。 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1337524",
+   "summary": "",
+   "date": "2026-12-22T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-24T19:31:38.905534+09:00"
   },
   {
    "title": "【速報】北海道・三陸沖後発地震注意情報が発表中｜12月25日22時まで、釣りに出る前に避難経路の確認を",
