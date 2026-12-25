@@ -4,7 +4,7 @@
     <title>北海道の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>北海道全域の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Fri, 25 Dec 2026 03:50:26 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:23:59 +0900</lastBuildDate>
     <item>
       <title>1月に今釣れるおすすめの魚！ワカサギ・チカ・ホッケなど</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/06/073309</link>
@@ -22,6 +22,18 @@
       <description>1月の北海道は、一年で最も寒さが厳しい時期です。雪と氷に覆われた景色の中でも、釣りの楽しみはしっかりあります。氷上でのワカサギ釣りが本番を迎え、港ではチカやホッケの数釣りも楽しめる季節です。 この記事では、1月に北海道で今釣れるおすすめの魚を5つ紹介します。極寒の中での釣りになるので、防寒と安全にしっかり気をつけて、真冬の釣りを楽しみましょう。 1月に今釣れる魚！ ワカサギ （写真はイメージです） ワカサギは、1月の氷上釣りシーズン本番の主役です。氷に穴を開けて狙うワカサギ釣りは、北海道の冬ならではの楽しみで、群れに当たればたくさんの釣果が期待できます。ただし、氷上釣りができるのは解禁した場所だけで、氷の厚さや状態は日々変わります。必ず現地の解禁情報と氷の状態を確認してから出かけましょう。詳しくは、こちらのワカサギ釣りの始め方ガイドも参考にしてください。 ワカサギ釣りの始め方｜氷上釣りの道… ｜ 魚種: チカ・ホッケ（みんなの北海道釣り情報）</description>
       <category>みんなの北海道釣り情報</category>
       <fog:species>チカ・ホッケ</fog:species>
+    </item>
+    <item>
+      <title>Fish bro. さんの 2025年07月13日のイワシの釣り・釣果情報(北海道 - 石狩湾新港) - Howl.link</title>
+      <link>https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ZY1owQzF3Z3hhZGh1T2Jmbk5CX2MxM0RZVmt2WHpCVVp3Zm9YYUkwRVhDRlcyTDVwVTAw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ZY1owQzF3Z3hhZGh1T2Jmbk5CX2MxM0RZVmt2WHpCVVp3Zm9YYUkwRVhDRlcyTDVwVTAw?oc=5</guid>
+      <pubDate>Thu, 24 Dec 2026 17:21:54 +0000</pubDate>
+      <description>Fish bro. さんの 2025年07月13日のイワシの釣り・釣果情報(北海道 - 石狩湾新港) Howl.link ｜ 場所: 石狩湾新港 / 魚種: イワシ（Google ニュース（北海道 釣果））</description>
+      <category>Google ニュース（北海道 釣果）</category>
+      <fog:place>石狩湾新港</fog:place>
+      <fog:lat>43.21111</fog:lat>
+      <fog:lon>141.26972</fog:lon>
+      <fog:species>イワシ</fog:species>
     </item>
     <item>
       <title>【苫小牧釣果情報】苫小牧のポイントでニシン仔が入れ食い！サビキ釣りで2時間（2026年12月22日）</title>
@@ -111,6 +123,33 @@
       <fog:lat>41.76870</fog:lat>
       <fog:lon>140.72900</fog:lon>
       <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>25 HIT kuro さん 2026-12-24 20:04 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 また風が強くなり苦戦しました 中層ぐらいで！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1337717</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1337717</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>25 HIT kuro さん 2026-12-24 19:46 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 同じパターンでまたヤリイカ🎵 いくらか回遊しているようです👍 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1337716</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1337716</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ・ヤリイカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ・ヤリイカ</fog:species>
+    </item>
+    <item>
+      <title>27 HIT kuro さん 2026-12-24 19:41 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 風の弱まったタイミングでゆっくり沈めたらなんとヤリイカ🎵 スッテにきました！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1337715</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1337715</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ・ヤリイカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ・ヤリイカ</fog:species>
     </item>
     <item>
       <title>ウェーダーのおすすめと選び方｜サーフ・川・防波堤の立ち込みに</title>
@@ -10911,18 +10950,6 @@
       <fog:lat>43.66200</fog:lat>
       <fog:lon>145.13300</fog:lon>
       <fog:species>サケ</fog:species>
-    </item>
-    <item>
-      <title>日本最北の有人離島で釣りをしたら「ガヤ」が入れ食いに！【北海道・礼文島】納竿間際には良型アイナメも登場 - TSURINEWS</title>
-      <link>https://news.google.com/rss/articles/CBMiQkFVX3lxTE95bUp1OTc5aWxqZTFQR3RDZWUyOGxvVEVUSnFrNEZWek00V0lOSTQ5d1JhTWROSXd3SkNrVXlMaG9IQQ?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiQkFVX3lxTE95bUp1OTc5aWxqZTFQR3RDZWUyOGxvVEVUSnFrNEZWek00V0lOSTQ5d1JhTWROSXd3SkNrVXlMaG9IQQ?oc=5</guid>
-      <pubDate>Sat, 22 Aug 2026 07:00:00 +0000</pubDate>
-      <description>日本最北の有人離島で釣りをしたら「ガヤ」が入れ食いに！【北海道・礼文島】納竿間際には良型アイナメも登場 TSURINEWS ｜ 場所: 礼文 / 魚種: ガヤ・アイナメ（Google ニュース（北海道 釣果））</description>
-      <category>Google ニュース（北海道 釣果）</category>
-      <fog:place>礼文</fog:place>
-      <fog:lat>45.30300</fog:lat>
-      <fog:lon>141.04400</fog:lon>
-      <fog:species>ガヤ・アイナメ</fog:species>
     </item>
     <item>
       <title>秋サケ「1人1日3匹」罰則効果あるか 不漁予測でオホーツク東部に危機感 - 北海道新聞デジタル</title>
