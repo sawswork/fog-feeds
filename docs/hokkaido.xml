@@ -4,7 +4,7 @@
     <title>北海道の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>北海道全域の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Sat, 26 Dec 2026 03:46:03 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:15:11 +0900</lastBuildDate>
     <item>
       <title>1月に今釣れるおすすめの魚！ワカサギ・チカ・ホッケなど</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/06/073309</link>
@@ -10915,17 +10915,6 @@
       <fog:lat>42.57300</fog:lat>
       <fog:lon>140.69200</fog:lon>
       <fog:species>ヒラメ</fog:species>
-    </item>
-    <item>
-      <title>【ヒグマ速報】釣り人危機一髪！わずか10メートルの距離に"黒いケモノ"…体長1.5～2メートルのクマと鉢合わせ…あわてて走って逃げて無事＜北海道旭川市＞ - Yahoo!ニュース</title>
-      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHRrV3V0YkVpR1FObVN1aWhnWm5ia2M2LXF4bzVuUWZhRzhBQjBfN1lQaTZaUFYxWEVlWXkxMlpFREtQU0NjZXV5MWFCUnhDRWpJcE8zS1Nka3V1UTY4SGtVLWFJeVRjOFRVS1VBUjVQamVCMVdUb25GVkxPbGMwOXIwamxfMk5NSmFlQ2J3?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHRrV3V0YkVpR1FObVN1aWhnWm5ia2M2LXF4bzVuUWZhRzhBQjBfN1lQaTZaUFYxWEVlWXkxMlpFREtQU0NjZXV5MWFCUnhDRWpJcE8zS1Nka3V1UTY4SGtVLWFJeVRjOFRVS1VBUjVQamVCMVdUb25GVkxPbGMwOXIwamxfMk5NSmFlQ2J3?oc=5</guid>
-      <pubDate>Sat, 26 Sep 2026 22:58:57 +0000</pubDate>
-      <description>【ヒグマ速報】釣り人危機一髪！わずか10メートルの距離に"黒いケモノ"…体長1.5～2メートルのクマと鉢合わせ…あわてて走って逃げて無事＜北海道旭川市＞ Yahoo!ニュース ｜ 場所: 旭川（Google ニュース（北海道 釣り））</description>
-      <category>Google ニュース（北海道 釣り）</category>
-      <fog:place>旭川</fog:place>
-      <fog:lat>43.77000</fog:lat>
-      <fog:lon>142.36500</fog:lon>
     </item>
     <item>
       <title>【釣り中に事故に巻き込まれたか】漁船と衝突したプレジャーボートに乗っていた警察官の男性が死亡…一緒にいたとみられるもう一人は行方不明のまま…海保などが捜索続ける〈北海道紋別沖〉 - UHB 北海道文化放送</title>

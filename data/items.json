@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T03:46:03.075779+09:00",
+ "updatedAt": "2026-12-26T10:15:11.149696+09:00",
  "stats": [
   {
    "source": "Google ニュース（北海道 釣果）",
@@ -22,7 +22,7 @@
   {
    "source": "Google ニュース（道南 釣果）",
    "status": "OK",
-   "links": 47,
+   "links": 48,
    "new": 8
   },
   {
@@ -47,7 +47,7 @@
    "source": "エギCOM 北海道",
    "status": "OK",
    "links": 8,
-   "new": 8
+   "new": 0
   },
   {
    "source": "エギCOM 函館",
@@ -148,7 +148,7 @@
   {
    "source": "Google ニュース（松前 江差 釣り）",
    "status": "OK",
-   "links": 63,
+   "links": 62,
    "new": 6
   }
  ],
@@ -15421,19 +15421,6 @@
    ],
    "hakodate": true,
    "firstSeen": "2026-11-05T13:15:28.807938+09:00"
-  },
-  {
-   "title": "【ヒグマ速報】釣り人危機一髪！わずか10メートルの距離に\"黒いケモノ\"…体長1.5～2メートルのクマと鉢合わせ…あわてて走って逃げて無事＜北海道旭川市＞ - Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHRrV3V0YkVpR1FObVN1aWhnWm5ia2M2LXF4bzVuUWZhRzhBQjBfN1lQaTZaUFYxWEVlWXkxMlpFREtQU0NjZXV5MWFCUnhDRWpJcE8zS1Nka3V1UTY4SGtVLWFJeVRjOFRVS1VBUjVQamVCMVdUb25GVkxPbGMwOXIwamxfMk5NSmFlQ2J3?oc=5",
-   "summary": "【ヒグマ速報】釣り人危機一髪！わずか10メートルの距離に\"黒いケモノ\"…体長1.5～2メートルのクマと鉢合わせ…あわてて走って逃げて無事＜北海道旭川市＞ Yahoo!ニュース",
-   "date": "2026-09-26T22:58:57+00:00",
-   "source": "Google ニュース（北海道 釣り）",
-   "places": [
-    "旭川"
-   ],
-   "species": [],
-   "hakodate": false,
-   "firstSeen": "2026-11-25T08:56:10.503520+09:00"
   },
   {
    "title": "【釣り中に事故に巻き込まれたか】漁船と衝突したプレジャーボートに乗っていた警察官の男性が死亡…一緒にいたとみられるもう一人は行方不明のまま…海保などが捜索続ける〈北海道紋別沖〉 - UHB 北海道文化放送",
