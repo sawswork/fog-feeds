@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T02:42:26.289131+09:00",
+ "updatedAt": "2026-12-27T06:56:49.607773+09:00",
  "stats": [
   {
    "source": "Google ニュース（北海道 釣果）",
@@ -16,7 +16,7 @@
   {
    "source": "Google ニュース（函館 釣り）",
    "status": "OK",
-   "links": 77,
+   "links": 73,
    "new": 30
   },
   {
@@ -95,7 +95,7 @@
    "source": "マジカルアワー（噴火湾の遊漁船）",
    "status": "OK",
    "links": 18,
-   "new": 4
+   "new": 5
   },
   {
    "source": "鹿部漁協（今日の鹿部漁港）",
@@ -130,7 +130,7 @@
   {
    "source": "Google ニュース（八雲 釣り）",
    "status": "OK",
-   "links": 36,
+   "links": 35,
    "new": 4
   },
   {
@@ -142,8 +142,8 @@
   {
    "source": "Google ニュース（北斗市 釣り）",
    "status": "OK",
-   "links": 75,
-   "new": 0
+   "links": 76,
+   "new": 1
   },
   {
    "source": "Google ニュース（松前 江差 釣り）",
@@ -16383,6 +16383,19 @@
    ],
    "hakodate": true,
    "firstSeen": "2026-11-19T11:37:10.590055+09:00"
+  },
+  {
+   "title": "イチモニ！ - イチオシ！モーニングスペシャル 美女と釣り ～さかな天国♥積丹編～ - HTB 北海道テレビ",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lNzgzVTRkZUY2TS1ncHJhZUNTWG9CTUlUZVl3M2FGOURBaHBoNVJPd1lPb1VOd2VEZDFXVWFlSFRBcGVfRDQ4Z0p3LV93cXdLb0lyOXdhWQ?oc=5",
+   "summary": "イチモニ！ - イチオシ！モーニングスペシャル 美女と釣り ～さかな天国♥積丹編～ HTB 北海道テレビ",
+   "date": "2018-08-04T07:00:00+00:00",
+   "source": "Google ニュース（北斗市 釣り）",
+   "places": [
+    "積丹"
+   ],
+   "species": [],
+   "hakodate": true,
+   "firstSeen": "2026-12-27T06:56:49.607773+09:00"
   },
   {
    "title": "北海道・出来澗海岸 ヒラメ60ｃｍヒット - 日刊スポーツ",

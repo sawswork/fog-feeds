@@ -4,7 +4,7 @@
     <title>北海道の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>北海道全域の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Sun, 27 Dec 2026 02:42:26 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:56:49 +0900</lastBuildDate>
     <item>
       <title>1月に今釣れるおすすめの魚！ワカサギ・チカ・ホッケなど</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/06/073309</link>
@@ -11663,6 +11663,17 @@
       <fog:lat>42.44900</fog:lat>
       <fog:lon>139.85300</fog:lon>
       <fog:species>ホッケ・カレイ</fog:species>
+    </item>
+    <item>
+      <title>イチモニ！ - イチオシ！モーニングスペシャル 美女と釣り ～さかな天国♥積丹編～ - HTB 北海道テレビ</title>
+      <link>https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lNzgzVTRkZUY2TS1ncHJhZUNTWG9CTUlUZVl3M2FGOURBaHBoNVJPd1lPb1VOd2VEZDFXVWFlSFRBcGVfRDQ4Z0p3LV93cXdLb0lyOXdhWQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lNzgzVTRkZUY2TS1ncHJhZUNTWG9CTUlUZVl3M2FGOURBaHBoNVJPd1lPb1VOd2VEZDFXVWFlSFRBcGVfRDQ4Z0p3LV93cXdLb0lyOXdhWQ?oc=5</guid>
+      <pubDate>Sat, 04 Aug 2018 07:00:00 +0000</pubDate>
+      <description>イチモニ！ - イチオシ！モーニングスペシャル 美女と釣り ～さかな天国♥積丹編～ HTB 北海道テレビ ｜ 場所: 積丹（Google ニュース（北斗市 釣り））</description>
+      <category>Google ニュース（北斗市 釣り）</category>
+      <fog:place>積丹</fog:place>
+      <fog:lat>43.30600</fog:lat>
+      <fog:lon>140.62000</fog:lon>
     </item>
     <item>
       <title>北海道・出来澗海岸 ヒラメ60ｃｍヒット - 日刊スポーツ</title>
