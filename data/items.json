@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T14:53:20.587624+09:00",
+ "updatedAt": "2026-12-27T22:28:19.820702+09:00",
  "stats": [
   {
    "source": "Google ニュース（北海道 釣果）",
@@ -16,14 +16,14 @@
   {
    "source": "Google ニュース（函館 釣り）",
    "status": "OK",
-   "links": 74,
+   "links": 75,
    "new": 30
   },
   {
    "source": "Google ニュース（道南 釣果）",
    "status": "OK",
    "links": 53,
-   "new": 8
+   "new": 7
   },
   {
    "source": "FISHLAND（道内全店）",
@@ -47,7 +47,7 @@
    "source": "エギCOM 北海道",
    "status": "OK",
    "links": 8,
-   "new": 3
+   "new": 0
   },
   {
    "source": "エギCOM 函館",
@@ -130,26 +130,26 @@
   {
    "source": "Google ニュース（八雲 釣り）",
    "status": "OK",
-   "links": 33,
+   "links": 34,
    "new": 4
   },
   {
    "source": "Google ニュース（森町 釣り）",
    "status": "OK",
-   "links": 31,
+   "links": 30,
    "new": 8
   },
   {
    "source": "Google ニュース（北斗市 釣り）",
    "status": "OK",
-   "links": 75,
+   "links": 76,
    "new": 0
   },
   {
    "source": "Google ニュース（松前 江差 釣り）",
    "status": "OK",
-   "links": 61,
-   "new": 7
+   "links": 62,
+   "new": 8
   }
  ],
  "items": [
@@ -15540,17 +15540,6 @@
    "species": [],
    "hakodate": false,
    "firstSeen": "2026-12-10T06:11:56.482615+09:00"
-  },
-  {
-   "title": "北海道籍小型いか釣り漁船の検挙（禁止区域内操業）について - 山口県ホームページ トップページ",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QTEJ6VWZJZVYtYkFfZ3lGSnNNVnpISnM2RTFpVDFJZXV1ZnVndzRvUVZBVVdMeGRNampxUDZma09zdm5iREtpYVk0NXlYdGc3amt2MW00X3FiTTF1R0pz?oc=5",
-   "summary": "北海道籍小型いか釣り漁船の検挙（禁止区域内操業）について 山口県ホームページ トップページ",
-   "date": "2026-09-28T07:00:00+00:00",
-   "source": "Google ニュース（北海道 釣り）",
-   "places": [],
-   "species": [],
-   "hakodate": false,
-   "firstSeen": "2026-11-05T12:56:58.716106+09:00"
   },
   {
    "title": "【釣り中に事故に巻き込まれたか】漁船と衝突したプレジャーボートに乗っていた警察官の男性が死亡…一緒にいたとみられるもう一人は行方不明のまま…海保などが捜索続ける〈北海道紋別沖〉 - UHB 北海道文化放送",
