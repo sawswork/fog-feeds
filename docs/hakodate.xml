@@ -4,7 +4,7 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Mon, 28 Dec 2026 04:50:55 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:15:43 +0900</lastBuildDate>
     <item>
       <title>&amp;#128226; ヤマガブランクス 最新カタログ入荷！</title>
       <link>http://blog.fs-impact.com/?eid=1720</link>
@@ -280,6 +280,17 @@
       <fog:lat>41.76870</fog:lat>
       <fog:lon>140.72900</fog:lon>
       <fog:species>カジカ・アブラコ</fog:species>
+    </item>
+    <item>
+      <title>休日は釣りに夢中！ - シーズン1 - 66 北海道釣り旅後編！伊達市のビッグトラウトに夢中！ () | 無料動画・見逃し配信を見るなら - ABEMA</title>
+      <link>https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DYnZWbWJWNkpIaFUweW13cWI5S2pXX05sOWVJVDA2cVBzOU8tbjNxZWpiODltRlQ3VHFPVzVDTkVwWTdtbkxfWXk4NF83YWJXbXY4ZWVRXzEtb05TeXc?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DYnZWbWJWNkpIaFUweW13cWI5S2pXX05sOWVJVDA2cVBzOU8tbjNxZWpiODltRlQ3VHFPVzVDTkVwWTdtbkxfWXk4NF83YWJXbXY4ZWVRXzEtb05TeXc?oc=5</guid>
+      <pubDate>Mon, 14 Dec 2026 21:00:15 +0000</pubDate>
+      <description>休日は釣りに夢中！ - シーズン1 - 66 北海道釣り旅後編！伊達市のビッグトラウトに夢中！ () | 無料動画・見逃し配信を見るなら ABEMA ｜ 場所: 伊達（Google ニュース（北海道 釣り））</description>
+      <category>Google ニュース（北海道 釣り）</category>
+      <fog:place>伊達</fog:place>
+      <fog:lat>42.47100</fog:lat>
+      <fog:lon>140.86400</fog:lon>
     </item>
     <item>
       <title>32 HIT kuro さん 2026-12-15 21:48 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 #エギチャレX2026 そしてヤリイカの回遊🎵 マメイカ12ヤリ4つで終了です！ 詳細ページ →</title>

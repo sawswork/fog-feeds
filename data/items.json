@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T04:50:55.259143+09:00",
+ "updatedAt": "2026-12-28T10:15:43.741929+09:00",
  "stats": [
   {
    "source": "Google ニュース（北海道 釣果）",
@@ -22,8 +22,8 @@
   {
    "source": "Google ニュース（道南 釣果）",
    "status": "OK",
-   "links": 57,
-   "new": 8
+   "links": 59,
+   "new": 9
   },
   {
    "source": "FISHLAND（道内全店）",
@@ -47,7 +47,7 @@
    "source": "エギCOM 北海道",
    "status": "OK",
    "links": 8,
-   "new": 0
+   "new": 3
   },
   {
    "source": "エギCOM 函館",
@@ -76,7 +76,7 @@
   {
    "source": "TSURI HACK",
    "status": "OK",
-   "links": 49,
+   "links": 51,
    "new": 0
   },
   {
@@ -118,8 +118,8 @@
   {
    "source": "Google ニュース（噴火湾 釣り）",
    "status": "OK",
-   "links": 46,
-   "new": 19
+   "links": 47,
+   "new": 20
   },
   {
    "source": "Google ニュース（鹿部 釣り）",
@@ -1363,6 +1363,45 @@
    ],
    "hakodate": false,
    "firstSeen": "2026-12-27T14:53:20.587624+09:00"
+  },
+  {
+   "title": "0 HIT タクポン さん 2026-12-21 21:15 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 全く当たりもなくなり終了！ パッとしません。 暖かかったのでなんとか粘れました。 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1338203",
+   "summary": "",
+   "date": "2026-12-21T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-28T10:15:43.741929+09:00"
+  },
+  {
+   "title": "0 HIT タクポン さん 2026-12-21 18:33 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 さっきのマメから約40分後、その間あれこれ試してやっとキャッチ！ 群れが薄いなぁ… 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1338202",
+   "summary": "",
+   "date": "2026-12-21T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-28T10:15:43.741929+09:00"
+  },
+  {
+   "title": "0 HIT タクポン さん 2026-12-21 18:51 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 遠目でボトム取って3シャクリしてフォール次のシャクリで乗ってました！ 詳細ページ →",
+   "link": "https://www.yamaria.com/catches/1338201",
+   "summary": "",
+   "date": "2026-12-21T00:00:00+09:00",
+   "source": "エギCOM 北海道",
+   "places": [],
+   "species": [
+    "イカ"
+   ],
+   "hakodate": false,
+   "firstSeen": "2026-12-28T10:15:43.741929+09:00"
   },
   {
    "title": "ホッケが生で食べられる日が来る？白老町が国内初の完全養殖に成功、漁獲量は134トン→9.5トン",
@@ -2765,6 +2804,19 @@
    ],
    "hakodate": true,
    "firstSeen": "2026-12-15T21:02:21.718503+09:00"
+  },
+  {
+   "title": "休日は釣りに夢中！ - シーズン1 - 66 北海道釣り旅後編！伊達市のビッグトラウトに夢中！ () | 無料動画・見逃し配信を見るなら - ABEMA",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DYnZWbWJWNkpIaFUweW13cWI5S2pXX05sOWVJVDA2cVBzOU8tbjNxZWpiODltRlQ3VHFPVzVDTkVwWTdtbkxfWXk4NF83YWJXbXY4ZWVRXzEtb05TeXc?oc=5",
+   "summary": "休日は釣りに夢中！ - シーズン1 - 66 北海道釣り旅後編！伊達市のビッグトラウトに夢中！ () | 無料動画・見逃し配信を見るなら ABEMA",
+   "date": "2026-12-14T21:00:15+00:00",
+   "source": "Google ニュース（北海道 釣り）",
+   "places": [
+    "伊達"
+   ],
+   "species": [],
+   "hakodate": true,
+   "firstSeen": "2026-12-28T10:15:43.741929+09:00"
   },
   {
    "title": "21 HIT Bマサ さん 2026-12-15 21:24 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ＃エギチャレX2026 小さい群廻ってきてサイトで！ 詳細ページ →",
