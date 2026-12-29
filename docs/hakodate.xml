@@ -4,7 +4,29 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Tue, 29 Dec 2026 07:34:40 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:16:31 +0900</lastBuildDate>
+    <item>
+      <title>&amp;#128293; サミーズ メタルジグ入荷！ &amp;#128293;</title>
+      <link>http://blog.fs-impact.com/?eid=1722</link>
+      <guid isPermaLink="true">http://blog.fs-impact.com/?eid=1722</guid>
+      <pubDate>Tue, 29 Dec 2026 09:57:04 +0900</pubDate>
+      <description>サミーズから、ショア＆オフショアの人気メタルジグが入荷しました！✨ 🎣 【ショア】 ・ファット ・ディープストリーム ・無双Minieee 🚢 【オフショア】 ・MOSA+F ・無双 ⚠️ 販... ｜ 場所: 函館（フィッシングショップ・インパクト（ブログ））</description>
+      <category>フィッシングショップ・インパクト（ブログ）</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+    </item>
+    <item>
+      <title>2026/12/29 △▲△初売りセールのお知らせ！！△▲△</title>
+      <link>https://www.tackleberry.co.jp/shop/30011066/2026/12/29/%e2%96%b3%e2%96%b2%e2%96%b3%e5%88%9d%e5%a3%b2%e3%82%8a%e3%82%bb%e3%83%bc%e3%83%ab%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3-2/</link>
+      <guid isPermaLink="true">https://www.tackleberry.co.jp/shop/30011066/2026/12/29/%e2%96%b3%e2%96%b2%e2%96%b3%e5%88%9d%e5%a3%b2%e3%82%8a%e3%82%bb%e3%83%bc%e3%83%ab%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3-2/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館（タックルベリー函館店）</description>
+      <category>タックルベリー函館店</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+    </item>
     <item>
       <title>&amp;#128226; ヤマガブランクス 最新カタログ入荷！</title>
       <link>http://blog.fs-impact.com/?eid=1720</link>
@@ -2647,18 +2669,6 @@
       <fog:place>函館</fog:place>
       <fog:lat>41.76870</fog:lat>
       <fog:lon>140.72900</fog:lon>
-    </item>
-    <item>
-      <title>日本海でアジング釣行！</title>
-      <link>http://blog.fs-impact.com/?eid=1699</link>
-      <guid isPermaLink="true">http://blog.fs-impact.com/?eid=1699</guid>
-      <pubDate>Mon, 14 Sep 2026 11:26:00 +0900</pubDate>
-      <description>Iさんから、日本海方面の漁港でアジングの釣果写真が届きました！ 時間帯で活性がガラッと変わる中、ルアーや立ち位置をこまめに変えながら丁寧に探るとヒットが続き、1時間くらいで20匹の釣果だったそうです。 よ... ｜ 場所: 函館 / 魚種: アジ（フィッシングショップ・インパクト（ブログ））</description>
-      <category>フィッシングショップ・インパクト（ブログ）</category>
-      <fog:place>函館</fog:place>
-      <fog:lat>41.76870</fog:lat>
-      <fog:lon>140.72900</fog:lon>
-      <fog:species>アジ</fog:species>
     </item>
     <item>
       <title>アナゴ釣り</title>
