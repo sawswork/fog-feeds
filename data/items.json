@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T16:16:31.589313+09:00",
+ "updatedAt": "2026-12-30T02:20:08.682618+09:00",
  "stats": [
   {
    "source": "Google ニュース（北海道 釣果）",
@@ -23,7 +23,7 @@
    "source": "Google ニュース（道南 釣果）",
    "status": "OK",
    "links": 61,
-   "new": 10
+   "new": 9
   },
   {
    "source": "FISHLAND（道内全店）",
@@ -47,7 +47,7 @@
    "source": "エギCOM 北海道",
    "status": "OK",
    "links": 8,
-   "new": 3
+   "new": 0
   },
   {
    "source": "エギCOM 函館",
@@ -59,7 +59,7 @@
    "source": "タックルベリー函館店",
    "status": "OK",
    "links": 6,
-   "new": 1
+   "new": 0
   },
   {
    "source": "TSURINEWS",
@@ -76,7 +76,7 @@
   {
    "source": "TSURI HACK",
    "status": "OK",
-   "links": 52,
+   "links": 53,
    "new": 0
   },
   {
@@ -105,9 +105,9 @@
   },
   {
    "source": "八雲の釣りブログ（exblog）",
-   "status": "失敗",
-   "links": 0,
-   "new": 0
+   "status": "OK",
+   "links": 15,
+   "new": 9
   },
   {
    "source": "uosoku（釣り場まとめ）",
@@ -118,38 +118,38 @@
   {
    "source": "Google ニュース（噴火湾 釣り）",
    "status": "OK",
-   "links": 46,
-   "new": 19
+   "links": 55,
+   "new": 21
   },
   {
    "source": "Google ニュース（鹿部 釣り）",
    "status": "OK",
-   "links": 34,
+   "links": 33,
    "new": 0
   },
   {
    "source": "Google ニュース（八雲 釣り）",
    "status": "OK",
-   "links": 37,
+   "links": 35,
    "new": 4
   },
   {
    "source": "Google ニュース（森町 釣り）",
    "status": "OK",
-   "links": 33,
+   "links": 31,
    "new": 9
   },
   {
    "source": "Google ニュース（北斗市 釣り）",
    "status": "OK",
-   "links": 72,
+   "links": 71,
    "new": 0
   },
   {
    "source": "Google ニュース（松前 江差 釣り）",
    "status": "OK",
-   "links": 59,
-   "new": 7
+   "links": 58,
+   "new": 6
   }
  ],
  "items": [
