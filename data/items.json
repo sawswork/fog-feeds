@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T02:20:08.682618+09:00",
+ "updatedAt": "2026-12-30T08:43:58.915692+09:00",
  "stats": [
   {
    "source": "Google ニュース（北海道 釣果）",
@@ -16,13 +16,13 @@
   {
    "source": "Google ニュース（函館 釣り）",
    "status": "OK",
-   "links": 78,
+   "links": 77,
    "new": 30
   },
   {
    "source": "Google ニュース（道南 釣果）",
    "status": "OK",
-   "links": 61,
+   "links": 59,
    "new": 9
   },
   {
@@ -76,13 +76,13 @@
   {
    "source": "TSURI HACK",
    "status": "OK",
-   "links": 53,
+   "links": 54,
    "new": 0
   },
   {
    "source": "北海道釣り情報ブログ（道南エリア釣行記）",
-   "status": "OK",
-   "links": 6,
+   "status": "失敗",
+   "links": 0,
    "new": 0
   },
   {
@@ -99,15 +99,15 @@
   },
   {
    "source": "鹿部漁協（今日の鹿部漁港）",
-   "status": "OK",
+   "status": "失敗",
    "links": 0,
    "new": 0
   },
   {
    "source": "八雲の釣りブログ（exblog）",
-   "status": "OK",
-   "links": 15,
-   "new": 9
+   "status": "失敗",
+   "links": 0,
+   "new": 0
   },
   {
    "source": "uosoku（釣り場まとめ）",
@@ -118,8 +118,8 @@
   {
    "source": "Google ニュース（噴火湾 釣り）",
    "status": "OK",
-   "links": 55,
-   "new": 21
+   "links": 48,
+   "new": 20
   },
   {
    "source": "Google ニュース（鹿部 釣り）",
@@ -142,13 +142,13 @@
   {
    "source": "Google ニュース（北斗市 釣り）",
    "status": "OK",
-   "links": 71,
+   "links": 70,
    "new": 0
   },
   {
    "source": "Google ニュース（松前 江差 釣り）",
    "status": "OK",
-   "links": 58,
+   "links": 59,
    "new": 6
   }
  ],
