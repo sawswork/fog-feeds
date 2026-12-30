@@ -4,7 +4,19 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Thu, 31 Dec 2026 05:11:34 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:41:12 +0900</lastBuildDate>
+    <item>
+      <title>魚探の見方vol.27 北海道江差・積丹沖で出合ったホッケやツブ根などの反応 - KAZI online</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2bGQwdEVvQXFkdHFRZzlDbWZJYnU5LVZGZjhQYUxZMDkxYWVJVk4wVTRqTWJ6THphSkRFaWRPWE03MmNwWklvWjAyRHh0Y1BXUzUyYmw0NUtIMTFFOXRmSUFpLWI?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2bGQwdEVvQXFkdHFRZzlDbWZJYnU5LVZGZjhQYUxZMDkxYWVJVk4wVTRqTWJ6THphSkRFaWRPWE03MmNwWklvWjAyRHh0Y1BXUzUyYmw0NUtIMTFFOXRmSUFpLWI?oc=5</guid>
+      <pubDate>Wed, 30 Dec 2026 22:01:57 +0000</pubDate>
+      <description>魚探の見方vol.27 北海道江差・積丹沖で出合ったホッケやツブ根などの反応 KAZI online ｜ 場所: 江差・積丹 / 魚種: ホッケ（Google ニュース（松前 江差 釣り））</description>
+      <category>Google ニュース（松前 江差 釣り）</category>
+      <fog:place>江差</fog:place>
+      <fog:lat>41.86900</fog:lat>
+      <fog:lon>140.12700</fog:lon>
+      <fog:species>ホッケ</fog:species>
+    </item>
     <item>
       <title>2026/12/30 △▲△年末年始の営業時間お知らせ！！△▲△</title>
       <link>https://www.tackleberry.co.jp/shop/30011066/2026/12/30/%e2%96%b3%e2%96%b2%e2%96%b3%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3/</link>
@@ -1199,6 +1211,17 @@
       <fog:lat>44.50000</fog:lat>
       <fog:lon>143.50000</fog:lon>
       <fog:species>サケ・コマイ・ホッケ・チカ・カレイ</fog:species>
+    </item>
+    <item>
+      <title>「釣れたよ」特産ホタテの釣り堀、２年ぶり復活 いしゃ、１２月２０日まで【豊浦・】 - 北海道ニュースリンク</title>
+      <link>https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtSENWQWZTWG53UURaUzJaMlRNWmJMeTh6MjZ6LUVtZWJ4U0tkTlVSN1NXUS1POS1PX0FSaWl0aGhRaWVGbUpyRG9jcnk?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtSENWQWZTWG53UURaUzJaMlRNWmJMeTh6MjZ6LUVtZWJ4U0tkTlVSN1NXUS1POS1PX0FSaWl0aGhRaWVGbUpyRG9jcnk?oc=5</guid>
+      <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
+      <description>「釣れたよ」特産ホタテの釣り堀、２年ぶり復活 いしゃ、１２月２０日まで【豊浦・】 北海道ニュースリンク ｜ 場所: 豊浦（Google ニュース（噴火湾 釣り））</description>
+      <category>Google ニュース（噴火湾 釣り）</category>
+      <fog:place>豊浦</fog:place>
+      <fog:lat>42.57300</fog:lat>
+      <fog:lon>140.69200</fog:lon>
     </item>
     <item>
       <title>2026/11/27 △▲△ブラックフライデーセール！！△▲△</title>
@@ -3059,17 +3082,6 @@
       <category>Google ニュース（道南 釣果）</category>
     </item>
     <item>
-      <title>釣らない釣りクラブ、人脈「釣れた」 江差で転勤族ら活動 交流人口創出に貢献 - 北海道新聞デジタル</title>
-      <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jVlhUOHdIQWY2cDgtSDV2aFF5a082bEdkV1Yyb2NIMTNhbG41WGpfejAzS2Zya2k4OFRsdFl4Qk44bXlKbDl4ckZDWEpHWHpuRXJjWmVmczIwZw?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jVlhUOHdIQWY2cDgtSDV2aFF5a082bEdkV1Yyb2NIMTNhbG41WGpfejAzS2Zya2k4OFRsdFl4Qk44bXlKbDl4ckZDWEpHWHpuRXJjWmVmczIwZw?oc=5</guid>
-      <pubDate>Tue, 05 Aug 2025 07:00:00 +0000</pubDate>
-      <description>釣らない釣りクラブ、人脈「釣れた」 江差で転勤族ら活動 交流人口創出に貢献 北海道新聞デジタル ｜ 場所: 江差（Google ニュース（松前 江差 釣り））</description>
-      <category>Google ニュース（松前 江差 釣り）</category>
-      <fog:place>江差</fog:place>
-      <fog:lat>41.86900</fog:lat>
-      <fog:lon>140.12700</fog:lon>
-    </item>
-    <item>
       <title>今年も「大サバ」を狙って室蘭港へ釣りにGO!! 過去2年と比較 - YouTube</title>
       <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE5relZVcjFFNmIzUlkzRlJrcTJzWXhwVTF6ZDBhUHNuMTlNa05kVzNRSVpyNWFFbnpQdXlvNkREOEIxZkJCcThrYkFPX3V2NzR4YTF6LWJDR1lEbUhT?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiXEFVX3lxTE5relZVcjFFNmIzUlkzRlJrcTJzWXhwVTF6ZDBhUHNuMTlNa05kVzNRSVpyNWFFbnpQdXlvNkREOEIxZkJCcThrYkFPX3V2NzR4YTF6LWJDR1lEbUhT?oc=5</guid>
@@ -3080,18 +3092,6 @@
       <fog:lat>42.34796</fog:lat>
       <fog:lon>140.95977</fog:lon>
       <fog:species>サバ</fog:species>
-    </item>
-    <item>
-      <title>夕マヅメのロックゲームで44cm頭にアイナメ連発！【北海道・噴火湾】小エビ捕食パターンで攻略 - TSURINEWS</title>
-      <link>https://news.google.com/rss/articles/CBMiQkFVX3lxTE0wRkhCa3llTXhpMEE3dkVSa1pjWW8ybGk2cU5FQ0lWNHZnQ1Eta3p2WWNlN2pLWExUeXMycFJUTzRCZw?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiQkFVX3lxTE0wRkhCa3llTXhpMEE3dkVSa1pjWW8ybGk2cU5FQ0lWNHZnQ1Eta3p2WWNlN2pLWExUeXMycFJUTzRCZw?oc=5</guid>
-      <pubDate>Wed, 09 Jul 2025 07:00:00 +0000</pubDate>
-      <description>夕マヅメのロックゲームで44cm頭にアイナメ連発！【北海道・噴火湾】小エビ捕食パターンで攻略 TSURINEWS ｜ 場所: 噴火湾 / 魚種: アイナメ（Google ニュース（噴火湾 釣り））</description>
-      <category>Google ニュース（噴火湾 釣り）</category>
-      <fog:place>噴火湾</fog:place>
-      <fog:lat>42.25000</fog:lat>
-      <fog:lon>140.60000</fog:lon>
-      <fog:species>アイナメ</fog:species>
     </item>
     <item>
       <title>ボート釣り、洋上事故に注意を 八雲町沖で転覆事故 室蘭海保「天候、部品確認を」 - 北海道新聞デジタル</title>
