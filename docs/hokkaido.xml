@@ -4,7 +4,7 @@
     <title>北海道の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>北海道全域の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Thu, 31 Dec 2026 15:35:30 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:16:40 +0900</lastBuildDate>
     <item>
       <title>1月に今釣れるおすすめの魚！ワカサギ・チカ・ホッケなど</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/06/073309</link>
@@ -24,11 +24,43 @@
       <fog:species>チカ・ホッケ</fog:species>
     </item>
     <item>
+      <title>2026年締めくくり！大型続々釣れてます(^^)/</title>
+      <link>https://www.magicalhour.net/2026/12/31/2026%E7%B7%A0%E3%82%81%E3%81%8F%E3%81%8F%E3%82%8A-%E5%A4%A7%E5%9E%8B%E7%B6%9A%E3%80%85%E9%87%A3%E3%82%8C%E3%81%A6%E3%81%BE%E3%81%99/</link>
+      <guid isPermaLink="true">https://www.magicalhour.net/2026/12/31/2026%E7%B7%A0%E3%82%81%E3%81%8F%E3%81%8F%E3%82%8A-%E5%A4%A7%E5%9E%8B%E7%B6%9A%E3%80%85%E9%87%A3%E3%82%8C%E3%81%A6%E3%81%BE%E3%81%99/</guid>
+      <pubDate>Thu, 31 Dec 2026 18:02:07 +0900</pubDate>
+      <description>１２月２８，２９日沖根ソイ。本年の締めくくり！大型続々です(^^)/ 気がつけば2026年も残りわずか。今年も船のことで逆風に立たされる場面がありましたが、皆様の温かい支えのおかげで無事に年を越せそうです。本当にありがとうございます！ 来年はついに新艇の導入が控えており、これまで以上に気合を入れて頑張ります。引き続きお力添えをいただきながら、マジカルアワーを一緒に盛り上げていければ嬉しいです！ 今年は年末年始の出船は無し。天候の事とは言え悔しいところ 舐めてはいませんでしたが結構なお天気なようで。年末だと言うのに新千歳でも欠航する便があるとか 週間予報では正月早々ヤマセの大荒れが予想されていましたが、運良く普通の北西で済むようで一安心です シケ続きのなか運良く出られた２８日 開始一発！ 前回朝はダメダメでしたがこの日は普通に喰ってくれました デッカイのｷﾀ━━━━(ﾟ∀ﾟ)━━━━!!５５… ｜ 場所: 豊浦 / 魚種: ソイ（マジカルアワー（噴火湾の遊漁船））</description>
+      <category>マジカルアワー（噴火湾の遊漁船）</category>
+      <fog:place>豊浦</fog:place>
+      <fog:lat>42.57300</fog:lat>
+      <fog:lon>140.69200</fog:lon>
+      <fog:species>ソイ</fog:species>
+    </item>
+    <item>
+      <title>2026年の振り返り＆2027年の目標</title>
+      <link>https://sshiimaaa.hatenablog.com/entry/2026/12/31/160505</link>
+      <guid isPermaLink="true">https://sshiimaaa.hatenablog.com/entry/2026/12/31/160505</guid>
+      <pubDate>Thu, 31 Dec 2026 16:05:05 +0900</pubDate>
+      <description>当ブログを読んでくださった皆様、ブログを読ませていただいた皆様、ありがとうございました！ 細々ではありますが、今年も続けることができました。 ブログを書き始めたのが2021年6月だったので、もう5年以上経っていたのですね。 なんだか感慨深いです！ 毎年このような記事を書いて、今年の釣りを振り返りながら、目標の達成度合いと来年の目標を決めていますので、早速振り返っていきます。 目標の達成度合い 2026年の目標は ・ブリ80cm ・ヒラメ60cm としていました。 ブリ80cmについては、惜しかった！！ 今年の最大はワラサ75cm。 この魚よりも大きいと思われる魚を一度バラしていますので、それを獲れていれば…、というところでした。 ヒラメ60cmについては、全く達成の気配はありませんでした（笑） 一応一枚は釣ったのですが、その後は続かず。 今年はかなりダイビングペンシルに目覚めたので、ヒラメ… ｜ 魚種: ブリ・ヒラメ・ワラサ（気ままに道南釣行記）</description>
+      <category>気ままに道南釣行記</category>
+      <fog:species>ブリ・ヒラメ・ワラサ</fog:species>
+    </item>
+    <item>
       <title>釣りで地域活性化 北海道の道教大釧路校齋藤さん、体験事業「手ぶらフィッシング」立ち上げ（釧路新聞電子版） - Yahoo!ニュース</title>
       <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE1DQkd0NnVEbmE0OTkxblpLMDN1V0syXzBBTld4bkN4dnRBZjdHa1JDWXA3N3BCMlYxbFZHelZGUnZSTlN6VjZya3Nkc204QXo3eXNnWXJJYnJMTGVjaTBDZEpvTzlPOEdjcXZ5R2JXVmRSbjdFdnlCYms2Wmw1WlE?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMif0FVX3lxTE1DQkd0NnVEbmE0OTkxblpLMDN1V0syXzBBTld4bkN4dnRBZjdHa1JDWXA3N3BCMlYxbFZHelZGUnZSTlN6VjZya3Nkc204QXo3eXNnWXJJYnJMTGVjaTBDZEpvTzlPOEdjcXZ5R2JXVmRSbjdFdnlCYms2Wmw1WlE?oc=5</guid>
       <pubDate>Wed, 30 Dec 2026 23:13:34 +0000</pubDate>
       <description>釣りで地域活性化 北海道の道教大釧路校齋藤さん、体験事業「手ぶらフィッシング」立ち上げ（釧路新聞電子版） Yahoo!ニュース ｜ 場所: 釧路（Google ニュース（北海道 釣り））</description>
+      <category>Google ニュース（北海道 釣り）</category>
+      <fog:place>釧路</fog:place>
+      <fog:lat>42.98500</fog:lat>
+      <fog:lon>144.38200</fog:lon>
+    </item>
+    <item>
+      <title>釣りで地域活性化 北海道の道教大釧路校齋藤さん、体験事業「手ぶらフィッシング」立ち上げ (釧路新聞電子版) - Yahoo!ニュース</title>
+      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxOXzdpLWx2X1ctcDV4dHdUNXFzdWw2b2pOQTkzSWFQTGdGYk5ES25qbF9kZkp5UUZhSDY2eFpXVVJCZ2hRLURZOENPeWlvS0VzOFd3RWp5ZWNEX3RqUWdmTFR5dzJzbjVoVEFmZ3dOM0wwODhrWGZmdkEzWVlYSF9UQmJxYjBxcGNSLUEwSWd3?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMijgFBVV95cUxOXzdpLWx2X1ctcDV4dHdUNXFzdWw2b2pOQTkzSWFQTGdGYk5ES25qbF9kZkp5UUZhSDY2eFpXVVJCZ2hRLURZOENPeWlvS0VzOFd3RWp5ZWNEX3RqUWdmTFR5dzJzbjVoVEFmZ3dOM0wwODhrWGZmdkEzWVlYSF9UQmJxYjBxcGNSLUEwSWd3?oc=5</guid>
+      <pubDate>Wed, 30 Dec 2026 23:00:00 +0000</pubDate>
+      <description>釣りで地域活性化 北海道の道教大釧路校齋藤さん、体験事業「手ぶらフィッシング」立ち上げ (釧路新聞電子版) Yahoo!ニュース ｜ 場所: 釧路（Google ニュース（北海道 釣り））</description>
       <category>Google ニュース（北海道 釣り）</category>
       <fog:place>釧路</fog:place>
       <fog:lat>42.98500</fog:lat>
@@ -217,6 +249,30 @@
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
       <description>魚種: イカ（エギCOM 北海道）</description>
       <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>23 HIT レオ（札幌） さん 2026-12-28 19:05 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 それにしても渋い。 今日は高速道路の事故による通行止めにも巻き込まれたので、その時点で負けが確定していま</title>
+      <link>https://www.yamaria.com/catches/1339088</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1339088</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 札幌 / 魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:place>札幌</fog:place>
+      <fog:lat>43.06200</fog:lat>
+      <fog:lon>141.35400</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>23 HIT レオ（札幌） さん 2026-12-28 18:05 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 天気が悪いなかでも行ってきました。チョット沈んでいる感じがします。 しっこく下の方を狙います。 詳細ペー</title>
+      <link>https://www.yamaria.com/catches/1339087</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1339087</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 札幌 / 魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:place>札幌</fog:place>
+      <fog:lat>43.06200</fog:lat>
+      <fog:lon>141.35400</fog:lon>
       <fog:species>イカ</fog:species>
     </item>
     <item>
@@ -11264,18 +11320,6 @@
       <fog:species>ヒラメ・ニジマス</fog:species>
     </item>
     <item>
-      <title>サケ漁期の網走沿岸3キロ、ボート・水上バイク禁止 北海道、釣り規制で初指定 - 北海道新聞デジタル</title>
-      <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XTGs2VERlYTdfRE9Eb1cwNFVyOEk2bXp6V2JjWU5HWTlaV2JORHRLYWpQcnVMTEtZejRZdnJNaU1xaWsxdGVKcVZKd3RuNFAxNUxTRHFBWDNuZw?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XTGs2VERlYTdfRE9Eb1cwNFVyOEk2bXp6V2JjWU5HWTlaV2JORHRLYWpQcnVMTEtZejRZdnJNaU1xaWsxdGVKcVZKd3RuNFAxNUxTRHFBWDNuZw?oc=5</guid>
-      <pubDate>Fri, 02 Oct 2026 07:00:00 +0000</pubDate>
-      <description>サケ漁期の網走沿岸3キロ、ボート・水上バイク禁止 北海道、釣り規制で初指定 北海道新聞デジタル ｜ 場所: 網走 / 魚種: サケ（Google ニュース（北海道 釣り））</description>
-      <category>Google ニュース（北海道 釣り）</category>
-      <fog:place>網走</fog:place>
-      <fog:lat>44.02100</fog:lat>
-      <fog:lon>144.27300</fog:lon>
-      <fog:species>サケ</fog:species>
-    </item>
-    <item>
       <title>【釣り中に事故に巻き込まれたか】漁船と衝突したプレジャーボートに乗っていた警察官の男性が死亡…一緒にいたとみられるもう一人は行方不明のまま…海保などが捜索続ける〈北海道紋別沖〉 - UHB 北海道文化放送</title>
       <link>https://news.google.com/rss/articles/CBMiV0FVX3lxTE01NDR3ZGdYRFpINXplcmZVeTBHeU5Ed2NnMEpjVlMxY2VVQ0ktbGZrY0lnMDlJeThxeDcxMUdLRjdQTlRnb1ZfRmg2amRrOHRKSU1FS0ZtSQ?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiV0FVX3lxTE01NDR3ZGdYRFpINXplcmZVeTBHeU5Ed2NnMEpjVlMxY2VVQ0ktbGZrY0lnMDlJeThxeDcxMUdLRjdQTlRnb1ZfRmg2amRrOHRKSU1FS0ZtSQ?oc=5</guid>
@@ -11493,15 +11537,6 @@
       <fog:lat>42.25000</fog:lat>
       <fog:lon>140.60000</fog:lon>
       <fog:species>アイナメ</fog:species>
-    </item>
-    <item>
-      <title>2026年青物釣行記⑦（朝チョコ）</title>
-      <link>https://sshiimaaa.hatenablog.com/entry/2026/07/22/123538</link>
-      <guid isPermaLink="true">https://sshiimaaa.hatenablog.com/entry/2026/07/22/123538</guid>
-      <pubDate>Wed, 22 Jul 2026 12:35:38 +0900</pubDate>
-      <description>7/15 海峡側某漁港 3:45〜5:00 絶対ブリ釣るマンの釣欲は収まるところを知りません。 気づくと釣り場にいるんですよね（笑） この日も若干寝坊しましたが、なんとか釣り場を確保し、釣り開始。 先発はカナタアユ。 モゾゾッと当たったのはサバでした。 暗いとサババイブレーションは写真撮れませんね💦 その後、散発的なボイルが発生し、雰囲気は抜群！ ダイビングペンシルに一度反応がありますが、乗り切らず。 その後ダイビングペンシルに反応がなくなり、ルアーボックスに入れていた、アスリート13MDSを結びます。 数投したところで、 ゴゴッ！ と当たります！！ あまり大きいサイズの引きではなさそうだったので、ゆっくりやり取りをしていると、痛恨のフックアウト！！ 上がってきたルアーのフックを確認すると、若干針先が丸くなっていました。 刺さりが甘かったかな〜。 ということで、早速フックを交換し、次戦に備… ｜ 魚種: ブリ・サバ（気ままに道南釣行記）</description>
-      <category>気ままに道南釣行記</category>
-      <fog:species>ブリ・サバ</fog:species>
     </item>
     <item>
       <title>【秋サケ釣りに規制】『1日3匹まで・釣りざお1人3本まで』違反者に罰則も～北海道東部海域で…“記録的不漁”の秋サケの資源保護に向け9月から新ルール適用へ〈北海道網走市・斜里町・小清水町〉 - UHB 北海道文化放送</title>

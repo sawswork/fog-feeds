@@ -4,7 +4,28 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Thu, 31 Dec 2026 15:35:30 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:16:40 +0900</lastBuildDate>
+    <item>
+      <title>2026年締めくくり！大型続々釣れてます(^^)/</title>
+      <link>https://www.magicalhour.net/2026/12/31/2026%E7%B7%A0%E3%82%81%E3%81%8F%E3%81%8F%E3%82%8A-%E5%A4%A7%E5%9E%8B%E7%B6%9A%E3%80%85%E9%87%A3%E3%82%8C%E3%81%A6%E3%81%BE%E3%81%99/</link>
+      <guid isPermaLink="true">https://www.magicalhour.net/2026/12/31/2026%E7%B7%A0%E3%82%81%E3%81%8F%E3%81%8F%E3%82%8A-%E5%A4%A7%E5%9E%8B%E7%B6%9A%E3%80%85%E9%87%A3%E3%82%8C%E3%81%A6%E3%81%BE%E3%81%99/</guid>
+      <pubDate>Thu, 31 Dec 2026 18:02:07 +0900</pubDate>
+      <description>１２月２８，２９日沖根ソイ。本年の締めくくり！大型続々です(^^)/ 気がつけば2026年も残りわずか。今年も船のことで逆風に立たされる場面がありましたが、皆様の温かい支えのおかげで無事に年を越せそうです。本当にありがとうございます！ 来年はついに新艇の導入が控えており、これまで以上に気合を入れて頑張ります。引き続きお力添えをいただきながら、マジカルアワーを一緒に盛り上げていければ嬉しいです！ 今年は年末年始の出船は無し。天候の事とは言え悔しいところ 舐めてはいませんでしたが結構なお天気なようで。年末だと言うのに新千歳でも欠航する便があるとか 週間予報では正月早々ヤマセの大荒れが予想されていましたが、運良く普通の北西で済むようで一安心です シケ続きのなか運良く出られた２８日 開始一発！ 前回朝はダメダメでしたがこの日は普通に喰ってくれました デッカイのｷﾀ━━━━(ﾟ∀ﾟ)━━━━!!５５… ｜ 場所: 豊浦 / 魚種: ソイ（マジカルアワー（噴火湾の遊漁船））</description>
+      <category>マジカルアワー（噴火湾の遊漁船）</category>
+      <fog:place>豊浦</fog:place>
+      <fog:lat>42.57300</fog:lat>
+      <fog:lon>140.69200</fog:lon>
+      <fog:species>ソイ</fog:species>
+    </item>
+    <item>
+      <title>2026年の振り返り＆2027年の目標</title>
+      <link>https://sshiimaaa.hatenablog.com/entry/2026/12/31/160505</link>
+      <guid isPermaLink="true">https://sshiimaaa.hatenablog.com/entry/2026/12/31/160505</guid>
+      <pubDate>Thu, 31 Dec 2026 16:05:05 +0900</pubDate>
+      <description>当ブログを読んでくださった皆様、ブログを読ませていただいた皆様、ありがとうございました！ 細々ではありますが、今年も続けることができました。 ブログを書き始めたのが2021年6月だったので、もう5年以上経っていたのですね。 なんだか感慨深いです！ 毎年このような記事を書いて、今年の釣りを振り返りながら、目標の達成度合いと来年の目標を決めていますので、早速振り返っていきます。 目標の達成度合い 2026年の目標は ・ブリ80cm ・ヒラメ60cm としていました。 ブリ80cmについては、惜しかった！！ 今年の最大はワラサ75cm。 この魚よりも大きいと思われる魚を一度バラしていますので、それを獲れていれば…、というところでした。 ヒラメ60cmについては、全く達成の気配はありませんでした（笑） 一応一枚は釣ったのですが、その後は続かず。 今年はかなりダイビングペンシルに目覚めたので、ヒラメ… ｜ 魚種: ブリ・ヒラメ・ワラサ（気ままに道南釣行記）</description>
+      <category>気ままに道南釣行記</category>
+      <fog:species>ブリ・ヒラメ・ワラサ</fog:species>
+    </item>
     <item>
       <title>魚探の見方vol.27 北海道江差・積丹沖で出合ったホッケやツブ根などの反応 - KAZI online</title>
       <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2bGQwdEVvQXFkdHFRZzlDbWZJYnU5LVZGZjhQYUxZMDkxYWVJVk4wVTRqTWJ6THphSkRFaWRPWE03MmNwWklvWjAyRHh0Y1BXUzUyYmw0NUtIMTFFOXRmSUFpLWI?oc=5</link>
@@ -2833,15 +2854,6 @@
       <fog:lat>42.25000</fog:lat>
       <fog:lon>140.60000</fog:lon>
       <fog:species>アイナメ</fog:species>
-    </item>
-    <item>
-      <title>2026年青物釣行記⑦（朝チョコ）</title>
-      <link>https://sshiimaaa.hatenablog.com/entry/2026/07/22/123538</link>
-      <guid isPermaLink="true">https://sshiimaaa.hatenablog.com/entry/2026/07/22/123538</guid>
-      <pubDate>Wed, 22 Jul 2026 12:35:38 +0900</pubDate>
-      <description>7/15 海峡側某漁港 3:45〜5:00 絶対ブリ釣るマンの釣欲は収まるところを知りません。 気づくと釣り場にいるんですよね（笑） この日も若干寝坊しましたが、なんとか釣り場を確保し、釣り開始。 先発はカナタアユ。 モゾゾッと当たったのはサバでした。 暗いとサババイブレーションは写真撮れませんね💦 その後、散発的なボイルが発生し、雰囲気は抜群！ ダイビングペンシルに一度反応がありますが、乗り切らず。 その後ダイビングペンシルに反応がなくなり、ルアーボックスに入れていた、アスリート13MDSを結びます。 数投したところで、 ゴゴッ！ と当たります！！ あまり大きいサイズの引きではなさそうだったので、ゆっくりやり取りをしていると、痛恨のフックアウト！！ 上がってきたルアーのフックを確認すると、若干針先が丸くなっていました。 刺さりが甘かったかな〜。 ということで、早速フックを交換し、次戦に備… ｜ 魚種: ブリ・サバ（気ままに道南釣行記）</description>
-      <category>気ままに道南釣行記</category>
-      <fog:species>ブリ・サバ</fog:species>
     </item>
     <item>
       <title>【秋サケ釣りに規制】『1日3匹まで・釣りざお1人3本まで』違反者に罰則も～北海道東部海域で…“記録的不漁”の秋サケの資源保護に向け9月から新ルール適用へ〈北海道網走市・斜里町・小清水町〉 - UHB 北海道文化放送</title>
