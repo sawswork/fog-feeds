@@ -4,7 +4,7 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Thu, 31 Dec 2026 08:41:12 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:35:30 +0900</lastBuildDate>
     <item>
       <title>魚探の見方vol.27 北海道江差・積丹沖で出合ったホッケやツブ根などの反応 - KAZI online</title>
       <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2bGQwdEVvQXFkdHFRZzlDbWZJYnU5LVZGZjhQYUxZMDkxYWVJVk4wVTRqTWJ6THphSkRFaWRPWE03MmNwWklvWjAyRHh0Y1BXUzUyYmw0NUtIMTFFOXRmSUFpLWI?oc=5</link>
@@ -18,6 +18,17 @@
       <fog:species>ホッケ</fog:species>
     </item>
     <item>
+      <title>2026/12/31 △▲△今年も一年ありがとうございました！！△▲△</title>
+      <link>https://www.tackleberry.co.jp/shop/30011066/2026/12/31/%e2%96%b3%e2%96%b2%e2%96%b3%e4%bb%8a%e5%b9%b4%e3%82%82%e4%b8%80%e5%b9%b4%e3%81%82%e3%82%8a%e3%81%8c%e3%81%a8%e3%81%86%e3%81%94%e3%81%96%e3%81%84%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81%ef%bc%81%e2%96%b3-2/</link>
+      <guid isPermaLink="true">https://www.tackleberry.co.jp/shop/30011066/2026/12/31/%e2%96%b3%e2%96%b2%e2%96%b3%e4%bb%8a%e5%b9%b4%e3%82%82%e4%b8%80%e5%b9%b4%e3%81%82%e3%82%8a%e3%81%8c%e3%81%a8%e3%81%86%e3%81%94%e3%81%96%e3%81%84%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81%ef%bc%81%e2%96%b3-2/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館（タックルベリー函館店）</description>
+      <category>タックルベリー函館店</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+    </item>
+    <item>
       <title>2026/12/30 △▲△年末年始の営業時間お知らせ！！△▲△</title>
       <link>https://www.tackleberry.co.jp/shop/30011066/2026/12/30/%e2%96%b3%e2%96%b2%e2%96%b3%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3/</link>
       <guid isPermaLink="true">https://www.tackleberry.co.jp/shop/30011066/2026/12/30/%e2%96%b3%e2%96%b2%e2%96%b3%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%ef%bc%81%ef%bc%81%e2%96%b3%e2%96%b2%e2%96%b3/</guid>
@@ -27,6 +38,18 @@
       <fog:place>函館</fog:place>
       <fog:lat>41.76870</fog:lat>
       <fog:lon>140.72900</fog:lon>
+    </item>
+    <item>
+      <title>15 HIT Bマサ さん 2026-12-30 20:55 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 今年最後の釣行なんとか釣りたくて3ヶ所目でようやく釣れました！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1338937</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1338937</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
     </item>
     <item>
       <title>&amp;#128293; サミーズ メタルジグ入荷！ &amp;#128293;</title>
