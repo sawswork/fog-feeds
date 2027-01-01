@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T16:03:58.698227+09:00",
+ "updatedAt": "2027-01-02T02:31:07.449992+09:00",
  "stats": [
   {
    "source": "Google ニュース（北海道 釣果）",
@@ -16,14 +16,14 @@
   {
    "source": "Google ニュース（函館 釣り）",
    "status": "OK",
-   "links": 78,
+   "links": 77,
    "new": 30
   },
   {
    "source": "Google ニュース（道南 釣果）",
    "status": "OK",
    "links": 47,
-   "new": 10
+   "new": 9
   },
   {
    "source": "FISHLAND（道内全店）",
@@ -47,7 +47,7 @@
    "source": "エギCOM 北海道",
    "status": "OK",
    "links": 8,
-   "new": 6
+   "new": 0
   },
   {
    "source": "エギCOM 函館",
@@ -59,7 +59,7 @@
    "source": "タックルベリー函館店",
    "status": "OK",
    "links": 6,
-   "new": 1
+   "new": 0
   },
   {
    "source": "TSURINEWS",
@@ -130,19 +130,19 @@
   {
    "source": "Google ニュース（八雲 釣り）",
    "status": "OK",
-   "links": 38,
-   "new": 4
+   "links": 39,
+   "new": 3
   },
   {
    "source": "Google ニュース（森町 釣り）",
    "status": "OK",
-   "links": 29,
+   "links": 30,
    "new": 8
   },
   {
    "source": "Google ニュース（北斗市 釣り）",
    "status": "OK",
-   "links": 72,
+   "links": 74,
    "new": 0
   },
   {
