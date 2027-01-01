@@ -4,7 +4,7 @@
     <title>北海道の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>北海道全域の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Fri, 01 Jan 2027 08:40:04 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:03:58 +0900</lastBuildDate>
     <item>
       <title>1月に今釣れるおすすめの魚！ワカサギ・チカ・ホッケなど</title>
       <link>https://fishinglife.hatenadiary.jp/entry/2026/11/06/073309</link>
@@ -30,6 +30,17 @@
       <pubDate>Thu, 31 Dec 2026 22:23:25 +0000</pubDate>
       <description>砂浜で歩きやすいラジアル底のウェーダー8着を、生地・足のサイズ・値段で比べました。冬に通う人と、春から秋に使う人で、選ぶ物が変わります。 The post サーフ用ウェーダーおすすめ8着｜底はラジアル。生地・足のサイズ・値段で比べた first appeared on 北海道釣り情報ブログ .（北海道釣り情報ブログ（道南エリア釣行記））</description>
       <category>北海道釣り情報ブログ（道南エリア釣行記）</category>
+    </item>
+    <item>
+      <title>2027/01/01 △▲△新年明けましておめでとうございます！！△▲△</title>
+      <link>https://www.tackleberry.co.jp/shop/30011066/2027/01/01/%e2%96%b3%e2%96%b2%e2%96%b3%e6%96%b0%e5%b9%b4%e6%98%8e%e3%81%91%e3%81%be%e3%81%97%e3%81%a6%e3%81%8a%e3%82%81%e3%81%a7%e3%81%a8%e3%81%86%e3%81%94%e3%81%96%e3%81%84%e3%81%be%e3%81%99%ef%bc%81%ef%bc%81-3/</link>
+      <guid isPermaLink="true">https://www.tackleberry.co.jp/shop/30011066/2027/01/01/%e2%96%b3%e2%96%b2%e2%96%b3%e6%96%b0%e5%b9%b4%e6%98%8e%e3%81%91%e3%81%be%e3%81%97%e3%81%a6%e3%81%8a%e3%82%81%e3%81%a7%e3%81%a8%e3%81%86%e3%81%94%e3%81%96%e3%81%84%e3%81%be%e3%81%99%ef%bc%81%ef%bc%81-3/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0900</pubDate>
+      <description>場所: 函館（タックルベリー函館店）</description>
+      <category>タックルベリー函館店</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
     </item>
     <item>
       <title>2026年締めくくり！大型続々釣れてます(^^)/</title>
@@ -220,6 +231,33 @@
       <fog:species>イカ</fog:species>
     </item>
     <item>
+      <title>11 HIT kuro さん 2026-12-30 20:44 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 同じ方向へキャストして！ 群れが移動してるようです 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1339171</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1339171</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>12 HIT kuro さん 2026-12-30 20:30 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 アタリが遠のいたのでキャスト方向を変えて！ 沢山は居ないようです 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1339170</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1339170</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>13 HIT kuro さん 2026-12-30 20:16 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 遠目で4連チャン目🎵 スッテにきました！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1339168</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1339168</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
       <title>&amp;#128293; サミーズ メタルジグ入荷！ &amp;#128293;</title>
       <link>http://blog.fs-impact.com/?eid=1722</link>
       <guid isPermaLink="true">http://blog.fs-impact.com/?eid=1722</guid>
@@ -317,6 +355,18 @@
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
       <description>魚種: イカ（エギCOM 北海道）</description>
       <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>24 HIT タクポン さん 2026-12-27 16:37 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 小樽に正月の食材買いに行った帰りにちょっとだけぇ…と約１時間半くらい釣ってみました！ 結果は1マメのみで撃沈</title>
+      <link>https://www.yamaria.com/catches/1339148</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1339148</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 小樽 / 魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:place>小樽</fog:place>
+      <fog:lat>43.19100</fog:lat>
+      <fog:lon>141.00000</fog:lon>
       <fog:species>イカ</fog:species>
     </item>
     <item>
@@ -425,6 +475,24 @@
       <title>27 HIT タクポン さん 2026-12-25 15:33 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 まずは明るいうちにキャッチできて一安心！ 今日はどうでしょうか？ 詳細ページ →</title>
       <link>https://www.yamaria.com/catches/1338959</link>
       <guid isPermaLink="true">https://www.yamaria.com/catches/1338959</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>23 HIT タクポン さん 2026-12-25 18:02 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 16時前半に釣って以来全く反応無し… 粘っても無理と判断し終了としました。 暗くなると全くダメです。 詳細ペ</title>
+      <link>https://www.yamaria.com/catches/1339147</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1339147</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>魚種: イカ（エギCOM 北海道）</description>
+      <category>エギCOM 北海道</category>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>23 HIT タクポン さん 2026-12-25 16:17 ツツイカ：100g以下 釣果場所： 全国 北海道 釣り場所：防波堤 ポイント遠い！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1339146</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1339146</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
       <description>魚種: イカ（エギCOM 北海道）</description>
       <category>エギCOM 北海道</category>
