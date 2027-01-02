@@ -4,7 +4,7 @@
     <title>函館周辺の釣果情報（fog-feeds）</title>
     <link>https://github.com/sawswork/fog-feeds</link>
     <description>道南・函館周辺の釣果・釣行情報を複数のサイトから集めたもの。見出しと短い説明、元記事へのリンク。</description>
-    <lastBuildDate>Sat, 02 Jan 2027 08:46:48 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:34:52 +0900</lastBuildDate>
     <item>
       <title>サーフ用ウェーダーおすすめ8着｜底はラジアル。生地・足のサイズ・値段で比べた</title>
       <link>https://xn--nbkzd3exd059r6ngg8p23x0w5ekjd.com/surf-wader-osusume/</link>
@@ -83,6 +83,18 @@
       <title>15 HIT Bマサ さん 2026-12-30 20:55 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 今年最後の釣行なんとか釣りたくて3ヶ所目でようやく釣れました！ 詳細ページ →</title>
       <link>https://www.yamaria.com/catches/1338937</link>
       <guid isPermaLink="true">https://www.yamaria.com/catches/1338937</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+      <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
+      <category>エギCOM 函館</category>
+      <fog:place>函館</fog:place>
+      <fog:lat>41.76870</fog:lat>
+      <fog:lon>140.72900</fog:lon>
+      <fog:species>イカ</fog:species>
+    </item>
+    <item>
+      <title>9 HIT Bマサ さん 2026-12-30 21:38 ツツイカ：100g以下 釣果場所： 北海道 函館 釣り場所：防波堤 2回シャクリからのフォールで！ 詳細ページ →</title>
+      <link>https://www.yamaria.com/catches/1339225</link>
+      <guid isPermaLink="true">https://www.yamaria.com/catches/1339225</guid>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
       <description>場所: 函館 / 魚種: イカ（エギCOM 函館）</description>
       <category>エギCOM 函館</category>
